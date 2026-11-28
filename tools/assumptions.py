@@ -176,14 +176,15 @@ def render():
     return "\n".join(out)
 
 
-text = render()
-target = ROOT / "ASSUMPTIONS.md"
-if "--check" in sys.argv[1:]:
-    cur = target.read_text(encoding="utf-8") if target.exists() else ""
-    if cur != text:
-        sys.exit("assumptions: ASSUMPTIONS.md is stale; rerun tools/assumptions.py")
-    print("assumptions: OK (ASSUMPTIONS.md is current)")
-else:
-    target.write_text(text, encoding="utf-8")
-    n = text.count("\n## `")
-    print(f"assumptions: wrote ASSUMPTIONS.md ({n} frozen result(s))")
+if __name__ == "__main__":
+    text = render()
+    target = ROOT / "ASSUMPTIONS.md"
+    if "--check" in sys.argv[1:]:
+        cur = target.read_text(encoding="utf-8") if target.exists() else ""
+        if cur != text:
+            sys.exit("assumptions: ASSUMPTIONS.md is stale; rerun tools/assumptions.py")
+        print("assumptions: OK (ASSUMPTIONS.md is current)")
+    else:
+        target.write_text(text, encoding="utf-8")
+        n = text.count("\n## `")
+        print(f"assumptions: wrote ASSUMPTIONS.md ({n} frozen result(s))")

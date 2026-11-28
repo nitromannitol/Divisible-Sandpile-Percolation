@@ -63,43 +63,51 @@ def surface_table(nodes: list[dict]) -> str:
     return "\n".join(rows)
 
 
+def proved_inputs(nodes: list[dict]) -> list[dict]:
+    """The `FROZEN` cited propositions that the repository also proves outright.
+
+    Uses the same reading of the `*Proved.lean` companions as `tools/assumptions.py`, so that
+    this paragraph and `ASSUMPTIONS.md` agree."""
+    from assumptions import bridge_proof, companions, conditional
+    comp = companions(nodes)
+    done = []
+    for n in nodes:
+        if n["state"] != "FROZEN":
+            continue
+        c = comp.get(Path(n["file"]).stem) or bridge_proof(n)
+        if c and not conditional(c):
+            done.append(n)
+    return done
+
+
 def status_block(nodes: list[dict]) -> str:
-    counts = Counter(n["state"] for n in nodes)
-    proved = sum(counts.get(s, 0) for s in PROVED_STATES)
-    state_label = proved_state_label(counts)
-    frozen = counts["FROZEN"]
-    draft = [n["id"] for n in nodes if n["state"] == "DRAFT_SORRY"]
-    # State what is actually true.  Claiming a clean axiom closure while a
-    # `DRAFT_SORRY` node exists is exactly the drift these blocks exist to stop.
-    if draft:
-        if len(draft) <= 8:
-            which = ", ".join(f"`{i}`" for i in draft)
-            tail = (f"Still open: {which},\n"
-                    f"whose statements are frozen and whose proofs are registered `sorry`.")
-        else:
-            tail = (f"The remaining {len(draft)} nodes have frozen statements and\n"
-                    f"registered `sorry` proofs; the table in `CORRESPONDENCE.md` says\n"
-                    f"which.")
-        body = (
-            f"The {proved} `{state_label}` nodes are machine-checked and no\n"
-            f"proved node's axiom closure contains `sorryAx`.  {tail}")
+    """One plain paragraph: what the manifest pins and what is proved."""
+    if not nodes:
+        return ("The manifest `ledger/manifest.yaml` pins no statement yet. This paragraph is "
+                "generated from it by `python3 tools/sync_docs.py`.")
+    theorems = [n for n in nodes if n["state"] != "FROZEN"]
+    unproved = [n["id"] for n in theorems if n["state"] not in PROVED_STATES]
+    cited = [n for n in nodes if n["state"] == "FROZEN"]
+    discharged = proved_inputs(nodes) if cited else []
+
+    text = (f"The manifest `ledger/manifest.yaml` pins the text of {len(nodes)} statements. "
+            f"{len(theorems)} are theorems")
+    if unproved:
+        which = ", ".join(f"`{i}`" for i in unproved)
+        text += (f", of which {len(theorems) - len(unproved)} are proved; not yet proved: "
+                 f"{which}.")
     else:
-        body = (
-            f"The {proved} `{state_label}` nodes are machine-checked and no proved\n"
-            f"node's axiom closure contains `sorryAx`.")
-        if frozen:
-            body += (
-                f"  The {frozen} `FROZEN` nodes are cited results, stated in\n"
-                f"`Sandpile/External/` and carried as explicit hypotheses by the frozen\n"
-                f"theorems that use them; `ASSUMPTIONS.md` identifies those also proved here.")
-    return (
-        f"Status: **{len(nodes)} registered statements: {proved} `{state_label}`, "
-        f"proved here, and {frozen} `FROZEN`, cited results recorded as hypotheses.**  "
-        f"{body}  Run\n"
-        f"`python3 tools/check_axioms.py` to confirm.  Counts here are generated\n"
-        f"from `ledger/manifest.yaml` by `python3 tools/sync_docs.py`; do not\n"
-        f"edit them by hand and do not trust a count in prose that the checkers\n"
-        f"have not confirmed.")
+        text += ", and every one is proved."
+    if cited:
+        text += (f" The other {len(cited)} are results quoted from other works, which some "
+                 f"theorems take as hypotheses;")
+        if len(discharged) == len(cited):
+            text += " each of them is also proved in the repository"
+        else:
+            text += (f" {len(discharged)} of them are also proved in the repository, and the "
+                     f"others are assumed")
+        text += ", and `ASSUMPTIONS.md` gives the details."
+    return text + " This paragraph is generated from the manifest by `python3 tools/sync_docs.py`."
 
 
 def splice(text: str, begin: str, end: str, body: str) -> str:

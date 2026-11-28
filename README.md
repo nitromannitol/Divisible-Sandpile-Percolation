@@ -9,10 +9,12 @@ A Lean 4 formalization of the paper
 > [*Quantitative explosion and percolation of the divisible sandpile*](https://arxiv.org/abs/2609.02829),
 > arXiv:2609.02829.
 
-Every labelled theorem, lemma, proposition and corollary of the paper is stated in Lean and proved,
-with no `sorry` and only the standard axioms. The results that the paper quotes from other works
-are proved in Lean as well. The three main theorems therefore hold with no hypothesis beyond the
-setting of the paper.
+The divisible sandpile on `ℤᵈ` starts from independent random masses; every site holding more than
+one unit keeps one and shares the excess equally among its neighbours. The paper shows that the set
+of toppled sites percolates at every mean close to the critical value one, and finds the growth and
+scaling limits of the toppled mass at mean one. Every labelled result of the paper is proved in
+Lean, with no `sorry` and only the standard axioms. The results that the paper quotes from other
+works are proved too, so nothing beyond the setting of the paper is assumed.
 
 ## The paper
 
@@ -107,9 +109,75 @@ How to read the statements:
 
 The paper has 58 labelled theorems, lemmas, propositions and corollaries. Each is stated in
 [`Sandpile/Frozen/`](Sandpile/Frozen/) and proved; a statement in several parts is stated one part
-per declaration. [`CORRESPONDENCE.md`](CORRESPONDENCE.md#frozen-surface) maps each label of the
-paper to its Lean declaration and records where the form of a Lean statement differs from the
-paper's.
+per declaration. The table gives one declaration for each; where the repository also states a
+result without cited hypotheses, it gives that form. The declarations marked † take results of
+other works as explicit hypotheses. Each of these results is proved in
+[`Sandpile/External/`](Sandpile/External/), so every numbered result holds with no hypothesis
+beyond the setting of the paper. Here `u_t` is the odometer and `ζ = (σ − 1)/(2d)` the centred mass.
+
+| Paper | Lean declaration | Content |
+| --- | --- | --- |
+| Theorem 1.1 | `Sandpile.percolation_below_criticality_proved` | The toppled set percolates at every mean close enough to one. |
+| Theorem 1.2 | `Sandpile.critical_level_percolation_proved` | At mean one, the level set `{u_t > c h(t)}` percolates for all large `t`. |
+| Theorem 1.3 | the ten declarations of the table above | Growth and scaling limits of the odometer at mean one. |
+| Lemma 2.1 | `Sandpile.Frozen.odometer_recursion` | The recursion `u_{n+1}(x) = ((1/2d) Σ_{y∼x} u_n(y) + ζ(x))₊`. |
+| Theorem 2.2 | `Sandpile.Frozen.random_walk_representation` | `u_n` is the value of an optimal-stopping problem for the random walk (Bou-Rabee, Peres and Sava-Huss, Theorem 3.2). |
+| Lemma 2.3 | `Sandpile.Frozen.odometer_derivative` | The derivative of `u_n(x)` in the mass at `z` is the expected number of visits to `z` before the optimal stopping time. |
+| Lemma 2.4 | `Sandpile.Frozen.reflection_increment` | `E u_t(0)` is nondecreasing and concave in `t`, with an explicit increment. |
+| Lemma 2.5 | `Sandpile.Frozen.difference_representation` | `u_t − V_t` as an optimal-stopping value, where `V_t` is linear in the masses. |
+| Proposition 2.6 | `Sandpile.brownian_optimal_stopping_proved` | The Brownian optimal-stopping representation of the continuum value. |
+| Lemma 3.1 | `Sandpile.Frozen.d4_double_heat_kernel` † | In `d = 4`, `Σ_{a,b<t} p_{a+b}(x, y) = (4/π²) log(t/(1 + \|x − y\|²)) + O(1)`. |
+| Lemma 3.2 | `Sandpile.Frozen.weighted_exp_concentration` | Exponential concentration for functions of independent variables with weighted bounded differences. |
+| Proposition 3.3 | `Sandpile.Frozen.finite_time_concentration_scale` | `u_t(x)` is convex and Lipschitz in the masses, and concentrates at its fluctuation scale. |
+| Lemma 3.5 | `Sandpile.Frozen.convex_linear_bound` | A second-moment bound for a coordinatewise convex function minus its linear part. |
+| Lemma 3.6 | `Sandpile.Frozen.localization_killing` | The error made by killing the odometer outside a set `D`. |
+| Corollary 3.7 | `Sandpile.Frozen.mean_localization` | Killing outside a box of side `AR` changes `E u_t` by a factor at most `C e^{−cA²/T}`. |
+| Lemma 3.8 | `Sandpile.Frozen.brownian_ball_localization` † | The same localization for the Brownian value, `d < 4`. |
+| Lemma 3.9 | `Sandpile.Frozen.sobolev_tightness` † | Tightness in `H^(−s)_loc` from polynomial decay of covariances. |
+| Theorem 4.1 | `Sandpile.Frozen.critical_toppling` † | Lower tail of `u_t(0)` at the critical scale `t^((4−d)/4)`, `d ≤ 3`. |
+| Corollary 4.2 | `Sandpile.Frozen.critical_mean_one` † | `P(u_t(0) ≤ t^γ) ≤ C t^(−α)` for every `γ < (4 − d)/4`. |
+| Proposition 4.3 | `Sandpile.Frozen.heat_potential_invariance` | Invariance principle for the heat potential. |
+| Proposition 4.5 | `Sandpile.continuum_value_self_similar_proved` | Self-similarity and exponential moments of the continuum value `𝒰`. |
+| Corollary 4.6 | `Sandpile.dlt4_mean_asymptotic_proved` | `E u_t(0) ∼ E 𝒰(1, 0) t^((4−d)/4)`, with the matching variance asymptotics. |
+| Proposition 4.7 | `Sandpile.Frozen.fixed_scale_crossings` † | Crossings of rectangles at a fixed scale have probability bounded below. |
+| Lemma 4.8 | `Sandpile.Frozen.finite_scale_extraction` † | The crossings are realized by finitely many scales of the field. |
+| Theorem 4.9 | `Sandpile.Frozen.limiting_odometer_crossing` † | A level set of the localized continuum value crosses prescribed rectangles with high probability. |
+| Theorem 4.10 | `Sandpile.d23_critical_level_percolation_proved` | Critical level-set percolation for `d ∈ {2, 3}`. |
+| Theorem 5.1 | `Sandpile.Frozen.critical_toppling_d4` | Logarithmic growth of the odometer at mean one in dimension four. |
+| Corollary 5.2 | `Sandpile.Frozen.d4_log_mean_lower` | `E u_t(0) ≥ c log t` in dimension four. |
+| Lemma 5.3 | `Sandpile.Frozen.d4_difference_tail` | Upper tail of `u_t − V_t` in dimension four. |
+| Proposition 5.4 | `Sandpile.Frozen.d4_pointwise_linearization` | Exponential concentration of `u_t(x) − E u_t(0) − V_t(x)`. |
+| Proposition 5.5 | `Sandpile.Frozen.d4_one_point_gaussian` | Gaussian fluctuations of `u_t(0)` at the scale `√(log t)`. |
+| Proposition 5.6 | `Sandpile.Frozen.d4_diffusive_tightness` † | Tightness of the centred fields in `H^(−s)_loc(ℝ⁴)` at diffusive times. |
+| Proposition 5.7 | `Sandpile.Frozen.d4_superdiffusive_limit` † | Convergence to the membrane model at the times `⌊R^α⌋`, `α > 2`. |
+| Lemma 5.8 | `Sandpile.Frozen.d4_soft_bottleneck` | A smooth approximation of the left-to-right bottleneck of a field on a planar rectangle. |
+| Theorem 5.9 | `Sandpile.d4_ball_green_crossing` | A uniform crossing estimate for the ball-killed Green field. |
+| Lemma 5.10 | `Sandpile.Frozen.d4_finite_range_lower_bound` | A lower bound for the odometer by a field of finite range. |
+| Lemma 5.11 | `Sandpile.Frozen.d4_exit_average_concentration` | Concentration of the exit averages `Y_r(z)`. |
+| Theorem 5.12 | `Sandpile.d4_critical_level_percolation` | Critical level-set percolation in dimension four. |
+| Theorem 6.1 | `Sandpile.Frozen.dgt4_height_lower` | `E u_t(0) ≥ c (log t)^(2/d)` for `d ≥ 5`. |
+| Corollary 6.2 | `Sandpile.Frozen.dgt4_mean_lower` | The same lower bound for every integrable nondegenerate law. |
+| Proposition 6.3 | `Sandpile.Frozen.dgt4_height_lower_stretched` | A sharper lower bound under a stretched-exponential lower tail. |
+| Lemma 6.4 | `Sandpile.Frozen.dgt4_green_scenery_tail` | Lower tail of the Green-weighted sum of the masses. |
+| Lemma 6.5 | `Sandpile.Frozen.dgt4_smoothed_odometer_tail` | Lower tail of the smoothed odometer. |
+| Theorem 6.6 | `Sandpile.Frozen.dgt4_height_upper_tail` | `E u_t(0) ≤ C (log t)^(1/min{γ, d/2})` under a lower-tail bound of order `γ`. |
+| Theorem 6.7 | `Sandpile.Frozen.dgt4_diffusive_membrane` † | Diffusive limits of the odometer: weighted membrane fields. |
+| Proposition 6.8 | `Sandpile.Frozen.weighted_membrane_limit` † | Scaling limit of time-weighted sums of the evolved masses. |
+| Proposition 6.9 | `Sandpile.Frozen.dgt4_linearization` † | Asymptotic linearization of the odometer. |
+| Lemma 6.10 | `Sandpile.Frozen.dgt4_last_visits` | An asymptotic for the last visits of simple random walk. |
+| Proposition 6.11 | `Sandpile.Frozen.dgt4_contact_asymptotics` † | `P(u_n(0) = 0) ∼ G(0, 0) κ/n`. |
+| Lemma 6.12 | `Sandpile.Frozen.dgt4_origin_frozen` | Comparison with the odometer killed at the origin. |
+| Lemma 6.13 | `Sandpile.Frozen.dgt4_path_survival` † | A survival probability limit and a covariance bound. |
+| Lemma 6.14 | `Sandpile.Frozen.dgt4_linearization_from_survival` † | Linearization of the odometer from the survival probabilities. |
+| Theorem 6.15 | `Sandpile.Frozen.dgt4_many_limits` † | A law of the masses with a continuum of diffusive subsequential limits. |
+| Lemma 6.16 | `Sandpile.Frozen.dgt4_localization` | `u_t` on a finite set depends mainly on the masses nearby. |
+| Lemma 6.17 | `Sandpile.Frozen.dgt4_level_shift_decoupling` | Decoupling of low-level events at distant boxes. |
+| Lemma 6.18 | `Sandpile.Frozen.dgt4_cascade` | A multiscale bound on the probability of low crossings. |
+| Lemma 6.19 | `Sandpile.Frozen.dgt4_blocking_to_crossing` † | A box not connected to infinity forces a `∗`-connected crossing of an annulus. |
+| Theorem 6.20 | `Sandpile.Frozen.dgt4_nontriviality` † | Critical level-set percolation for `d ≥ 5`. |
+
+[`CORRESPONDENCE.md`](CORRESPONDENCE.md) maps each label of the paper to all its Lean declarations
+and records where the form of a Lean statement differs from the paper's.
 
 ## Corrections
 
@@ -151,9 +219,9 @@ bibliography and figures in [`paper/arxiv/`](paper/arxiv/).
   [`SandpileAudit/`](SandpileAudit/) contains one intentional `sorry` at the statement, which the
   matching solution proves.
 - **Standard axioms only.** [`Sandpile/Meta/AxiomsAudit.lean`](Sandpile/Meta/AxiomsAudit.lean)
-  prints the axioms of the main theorems, and `python3 tools/check_axioms.py` checks the axiom
-  closure of every registered statement: exactly `propext`, `Classical.choice` and `Quot.sound`.
-- **Pinned statements.** Each statement of the paper is registered in
+  prints the axioms of the main theorems, and `python3 tools/check_axioms.py` checks that every
+  statement in the manifest depends only on `propext`, `Classical.choice` and `Quot.sound`.
+- **Pinned statements.** Each statement of the paper is listed in
   [`ledger/manifest.yaml`](ledger/manifest.yaml), with the SHA-256 of its Lean text, its line range
   in `paper/sandpile.tex` and its label; `tools/check_manifest.py` checks the hashes.
   [`CERTIFICATE.md`](CERTIFICATE.md) records the build and the axiom closure of each statement.
@@ -174,14 +242,7 @@ bibliography and figures in [`paper/arxiv/`](paper/arxiv/).
 
 <!-- STATUS-BEGIN (generated by tools/sync_docs.py) -->
 
-Status: **112 registered statements: 103 `PROVED/SEALED`, proved here, and 9 `FROZEN`, cited results recorded as hypotheses.**  The 103 `PROVED/SEALED` nodes are machine-checked and no proved
-node's axiom closure contains `sorryAx`.  The 9 `FROZEN` nodes are cited results, stated in
-`Sandpile/External/` and carried as explicit hypotheses by the frozen
-theorems that use them; `ASSUMPTIONS.md` identifies those also proved here.  Run
-`python3 tools/check_axioms.py` to confirm.  Counts here are generated
-from `ledger/manifest.yaml` by `python3 tools/sync_docs.py`; do not
-edit them by hand and do not trust a count in prose that the checkers
-have not confirmed.
+The manifest `ledger/manifest.yaml` pins the text of 112 statements. 103 are theorems, and every one is proved. The other 9 are results quoted from other works, which some theorems take as hypotheses; each of them is also proved in the repository, and `ASSUMPTIONS.md` gives the details. This paragraph is generated from the manifest by `python3 tools/sync_docs.py`.
 
 <!-- STATUS-END -->
 
@@ -215,9 +276,9 @@ PyYAML, `pip install pyyaml`):
 lake build Sandpile.Meta.AxiomsAudit   # the axioms of the main theorems
 lake build SandpileAudit               # the comparator challenges and solutions
 python3 tools/check_manifest.py        # statement hashes; no sorry, admit or axiom
-python3 tools/check_axioms.py          # the axiom closure of every registered statement
+python3 tools/check_axioms.py          # the axioms of every statement in the manifest
 python3 tools/check_warnings.py        # the build emits no warning
-python3 tools/check_coverage.py        # every labelled result of the paper is registered
+python3 tools/check_coverage.py        # every labelled result of the paper is in the manifest
 python3 tools/check_constants.py       # existential constants are not bound after paper parameters
 python3 tools/check_clauses.py         # paper assertions against Lean conjuncts
 python3 tools/check_exponents.py       # paper exponents against Lean exponents
@@ -256,7 +317,7 @@ Sandpile/
   Basic.lean, Law.lean, Walk.lean
                           the odometer and toppled set, the mass laws, the walk and its kernels
 SandpileAudit/            the mathlib-only comparator pairs, with README.md and COMPARATOR_RUNS.md
-ledger/manifest.yaml      one row per registered statement: hash, paper lines, state
+ledger/manifest.yaml      one entry per statement: hash, paper lines, state
 paper/                    sandpile.tex (corrected), sandpile-arxiv.tex, CHANGES_FROM_ARXIV.md
 tools/                    the checkers and generators listed under Building
 CORRESPONDENCE.md         paper and Lean, statement by statement
@@ -266,9 +327,9 @@ formalization.yaml        the disclosure of models, tooling, cost and review
 
 ## How this was built
 
-The Lean code was written with AI assistance, using models from Anthropic (Claude) and
-DeepSeek, under the direction of the author. Every proof is checked by the Lean kernel. The
-models, tooling, cost and review status are disclosed in [`formalization.yaml`](formalization.yaml),
+The Lean code was written with AI assistance, using models from Anthropic (Claude) and DeepSeek,
+under the direction of Ahmed Bou-Rabee. Every proof is checked by the Lean kernel. The models,
+tooling, cost and review status are recorded in [`formalization.yaml`](formalization.yaml),
 following the [mathlib-initiative](https://github.com/mathlib-initiative/formalization.yaml)
 standard.
 

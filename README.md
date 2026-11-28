@@ -131,7 +131,7 @@ beyond the setting of the paper. Here `u_t` is the odometer and `ζ = (σ − 1)
 | Proposition 3.3 | `Sandpile.Frozen.finite_time_concentration_scale` | `u_t(x)` is convex and Lipschitz in the masses, and concentrates at its fluctuation scale. |
 | Lemma 3.5 | `Sandpile.Frozen.convex_linear_bound` | A second-moment bound for a coordinatewise convex function minus its linear part. |
 | Lemma 3.6 | `Sandpile.Frozen.localization_killing` | The error made by killing the odometer outside a set `D`. |
-| Corollary 3.7 | `Sandpile.Frozen.mean_localization` | Killing outside a box of side `AR` changes `E u_t` by a factor at most `C e^{−cA²/T}`. |
+| Corollary 3.7 | `Sandpile.Frozen.mean_localization` | Killing outside a box of side `AR` lowers `E u_t` by at most `C e^{−cA²/T} E u_t(0)`. |
 | Lemma 3.8 | `Sandpile.Frozen.brownian_ball_localization` † | The same localization for the Brownian value, `d < 4`. |
 | Lemma 3.9 | `Sandpile.Frozen.sobolev_tightness` † | Tightness in `H^(−s)_loc` from polynomial decay of covariances. |
 | Theorem 4.1 | `Sandpile.Frozen.critical_toppling` † | Lower tail of `u_t(0)` at the critical scale `t^((4−d)/4)`, `d ≤ 3`. |

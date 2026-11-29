@@ -3,7 +3,7 @@ import Sandpile.Support.Increment
 import Sandpile.Support.Smoothed
 import Sandpile.Support.Concentration
 import Sandpile.Support.SceneryBridge
-import LatticeProb.Prob.HarrisVariants
+import LatticeProb.Prob.HarrisInequality.HarrisVariants
 
 /-!
 # The increment bound from a finite negative ball

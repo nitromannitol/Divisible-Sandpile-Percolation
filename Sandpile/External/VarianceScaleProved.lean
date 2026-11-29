@@ -1,7 +1,7 @@
 import Sandpile.External.VarianceScale
-import LatticeProb.Walk.VarianceScale
-import LatticeProb.Walk.WindowD4
-import LatticeProb.Walk.Correlation
+import LatticeProb.Walk.GreenAndPotential.VarianceScale
+import LatticeProb.Walk.GreenAndPotential.WindowD4
+import LatticeProb.Walk.GreenAndPotential.Correlation
 
 /-!
 # The finite-time variance scale is proved

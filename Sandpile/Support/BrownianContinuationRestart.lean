@@ -1,7 +1,7 @@
 import Sandpile.Support.BrownianContinuationPayoff
 import Sandpile.Support.BrownianContinuationAtStopping
 import Sandpile.Support.BrownianRestart
-import LatticeProb.Prob.BrownianRestartLaw
+import LatticeProb.Prob.BrownianPathLaws.BrownianRestartLaw
 
 /-!
 # Expected payoff of a restarted Brownian rule

@@ -1,6 +1,6 @@
 import Sandpile.Walk
-import LatticeProb.Walk.Ball
-import LatticeProb.Support.ContSums
+import LatticeProb.Walk.GreenAndPotential.Ball
+import LatticeProb.Analysis.Elementary.ContSums
 
 /-!
 # Radial sums with a real exponent

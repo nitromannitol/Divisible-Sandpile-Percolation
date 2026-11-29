@@ -1,4 +1,4 @@
-import LatticeProb.Prob.WeightedCLT
+import LatticeProb.Prob.MomentInequalities.WeightedCLT
 import Sandpile.Support.SceneryBridge
 import Sandpile.Support.FiniteCoord
 

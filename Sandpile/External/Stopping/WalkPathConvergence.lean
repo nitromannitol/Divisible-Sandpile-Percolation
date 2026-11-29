@@ -1,5 +1,5 @@
 import Sandpile.External.Stopping.WalkTightness
-import LatticeProb.Bonanno.ReflectedGMS.Limit.PathLawFiniteDimensionalConvergence
+import LatticeProb.Walk.ReflectedGMS.Limit.PathLawFiniteDimensionalConvergence
 
 /-!
 # Reduction of rescaled walk path convergence

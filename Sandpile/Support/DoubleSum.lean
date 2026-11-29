@@ -1,5 +1,5 @@
-import LatticeProb.Walk.WindowD4
-import LatticeProb.Walk.GreenSq
+import LatticeProb.Walk.GreenAndPotential.WindowD4
+import LatticeProb.Walk.GreenAndPotential.GreenSq
 
 /-!
 # Paired time-step estimates for doubled sums

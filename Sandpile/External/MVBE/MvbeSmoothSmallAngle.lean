@@ -1,5 +1,5 @@
 import Mathlib
-import LatticeProb.Prob.MehlerSmoothing
+import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
 import Sandpile.External.MVBE.MehlerSmoothingN
 import Sandpile.External.MVBE.MvbeRegularClass
 import Sandpile.External.MVBE.MvbeSmoothing

@@ -1,6 +1,6 @@
 import Sandpile.Support.FiniteCoord
-import LatticeProb.Prob.LaplaceTransform
-import LatticeProb.Prob.WeightedConc
+import LatticeProb.Prob.MomentInequalities.LaplaceTransform
+import LatticeProb.Prob.MomentInequalities.WeightedConc
 import Sandpile.Support.Norms
 
 /-!

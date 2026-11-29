@@ -1,7 +1,7 @@
 import Sandpile.Support.Kernel
 import Sandpile.External.VarianceScaleProved
-import LatticeProb.Walk.SRWSup
-import LatticeProb.Walk.Series
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWSup
+import LatticeProb.Walk.SimpleRandomWalkKernels.Series
 
 /-!
 # The supremum of the truncated Green kernel in dimensions one to three

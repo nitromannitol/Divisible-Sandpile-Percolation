@@ -1,7 +1,7 @@
 import Sandpile.External.RSW.ArmBridge
 import Sandpile.External.RSW.EdgePathProbability
 import Sandpile.External.RSW.DualLaw
-import LatticeProb.Bonanno.LQGMetric.Gaussian.AssociationSqrt
+import LatticeProb.LQG.Metric.Gaussian.AssociationSqrt
 
 /-!
 # Decomposition of a bridge with an arbitrary offset

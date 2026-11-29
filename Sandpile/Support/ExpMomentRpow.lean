@@ -1,4 +1,4 @@
-import LatticeProb.Prob.SubGaussian
+import LatticeProb.Prob.MomentInequalities.SubGaussian
 
 /-! # Power Moments from an Exponential Moment
 

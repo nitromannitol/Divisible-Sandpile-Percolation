@@ -1,4 +1,4 @@
-import LatticeProb.Support.TimeCut
+import LatticeProb.Analysis.Elementary.TimeCut
 import Sandpile.Support.ContSmallTime
 import Sandpile.Support.ContLcltTwo
 import Sandpile.Support.ContDominated

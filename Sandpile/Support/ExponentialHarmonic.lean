@@ -1,5 +1,5 @@
 import Sandpile.Support.UniformTail
-import LatticeProb.Walk.WindowD4
+import LatticeProb.Walk.GreenAndPotential.WindowD4
 
 /-!
 # The exponentially cut off harmonic sum is close to a logarithm

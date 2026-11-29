@@ -1,4 +1,4 @@
-import LatticeProb.Walk.ExteriorDirichlet
+import LatticeProb.Walk.SimpleRandomWalkKernels.ExteriorDirichlet
 import Sandpile.Support.RefinedIncrement
 import Sandpile.Support.D4Difference
 

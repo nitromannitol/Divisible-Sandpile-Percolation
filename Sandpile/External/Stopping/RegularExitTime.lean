@@ -1,4 +1,4 @@
-import LatticeProb.Prob.BrownianOpenExit
+import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExit
 import Mathlib
 
 /-!

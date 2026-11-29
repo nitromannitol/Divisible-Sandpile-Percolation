@@ -1,5 +1,5 @@
 import Sandpile.Support.LinReturn
-import LatticeProb.Prob.EfronSteinInequality
+import LatticeProb.Prob.MomentInequalities.EfronSteinInequality
 
 /-!
 # Covariance of the survival indicators at two times

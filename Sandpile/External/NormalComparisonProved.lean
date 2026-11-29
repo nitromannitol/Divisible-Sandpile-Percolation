@@ -1,5 +1,5 @@
 import Sandpile.External.NormalComparison
-import LatticeProb.Prob.NormalComparisonExists
+import LatticeProb.Prob.GaussianComparisonInequalities.NormalComparisonExists
 
 /-!
 # The normal comparison inequality is proved

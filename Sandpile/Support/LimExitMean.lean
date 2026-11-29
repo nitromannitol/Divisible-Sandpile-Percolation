@@ -1,5 +1,5 @@
 import Sandpile.Support.LimExitTail
-import LatticeProb.Prob.BrownianExitTime
+import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
 
 /-!
 # Geometric decay of the mean ball-exit overshoot

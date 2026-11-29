@@ -1,5 +1,5 @@
 import Sandpile.External.PittGaussianFKG
-import LatticeProb.Prob.GaussAssociationFun
+import LatticeProb.Prob.GaussianComparisonInequalities.GaussAssociationFun
 import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
 
 /-!

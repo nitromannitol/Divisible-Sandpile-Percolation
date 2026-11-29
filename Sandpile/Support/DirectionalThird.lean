@@ -1,4 +1,4 @@
-import LatticeProb.Analysis.SoftStability
+import LatticeProb.Analysis.SmoothMaximum.SoftStability
 import Mathlib.Analysis.Calculus.Taylor
 
 /-!

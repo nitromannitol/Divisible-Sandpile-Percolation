@@ -1,6 +1,6 @@
 import Sandpile.External.GreenBoundsHigh
 import Sandpile.External.VarianceScaleProved
-import LatticeProb.Walk.GreenPointwise
+import LatticeProb.Walk.GreenAndPotential.GreenPointwise
 
 /-!
 # The high-dimensional Green estimates are proved

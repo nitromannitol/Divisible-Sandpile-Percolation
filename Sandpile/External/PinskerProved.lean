@@ -1,5 +1,5 @@
 import Sandpile.External.Pinsker
-import LatticeProb.Prob.Pinsker
+import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.Pinsker
 
 /-!
 # Pinsker's inequality is proved

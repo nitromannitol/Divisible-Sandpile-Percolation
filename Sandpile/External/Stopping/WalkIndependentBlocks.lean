@@ -1,6 +1,6 @@
 import Sandpile.External.Stopping.IndependentBlocks
 import Sandpile.External.LocalCLT
-import LatticeProb.Walk.Markov
+import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
 
 /-!
 # Independent sums of lattice walk increments

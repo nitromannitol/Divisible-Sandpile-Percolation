@@ -2,7 +2,7 @@ import Mathlib
 import Sandpile.External.MVBE.MvbeRegularClass
 import Sandpile.External.MVBE.MvbeClassLayer
 import Sandpile.External.MVBE.MvbeSteinExpectation
-import LatticeProb.Prob.MehlerSmoothing
+import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
 import Sandpile.External.MVBE.MehlerInterpolation
 import Sandpile.External.MVBE.MvbeSmoothing
 import Sandpile.External.MVBE.MvbeImageClass

@@ -1,5 +1,5 @@
 import Sandpile.Continuum.WhiteNoise
-import LatticeProb.Prob.BrownianMarkov
+import LatticeProb.Prob.BrownianPathLaws.BrownianMarkov
 import Mathlib
 
 /-!

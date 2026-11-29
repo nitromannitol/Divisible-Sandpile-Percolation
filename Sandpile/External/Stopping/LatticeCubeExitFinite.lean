@@ -1,5 +1,5 @@
 import Sandpile.External.Stopping.WalkFiniteExit
-import LatticeProb.Bonanno.MatedCRTHarmonic.Markov.HitTime
+import LatticeProb.LQG.MatedCRT.Markov.HitTime
 
 /-!
 # Finite lattice cube exits

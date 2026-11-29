@@ -1,5 +1,5 @@
 import Sandpile.External.Stopping.PathPastFuture
-import LatticeProb.Prob.ContinuousStoppedPath
+import LatticeProb.Prob.StoppedPathExitTrials.ContinuousStoppedPath
 
 /-!
 # The sigma-algebra of a stopped path

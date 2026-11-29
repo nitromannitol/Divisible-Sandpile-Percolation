@@ -1,5 +1,5 @@
 import LatticeProb.Gauss.Coords
-import LatticeProb.Prob.GaussLipConcentration
+import LatticeProb.Prob.GaussianComparisonInequalities.GaussLipConcentration
 import Mathlib.Probability.Martingale.Convergence
 import Mathlib.Probability.Process.Filtration
 import Mathlib.Probability.ProductMeasure

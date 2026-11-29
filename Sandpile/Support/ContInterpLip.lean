@@ -1,5 +1,5 @@
 import Sandpile.Support.ContInterpBound
-import LatticeProb.Support.ContSums
+import LatticeProb.Analysis.Elementary.ContSums
 
 /-!
 # Lipschitz bound for the one-dimensional mesh interpolation

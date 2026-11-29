@@ -1,5 +1,5 @@
-import LatticeProb.Site
-import LatticeProb.IID
+import LatticeProb.Lattice.Site
+import LatticeProb.Prob.ProductMeasuresAndResampling.IID
 
 /-! # Divisible Sandpile Basics
 

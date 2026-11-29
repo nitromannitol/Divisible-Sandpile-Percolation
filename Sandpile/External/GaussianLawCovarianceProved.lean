@@ -1,5 +1,5 @@
 import Sandpile.External.GaussianLawCovariance
-import LatticeProb.Prob.GaussianLaw
+import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.GaussianLaw
 
 /-!
 # Gaussian law determined by covariance, proved

@@ -3,7 +3,7 @@ import Sandpile.Support.D4CritLocalize
 import Sandpile.Support.D4CritStep1
 import Sandpile.Support.D4CritExitProb
 import Sandpile.Frozen.CriticalTopplingD4
-import LatticeProb.Prob.SubGaussian
+import LatticeProb.Prob.MomentInequalities.SubGaussian
 
 /-!
 # Step 1a of the dimension-four percolation proof

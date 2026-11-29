@@ -1,7 +1,7 @@
 import Sandpile.Support.FiniteRange
 import Sandpile.Support.FiniteLindeberg
 import Sandpile.External.BallGreenBounds
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 
 /-!
 # Finite-coordinate representations of the cut-off ball Green field

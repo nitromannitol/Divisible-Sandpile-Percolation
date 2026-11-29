@@ -1,7 +1,7 @@
 import Sandpile.External.Stopping.QuantileStoppingLaw
 import Mathlib.Probability.Kernel.CondDistrib
 import Mathlib.MeasureTheory.Function.FactorsThrough
-import LatticeProb.Prob.EfronSteinSigma
+import LatticeProb.Prob.MomentInequalities.EfronSteinSigma
 
 /-!
 # Conditional expectations and adapted clock distributions

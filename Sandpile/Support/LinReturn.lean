@@ -1,5 +1,5 @@
-import LatticeProb.Walk.Markov
-import LatticeProb.Walk.HitProb
+import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
+import LatticeProb.Walk.GreenAndPotential.HitProb
 import Sandpile.Walk
 import Sandpile.Support.StrongMarkov
 import Sandpile.Support.HitProb

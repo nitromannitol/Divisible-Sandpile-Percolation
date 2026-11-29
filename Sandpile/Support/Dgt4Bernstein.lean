@@ -1,5 +1,5 @@
-import LatticeProb.Prob.EfronStein
-import LatticeProb.Prob.Bernstein
+import LatticeProb.Prob.MomentInequalities.EfronStein
+import LatticeProb.Prob.BernsteinMomentBounds.Bernstein
 
 /-! # Bernstein Concentration for Bounded Lipschitz Functions
 

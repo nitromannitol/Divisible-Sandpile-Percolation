@@ -1,6 +1,6 @@
 import Sandpile.Continuum.Stopping
 import Sandpile.Support.ContinuumPlanar
-import LatticeProb.Prob.BrownianExitTime
+import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
 
 /-!
 # The ball Green function in occupation-density form

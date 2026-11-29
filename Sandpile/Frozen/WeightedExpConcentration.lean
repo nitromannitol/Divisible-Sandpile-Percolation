@@ -1,5 +1,5 @@
-import LatticeProb.Prob.LpSmooth
-import LatticeProb.Prob.WeightedConc
+import LatticeProb.Prob.MomentInequalities.LpSmooth
+import LatticeProb.Prob.MomentInequalities.WeightedConc
 import Sandpile.Support.Norms
 
 /-!

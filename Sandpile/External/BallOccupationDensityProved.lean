@@ -2,7 +2,7 @@ import Sandpile.External.BallOccupationDensity
 import Sandpile.External.PittGaussianFKGProved
 import Sandpile.Frozen.LimitingOdometerCrossing
 import Sandpile.Frozen.D23CriticalLevelPercolation
-import LatticeProb.Prob.BrownianBallOccupation
+import LatticeProb.Prob.BrownianPathLaws.BrownianBallOccupation
 
 /-!
 # The occupation density of a ball, proved

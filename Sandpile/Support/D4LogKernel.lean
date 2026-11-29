@@ -1,5 +1,5 @@
 import Sandpile.Support.D4LogPower
-import LatticeProb.Prob.NegSobolevTightness
+import LatticeProb.Prob.TotalVariationAndPhaseConvergence.NegSobolevTightness
 
 /-!
 # Integrability and averaging of the logarithmic kernel

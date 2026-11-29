@@ -1,6 +1,6 @@
 import Sandpile.Support.KernelSymmetry
 import Sandpile.Support.RectangleTranspose
-import LatticeProb.Prob.Harris
+import LatticeProb.Prob.HarrisInequality.Harris
 
 /-!
 # Symmetry and association for planar lattice fields

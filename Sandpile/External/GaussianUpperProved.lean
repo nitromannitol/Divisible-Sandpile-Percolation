@@ -1,6 +1,6 @@
 import Sandpile.External.HeatKernelBounds
 import Sandpile.External.MaxDisplacementProved
-import LatticeProb.Walk.SRWGaussBound
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWGaussBound
 
 /-!
 # The Gaussian upper bound on the random-walk heat kernel, proved

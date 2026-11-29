@@ -1,4 +1,4 @@
-import LatticeProb.Prob.BrownianOpenExitStopping
+import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExitStopping
 import Sandpile.External.Stopping.SandpileBrownianCubeExit
 import Sandpile.External.Stopping.CubeStoppedPathLimit
 import Sandpile.External.Stopping.RightFiltrationKilledValue

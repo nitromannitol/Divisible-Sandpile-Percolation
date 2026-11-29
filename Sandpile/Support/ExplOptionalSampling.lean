@@ -1,6 +1,6 @@
 import Mathlib
-import LatticeProb.Prob.StoppingDyadic
-import LatticeProb.Prob.BrownianRestartIntegral
+import LatticeProb.Prob.BrownianExcursions.StoppingDyadic
+import LatticeProb.Prob.BrownianPathLaws.BrownianRestartIntegral
 
 /-!
 # Bounded optional sampling and an integrable Brownian restart identity

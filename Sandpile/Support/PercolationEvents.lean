@@ -1,5 +1,5 @@
 import Sandpile.Support.ExteriorBoundary
-import LatticeProb.Prob.Translation
+import LatticeProb.Prob.ProductMeasuresAndResampling.Translation
 
 /-!
 # Measurability and translation invariance of odometer percolation

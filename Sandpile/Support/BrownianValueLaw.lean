@@ -1,6 +1,6 @@
 import Sandpile.Support.BrownianPolynomialReward
 import Sandpile.Support.PathStoppingPayoffLaw
-import LatticeProb.Prob.BrownianRestartLaw
+import LatticeProb.Prob.BrownianPathLaws.BrownianRestartLaw
 
 /-!
 # Stopping values and continuous path laws

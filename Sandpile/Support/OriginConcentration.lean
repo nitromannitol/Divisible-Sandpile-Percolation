@@ -1,6 +1,6 @@
 import Sandpile.Support.OriginKernel
 import Sandpile.Support.OriginProfile
-import LatticeProb.Prob.WeightedConc
+import LatticeProb.Prob.MomentInequalities.WeightedConc
 import Sandpile.Support.Norms
 import Sandpile.External.GreenBoundsHigh
 

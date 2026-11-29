@@ -49,7 +49,7 @@ related_formalizations:
     note: >-
       Lattice-Probability (LatticeProb), a separate Lean library by the same
       author, pinned as a git dependency at commit
-      751040ea092fcf9ae7de4edb7e4f89af4c5291ec. The formalization uses it for
+      4813e841be22ce80bb1ad2d24ba606a63eb98b8a. The formalization uses it for
       the lattice and walk vocabulary and for general probability and analysis.
 
 status:

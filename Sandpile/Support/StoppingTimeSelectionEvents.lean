@@ -1,4 +1,4 @@
-import LatticeProb.Prob.BrownianStrongMarkov
+import LatticeProb.Prob.BrownianPathLaws.BrownianStrongMarkov
 
 /-!
 # Events selecting a stopped continuation

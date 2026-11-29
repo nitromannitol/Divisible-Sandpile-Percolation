@@ -1,5 +1,5 @@
 import Sandpile.Support.LimLaw
-import LatticeProb.Prob.GaussianLaw
+import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.GaussianLaw
 
 /-!
 # The joint law determines the law of the finite-scale maximum

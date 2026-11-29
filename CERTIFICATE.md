@@ -25,7 +25,7 @@ result is assumed, and every main theorem also holds without hypotheses.
 |---|---|
 | Lean toolchain | `leanprover/lean4:v4.35.0-rc2` |
 | Mathlib revision | `065356127b1dc0016f66b7283ce0ce2c4055aa55` |
-| Lattice-Probability revision | `751040ea092fcf9ae7de4edb7e4f89af4c5291ec` |
+| Lattice-Probability revision | `4813e841be22ce80bb1ad2d24ba606a63eb98b8a` |
 | Paper (`paper/sandpile.tex`) SHA-256 | `886793b75289a92d7acbbf93231f5b86a6b1eae1e444e64751a08193e707d5ca` |
 | Build | succeeded, 11408 jobs |
 | Build warnings in this repository's modules | 0 |

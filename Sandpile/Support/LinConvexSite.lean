@@ -1,6 +1,6 @@
 import Sandpile.Frozen.ConvexLinearBound
 import Sandpile.Support.LinL2Split
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 
 /-!
 # The convex-linear bound read on a finite set of sites of the lattice field

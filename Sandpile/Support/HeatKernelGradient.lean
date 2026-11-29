@@ -1,6 +1,6 @@
 import Sandpile.External.GaussianUpperProved
 import Sandpile.External.VarianceScaleProved
-import LatticeProb.Walk.GenGrad
+import LatticeProb.Walk.SimpleRandomWalkKernels.GenGrad
 
 /-!
 # The same-parity heat-kernel gradient in the Euclidean metric

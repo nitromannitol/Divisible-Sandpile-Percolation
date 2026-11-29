@@ -1,5 +1,5 @@
 import Sandpile.External.Stopping.TimeChange
-import LatticeProb.Walk.ConstantStepContinuous
+import LatticeProb.Walk.GraphClocks.ConstantStepContinuous
 
 /-!
 # Continuity of the interpolated walk

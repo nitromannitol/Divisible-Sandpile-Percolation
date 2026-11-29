@@ -3,7 +3,7 @@ import Sandpile.Support.ContHeatPotential
 import Sandpile.Support.ContGreenIncrementSum
 import Sandpile.Support.ContPairedGradient
 import Sandpile.Support.ContInterpBound
-import LatticeProb.Support.ContSums
+import LatticeProb.Analysis.Elementary.ContSums
 
 /-!
 # `ℓ²` Bound on the Coefficient-Vector Increment

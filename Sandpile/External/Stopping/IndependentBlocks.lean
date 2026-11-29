@@ -1,4 +1,4 @@
-import LatticeProb.Prob.Blocks
+import LatticeProb.Prob.MomentInequalities.Blocks
 import LatticeProb.Walk.Infinite
 
 /-!

@@ -1,6 +1,6 @@
-import LatticeProb.Analysis.SoftStability
+import LatticeProb.Analysis.SmoothMaximum.SoftStability
 import Mathlib.MeasureTheory.Integral.Bochner.Set
-import LatticeProb.Prob.ExponentialMoments
+import LatticeProb.Prob.MomentInequalities.ExponentialMoments
 
 /-!
 # Integral comparison for exponentially stable envelopes

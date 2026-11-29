@@ -3,7 +3,7 @@ import Sandpile.Support.Dgt4ABandLawNormalized
 import Sandpile.Support.Dgt4ABandLawDensity
 import Sandpile.Support.Dgt4ABandLawLower
 import Sandpile.Support.Dgt4ABandLawParameters
-import LatticeProb.Walk.SRWPos
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWPos
 
 /-!
 # The many-limits theorem, assembled

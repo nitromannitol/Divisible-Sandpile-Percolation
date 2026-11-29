@@ -1,5 +1,5 @@
 import Sandpile.External.Stopping.SandpileBrownianCubeExit
-import LatticeProb.Prob.BrownianPathCoords
+import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
 
 /-!
 # Almost-sure regularity of Brownian cube exits

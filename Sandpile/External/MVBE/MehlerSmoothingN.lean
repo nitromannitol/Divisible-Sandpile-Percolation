@@ -1,5 +1,5 @@
 import Mathlib
-import LatticeProb.Prob.MehlerSmoothing
+import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
 
 /-!
 # Mehler smoothing calculus in dimension `d`

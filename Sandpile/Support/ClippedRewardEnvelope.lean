@@ -1,6 +1,6 @@
 import Sandpile.Support.ClippedRewardUniform
 import Sandpile.Support.BrownianPolynomialReward
-import LatticeProb.Prob.GaussSupTailField
+import LatticeProb.Prob.GaussianComparisonInequalities.GaussSupTailField
 
 /-!
 # Integrable envelopes for clipped reward differences

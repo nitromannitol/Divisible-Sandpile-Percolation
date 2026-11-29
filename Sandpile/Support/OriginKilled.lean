@@ -1,7 +1,7 @@
 import Sandpile.Support.LocalizationRecursion
 import Sandpile.Support.MeanLocalization
 import Sandpile.Support.HeightLower
-import LatticeProb.Prob.Splice
+import LatticeProb.Prob.ProductMeasuresAndResampling.Splice
 
 /-!
 # The origin-frozen odometer

@@ -1,7 +1,7 @@
 import Mathlib
 import Sandpile.External.MVBE.MvbeRegularClass
 import Sandpile.External.MVBE.MvbePerimeter
-import LatticeProb.Prob.GaussDensity
+import LatticeProb.Prob.GaussianComparisonInequalities.GaussDensity
 
 /-!
 # The Gaussian perimeter of the rounded-orthant regular class

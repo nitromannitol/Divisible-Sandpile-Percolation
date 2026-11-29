@@ -2,7 +2,7 @@ import Sandpile.Support.OriginKilled
 import Sandpile.Support.HitProb
 import Sandpile.Support.RefinedIncrement
 import Sandpile.Frozen.DGT4MeanLower
-import LatticeProb.Prob.Coordinate
+import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
 
 /-!
 # The mean profile of the origin-killed odometer

@@ -1,6 +1,6 @@
 import Sandpile.Support.ExplFieldSemigroup
 import Sandpile.Support.StopMeasurable
-import LatticeProb.Prob.GaussDensity
+import LatticeProb.Prob.GaussianComparisonInequalities.GaussDensity
 
 /-!
 # The Brownian transition density for the generator `Δ/(2d)`

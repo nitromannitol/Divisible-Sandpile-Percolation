@@ -1,7 +1,7 @@
 import Sandpile.External.Stopping.NaturalFiniteStoppingReward
 import Sandpile.External.Stopping.StepRewardIntegrable
 import Sandpile.External.Stopping.ApproximatedClockValue
-import LatticeProb.Prob.BoundedStopping
+import LatticeProb.Prob.BrownianExcursions.BoundedStopping
 
 /-!
 # Density of finite right-continuous stopping rewards

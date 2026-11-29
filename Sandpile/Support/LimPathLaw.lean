@@ -1,6 +1,6 @@
 import Sandpile.Continuum.Stopping
 import Sandpile.Support.ExplBallExit
-import LatticeProb.Prob.BrownianPathLaw
+import LatticeProb.Prob.BrownianExitEstimates.BrownianPathLaw
 
 /-!
 # The law of a centred Brownian path is base-point- and space-independent

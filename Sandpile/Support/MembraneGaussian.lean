@@ -1,5 +1,5 @@
 import Sandpile.Support.DoubleHeatKernel
-import LatticeProb.Prob.WeightedCLT
+import LatticeProb.Prob.MomentInequalities.WeightedCLT
 
 /-!
 # Gaussian limit of the dimension-four membrane

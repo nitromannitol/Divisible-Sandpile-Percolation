@@ -1,4 +1,4 @@
-import LatticeProb.Prob.KolmogorovBound
+import LatticeProb.Prob.KolmogorovChentsovContinuity.KolmogorovBound
 import Mathlib
 
 /-!

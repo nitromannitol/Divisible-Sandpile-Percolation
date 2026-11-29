@@ -1,5 +1,5 @@
 import Sandpile.Support.D4CritLSS
-import LatticeProb.Prob.Blocks
+import LatticeProb.Prob.MomentInequalities.Blocks
 
 /-!
 # Finite dependence range of the good-block process

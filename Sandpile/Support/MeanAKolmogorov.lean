@@ -1,6 +1,6 @@
 import Sandpile.Support.MeanAGauss
 import Sandpile.Support.ExplFieldEvent
-import LatticeProb.Prob.ChentsovPiModification
+import LatticeProb.Prob.KolmogorovChentsovContinuity.ChentsovPiModification
 
 /-! # Kolmogorov continuity of the Gaussian heat potential
 

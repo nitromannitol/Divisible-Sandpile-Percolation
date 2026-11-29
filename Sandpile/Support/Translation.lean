@@ -1,6 +1,6 @@
 import Sandpile.Law
 import Sandpile.Support.Odometer
-import LatticeProb.Walk.Markov
+import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
 
 /-!
 # Translation invariance of the i.i.d. mass law

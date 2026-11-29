@@ -2,7 +2,7 @@ import Sandpile.Law
 import Sandpile.Support.Odometer
 import Sandpile.Support.Kernel
 import Sandpile.Support.Translation
-import LatticeProb.Prob.WeightedCLT
+import LatticeProb.Prob.MomentInequalities.WeightedCLT
 
 /-!
 # Stationarity and integrability of the odometer in the scenery

@@ -1,5 +1,5 @@
 import Sandpile.Continuum.Stopping
-import LatticeProb.Prob.BrownianRestartIntegral
+import LatticeProb.Prob.BrownianPathLaws.BrownianRestartIntegral
 
 /-!
 # The joint law of a Brownian stopping time and its restarted path

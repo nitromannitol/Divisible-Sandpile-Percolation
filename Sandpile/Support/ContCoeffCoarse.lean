@@ -1,5 +1,5 @@
 import Sandpile.Support.ContCoeffL2
-import LatticeProb.Support.ContSums
+import LatticeProb.Analysis.Elementary.ContSums
 
 /-!
 # The `ℓ²` modulus of the coefficient vector of the interpolated field

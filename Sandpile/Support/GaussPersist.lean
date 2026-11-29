@@ -1,5 +1,5 @@
 import Sandpile.External.BerryEsseen
-import LatticeProb.Prob.GaussOrthant
+import LatticeProb.Prob.GaussianComparisonInequalities.GaussOrthant
 
 /-!
 # Explicit Gaussian Persistence Ratio

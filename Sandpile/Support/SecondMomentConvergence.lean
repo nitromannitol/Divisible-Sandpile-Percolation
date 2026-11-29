@@ -1,4 +1,4 @@
-import LatticeProb.Prob.EfronSteinCov
+import LatticeProb.Prob.MomentInequalities.EfronSteinCov
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
 import Mathlib.MeasureTheory.Function.L2Space
 

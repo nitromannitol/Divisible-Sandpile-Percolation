@@ -1,6 +1,6 @@
 import Sandpile.External.Stopping.BrownianContinuousVersion
 import Sandpile.External.Stopping.ValueHorizonLower
-import LatticeProb.Topology.ContinuousMapBorel
+import LatticeProb.Topology.ComponentVisitCodes.ContinuousMapBorel
 
 /-!
 # Uniform reward control for nearby horizons

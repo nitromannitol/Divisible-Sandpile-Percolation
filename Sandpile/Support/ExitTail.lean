@@ -1,7 +1,7 @@
 import Mathlib
 import Sandpile.Support.ExitGreen
 import Sandpile.Support.IncrementBall
-import LatticeProb.Invariance
+import LatticeProb.Parking.Invariance
 
 /-!
 # Exit tail from a box

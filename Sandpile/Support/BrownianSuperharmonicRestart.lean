@@ -1,5 +1,5 @@
 import Sandpile.Support.BrownianRestart
-import LatticeProb.Prob.BrownianRestartBound
+import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBound
 import Sandpile.Support.StoppingDyadicBounded
 
 /-!

@@ -1,4 +1,4 @@
-import LatticeProb.Prob.WeightedConc
+import LatticeProb.Prob.MomentInequalities.WeightedConc
 import Sandpile.Support.Norms
 import Sandpile.Support.UniformTail
 

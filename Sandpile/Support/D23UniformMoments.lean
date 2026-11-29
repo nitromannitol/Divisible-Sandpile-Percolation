@@ -1,5 +1,5 @@
 import Sandpile.Support.ExpMomentRpow
-import LatticeProb.Prob.LpSmooth
+import LatticeProb.Prob.MomentInequalities.LpSmooth
 import Sandpile.Support.Norms
 
 /-!

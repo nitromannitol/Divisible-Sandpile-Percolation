@@ -1,5 +1,5 @@
 import Sandpile.Continuum.Stopping
-import LatticeProb.Prob.BrownianOpenExitStopping
+import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExitStopping
 
 /-!
 # Raw exit clocks for almost surely continuous paths

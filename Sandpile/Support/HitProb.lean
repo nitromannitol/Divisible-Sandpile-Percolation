@@ -1,5 +1,5 @@
-import LatticeProb.Walk.ExteriorDirichlet
-import LatticeProb.Walk.Range
+import LatticeProb.Walk.SimpleRandomWalkKernels.ExteriorDirichlet
+import LatticeProb.Walk.SimpleRandomWalkKernels.Range
 import Sandpile.Walk
 import Sandpile.External.GaussianUpperProved
 

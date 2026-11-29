@@ -2,7 +2,7 @@ import Sandpile.Support.Stopped
 import Sandpile.Support.Odometer
 import Sandpile.External.BPSH
 import Sandpile.External.BPSHProved
-import LatticeProb.Walk.Markov
+import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
 
 /-!
 # The localized odometer compared to the odometer

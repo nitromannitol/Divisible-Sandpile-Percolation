@@ -1,7 +1,7 @@
 import Sandpile.Support.KernelPermutation
 import Sandpile.Support.CrossingContinuity
-import LatticeProb.Prob.MapPi
-import LatticeProb.Prob.ZeroOne
+import LatticeProb.Prob.ProductMeasuresAndResampling.MapPi
+import LatticeProb.Prob.ErgodicTheorems.ZeroOne
 
 /-!
 # Affine coordinate symmetries of finite-kernel fields, and sign reversal of the Gaussian law

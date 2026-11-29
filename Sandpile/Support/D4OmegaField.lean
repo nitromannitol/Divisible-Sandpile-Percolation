@@ -1,5 +1,5 @@
 import Sandpile.Support.D4OmegaEmbedCovariance
-import LatticeProb.Prob.CountableMeasurable
+import LatticeProb.Prob.ProductMeasuresAndResampling.CountableMeasurable
 
 /-!
 # Measurability and moments of centered membrane embeddings

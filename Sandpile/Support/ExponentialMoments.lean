@@ -1,5 +1,5 @@
 import Sandpile.Support.FiniteLindeberg
-import LatticeProb.Prob.ExponentialMoments
+import LatticeProb.Prob.MomentInequalities.ExponentialMoments
 
 /-!
 # Matching third moments between an exponential-type law and its Gaussian counterpart

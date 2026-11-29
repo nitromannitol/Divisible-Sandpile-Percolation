@@ -1,5 +1,5 @@
 import Sandpile.Support.FiniteKernelTail
-import LatticeProb.Prob.Blocks
+import LatticeProb.Prob.MomentInequalities.Blocks
 
 /-!
 # Independence of low-field events reading disjoint blocks of scenery

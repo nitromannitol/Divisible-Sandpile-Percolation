@@ -1,6 +1,6 @@
 import Sandpile.Support.ContMomentModulus
 import Sandpile.Support.ContKolmogorovMoments
-import LatticeProb.Prob.KolmogorovBound
+import LatticeProb.Prob.KolmogorovChentsovContinuity.KolmogorovBound
 
 /-!
 # The tightness clause via the multi-parameter Kolmogorov criterion

@@ -1,7 +1,7 @@
 import Sandpile.Support.Dgt4ASceneryFirstMoment
 import Sandpile.Support.Dgt4AMoment4
 import Sandpile.Support.Dgt4AL2Interp
-import LatticeProb.Prob.LpSmooth
+import LatticeProb.Prob.MomentInequalities.LpSmooth
 
 /-!
 # The second moment of the centred deviation `D_n`

@@ -1,7 +1,7 @@
 import Sandpile.Support.TailMoment
-import LatticeProb.Prob.BrownianLevyReflection
-import LatticeProb.Prob.BrownianAbsMoments
-import LatticeProb.Prob.GaussSupTailField
+import LatticeProb.Prob.BrownianPathLaws.BrownianLevyReflection
+import LatticeProb.Prob.BrownianPathLaws.BrownianAbsMoments
+import LatticeProb.Prob.GaussianComparisonInequalities.GaussSupTailField
 
 /-!
 # Brownian maximal moments

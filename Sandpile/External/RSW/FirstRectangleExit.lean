@@ -1,5 +1,5 @@
 import Sandpile.External.RSW.DualCrossing
-import LatticeProb.Vendor.FormalMathPercolation.Literature.RSWLemma
+import LatticeProb.Percolation.FormalMath.Literature.RSWLemma
 
 /-!
 # First exit from a rectangle

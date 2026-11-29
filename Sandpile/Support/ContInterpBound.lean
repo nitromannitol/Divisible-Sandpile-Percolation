@@ -1,5 +1,5 @@
 import Sandpile.Support.HeatPotentialDefs
-import LatticeProb.Support.ContSums
+import LatticeProb.Analysis.Elementary.ContSums
 
 /-!
 # The interpolated field is a convex combination of its mesh values

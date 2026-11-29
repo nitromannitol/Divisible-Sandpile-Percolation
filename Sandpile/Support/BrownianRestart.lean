@@ -1,5 +1,5 @@
 import Sandpile.Continuum.Stopping
-import LatticeProb.Prob.BrownianStrongMarkov
+import LatticeProb.Prob.BrownianPathLaws.BrownianStrongMarkov
 
 /-!
 # Brownian restart at stopping times

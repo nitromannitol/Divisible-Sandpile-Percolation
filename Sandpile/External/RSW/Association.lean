@@ -1,5 +1,5 @@
 import Sandpile.Support.PlanarLaw
-import LatticeProb.Bonanno.LQGMetric.Gaussian.AssociationSqrt
+import LatticeProb.LQG.Metric.Gaussian.AssociationSqrt
 
 /-!
 # Association inequalities for planar percolation

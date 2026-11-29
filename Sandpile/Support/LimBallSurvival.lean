@@ -1,6 +1,6 @@
 import Mathlib
-import LatticeProb.Prob.BrownianExitTime
-import LatticeProb.Prob.BrownianExit
+import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
+import LatticeProb.Prob.BrownianExitEstimates.BrownianExit
 
 /-!
 # Ball-survival estimates for Brownian motion

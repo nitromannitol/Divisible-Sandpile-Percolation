@@ -1,6 +1,6 @@
 import Sandpile.External.Stopping.WalkModulusSmall
 import Sandpile.External.Stopping.WalkStart
-import LatticeProb.Prob.PathModulusContinuity
+import LatticeProb.Prob.MarkovAndConditionalLaws.PathModulusContinuity
 
 /-!
 # Tightness of rescaled walk laws

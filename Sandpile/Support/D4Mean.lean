@@ -1,6 +1,6 @@
 import Sandpile.Support.D4SmoothedTail
 import Sandpile.Support.CrudeIncrement
-import LatticeProb.Prob.Coordinate
+import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
 
 /-!
 # The logarithmic upper bound on the mean odometer in dimension four

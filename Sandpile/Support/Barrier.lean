@@ -1,7 +1,7 @@
 import Sandpile.Support.Odometer
 import Sandpile.Support.Kernel
 import Sandpile.Support.Stationary
-import LatticeProb.Walk.SRWDiag
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWDiag
 
 /-!
 # The parabolic barrier

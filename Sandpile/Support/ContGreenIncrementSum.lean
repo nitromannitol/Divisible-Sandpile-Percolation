@@ -1,7 +1,7 @@
 import Sandpile.Support.ContGreenIncrement
 import Sandpile.Support.Radial
 import Sandpile.Support.TightKernel
-import LatticeProb.Support.ContSums
+import LatticeProb.Analysis.Elementary.ContSums
 
 /-!
 # The double time sum of the squared Green increment

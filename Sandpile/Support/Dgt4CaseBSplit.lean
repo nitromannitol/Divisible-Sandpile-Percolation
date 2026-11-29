@@ -1,6 +1,6 @@
 import Sandpile.Support.Dgt4CaseBProb
 import Sandpile.Support.Localization
-import LatticeProb.Prob.IidSplit
+import LatticeProb.Prob.ProductMeasuresAndResampling.IidSplit
 
 /-!
 # Fubini for the i.i.d. field split at one site

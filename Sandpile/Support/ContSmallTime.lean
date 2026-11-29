@@ -1,4 +1,4 @@
-import LatticeProb.Support.PowerSum
+import LatticeProb.Analysis.Elementary.PowerSum
 import Sandpile.Support.Kernel
 import Sandpile.External.HeatKernelBoundsProved
 

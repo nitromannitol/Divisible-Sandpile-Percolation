@@ -1,4 +1,4 @@
-import LatticeProb.Prob.BrownianFirstPassageStrict
+import LatticeProb.Prob.BrownianExcursions.BrownianFirstPassageStrict
 
 /-!
 # Brownian motion crosses its level at the first hit

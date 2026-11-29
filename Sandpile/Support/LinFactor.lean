@@ -1,6 +1,6 @@
 import Sandpile.Law
 import Sandpile.Walk
-import LatticeProb.Prob.FiniteMarginal
+import LatticeProb.Prob.MomentInequalities.FiniteMarginal
 
 /-!
 # Step 1 of path survival, the independent case

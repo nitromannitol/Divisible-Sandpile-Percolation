@@ -1,6 +1,6 @@
 import Sandpile.Support.ContCoeffCoarse
 import Sandpile.Support.ContLinMoment
-import LatticeProb.Support.ContSums
+import LatticeProb.Analysis.Elementary.ContSums
 
 /-!
 # The moment hypothesis of the Kolmogorov criterion, uniform in the scale

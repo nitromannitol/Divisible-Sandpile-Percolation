@@ -2,7 +2,7 @@ import Sandpile.Frozen.WeightedExpConcentration
 import Sandpile.Support.FiniteCoord
 import Sandpile.Support.SceneryBridge
 import Sandpile.Support.ContCoeffL2
-import LatticeProb.Support.ContSums
+import LatticeProb.Analysis.Elementary.ContSums
 
 /-!
 # Moments of a linear functional of an i.i.d. scenery

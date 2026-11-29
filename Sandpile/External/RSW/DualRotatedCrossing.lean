@@ -1,5 +1,5 @@
 import Sandpile.External.RSW.DualProbability
-import LatticeProb.Vendor.FormalMathPercolation.Literature.RSWProofs
+import LatticeProb.Percolation.FormalMath.Literature.RSWProofs
 
 /-!
 # Shifted and rotated dual crossings

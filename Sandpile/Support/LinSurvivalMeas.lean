@@ -1,6 +1,6 @@
 import Sandpile.Support.LinMeanGradient
 import Sandpile.Support.LinStationary
-import LatticeProb.Support.Fubini
+import LatticeProb.Analysis.Elementary.Fubini
 
 /-!
 # Joint measurability of the survival indicator, and the Fubini exchange it makes possible

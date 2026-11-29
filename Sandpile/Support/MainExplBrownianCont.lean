@@ -1,5 +1,5 @@
 import Sandpile.Continuum.BrownianExists
-import LatticeProb.Prob.BrownianContAll
+import LatticeProb.Prob.KolmogorovChentsovContinuity.BrownianContAll
 
 /-!
 # Brownian motion on `ℝ^d` with every path continuous

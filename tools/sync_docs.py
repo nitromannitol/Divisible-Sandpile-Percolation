@@ -99,14 +99,13 @@ def status_block(nodes: list[dict]) -> str:
     else:
         text += ", and every one is proved."
     if cited:
-        text += (f" The other {len(cited)} are results quoted from other works, which some "
-                 f"theorems take as hypotheses;")
         if len(discharged) == len(cited):
-            text += " each of them is also proved in the repository"
+            text += (f" The other {len(cited)} are results quoted from other works, each proved "
+                     f"in `Sandpile/External/`.")
         else:
-            text += (f" {len(discharged)} of them are also proved in the repository, and the "
-                     f"others are assumed")
-        text += ", and `ASSUMPTIONS.md` gives the details."
+            text += (f" The other {len(cited)} are results quoted from other works, which some "
+                     f"theorems take as hypotheses; {len(discharged)} of them are also proved in "
+                     f"the repository, and the others are assumed, as `ASSUMPTIONS.md` details.")
     return text + " This paragraph is generated from the manifest by `python3 tools/sync_docs.py`."
 
 

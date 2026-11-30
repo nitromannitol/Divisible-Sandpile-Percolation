@@ -17,6 +17,29 @@ open scoped ENNReal NNReal
 
 namespace Sandpile.Support
 
+/-- A tested odometer error with deterministic weights is square integrable. -/
+theorem memLp_two_odometer_error_pairing
+    (d : ℕ) (hd : 1 ≤ d) (ν : Measure ℝ) [IsProbabilityMeasure ν]
+    (hLp : MemLp (id : ℝ → ℝ) 2 ν) (T R : ℝ) (q : ℕ → ℝ)
+    (φ : Sandpile.Continuum.Space d → ℝ) (hφ : Sandpile.Continuum.IsTestFn Set.univ φ) :
+    MemLp (fun σ : Sandpile.Site d → ℝ =>
+      R ^ (((d : ℝ) - 4) / 2) * Sandpile.Continuum.latticePairing R
+        (fun x => Sandpile.odometer σ ⌊R ^ 2 * T⌋₊ x -
+          Sandpile.meanOdometer (Sandpile.centeredMassLaw d ν) ⌊R ^ 2 * T⌋₊ -
+          ∑ j ∈ Finset.range ⌊R ^ 2 * T⌋₊,
+            q j * (Sandpile.avg^[j] (Sandpile.scenery d σ)) x) φ) 2
+      (Sandpile.centeredMassLaw d ν) := by
+  have hsqν : Integrable (fun z : ℝ => z ^ 2) ν := by simpa using hLp.integrable_sq
+  obtain ⟨_, L, _, _, _, hsupp, hint⟩ := exists_bound_of_isTestFn hφ
+  have hF : ∀ x : Sandpile.Site d, MemLp (fun σ : Sandpile.Site d → ℝ =>
+      Sandpile.odometer σ ⌊R ^ 2 * T⌋₊ x -
+        Sandpile.meanOdometer (Sandpile.centeredMassLaw d ν) ⌊R ^ 2 * T⌋₊ -
+        weightedField q ⌊R ^ 2 * T⌋₊ (Sandpile.scenery d σ) x) 2
+      (Sandpile.centeredMassLaw d ν) :=
+    fun x => ((memLp_two_odometer ν hsqν hd ⌊R ^ 2 * T⌋₊ x).sub (memLp_const _)).sub
+      (memLp_two_weightedField_mass ν hLp hd q ⌊R ^ 2 * T⌋₊ x)
+  exact (memLp_two_latticePairing (Sandpile.centeredMassLaw d ν) R _ hF φ hint hsupp).const_mul _
+
 /-- The tested linearization error is in `L²` at every real scale and tends to zero
 in second moment and in `L²` norm. -/
 theorem dgt4_linearization_l2
@@ -50,25 +73,8 @@ theorem dgt4_linearization_l2
   have hd1 : 1 ≤ d := by omega
   have hLp : MemLp (id : ℝ → ℝ) 2 ν :=
     (evariance_lt_top_iff_memLp measurable_id.aestronglyMeasurable).mp hvar'
-  have hsqν : Integrable (fun z : ℝ => z ^ 2) ν := by simpa using hLp.integrable_sq
-  obtain ⟨_, L, _, _, _, hsupp, hint⟩ := exists_bound_of_isTestFn hφ
-  have hmem : ∀ R : ℝ, MemLp (fun σ : Sandpile.Site d → ℝ =>
-      R ^ (((d : ℝ) - 4) / 2) * Sandpile.Continuum.latticePairing R
-        (fun x => Sandpile.odometer σ ⌊R ^ 2 * T⌋₊ x -
-          Sandpile.meanOdometer (Sandpile.centeredMassLaw d ν) ⌊R ^ 2 * T⌋₊ -
-          ∑ j ∈ Finset.range ⌊R ^ 2 * T⌋₊,
-            (1 - (j : ℝ) / (R ^ 2 * T)) ^ κ *
-              (Sandpile.avg^[j] (Sandpile.scenery d σ)) x) φ) 2
-      (Sandpile.centeredMassLaw d ν) := by
-    intro R
-    have hF : ∀ x : Sandpile.Site d, MemLp (fun σ : Sandpile.Site d → ℝ =>
-        Sandpile.odometer σ ⌊R ^ 2 * T⌋₊ x -
-          Sandpile.meanOdometer (Sandpile.centeredMassLaw d ν) ⌊R ^ 2 * T⌋₊ -
-          weightedField (fun j => (1 - (j : ℝ) / (R ^ 2 * T)) ^ κ)
-            ⌊R ^ 2 * T⌋₊ (Sandpile.scenery d σ) x) 2 (Sandpile.centeredMassLaw d ν) :=
-      fun x => ((memLp_two_odometer ν hsqν hd1 ⌊R ^ 2 * T⌋₊ x).sub (memLp_const _)).sub
-        (memLp_two_weightedField_mass ν hLp hd1 _ ⌊R ^ 2 * T⌋₊ x)
-    exact (memLp_two_latticePairing (Sandpile.centeredMassLaw d ν) R _ hF φ hint hsupp).const_mul _
+  have hmem := fun R : ℝ => memLp_two_odometer_error_pairing d hd1 ν hLp T R
+    (fun j => (1 - (j : ℝ) / (R ^ 2 * T)) ^ κ) φ hφ
   have hlimit := Sandpile.Frozen.dgt4_linearization
     Sandpile.External.gaussianLipschitzConcentration Sandpile.External.normalComparison d hd
     (Sandpile.External.continuumBesovTightness_holds _) ν hatom hmean hvar hvar' κ hcase T hT φ hφ

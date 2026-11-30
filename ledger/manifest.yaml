@@ -391,7 +391,7 @@ nodes:
   - id: ext-ball-occupation-density
     version: 3
     kind: theorem
-    source: sandpile.tex:2101-2115 (the kernel of X_s, in the context of eq:dlt4-linear-gaussian-potential), sandpile.tex:2499-2503 (expected occupation density); Morters-Peres, Brownian Motion, Ch. 3, Green function of a ball, theorem number not verified; a cited result, proved unconditionally in this repository from the shared library rather than assumed
+    source: sandpile.tex:2108-2121 (the kernel of X_s), sandpile.tex:2538-2549 (stopped occupation and normalization). Mörters–Peres, Brownian Motion, Theorem 3.32 for the occupation identity, Exercise 3.15 for the disk, and the exit correction following Theorem 3.30 with Theorems 3.33 and 3.35(ii) for dimension three
     file: Sandpile/External/BallOccupationDensityProved.lean
     export: Sandpile.External.ballOccupationDensity_holds
     state: SEALED

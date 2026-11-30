@@ -7,13 +7,16 @@ import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
 
 The Green function of a Euclidean ball for Brownian motion, in the
 occupation-density form `thm:limiting-odometer-crossing`'s proof consumes
-(`sandpile.tex:2074-2088` defines `𝒳_s` by the closed-form kernel;
-`sandpile.tex:2499-2503` recalls it as "`(2d)⁻¹` times the white-noise average
-against the expected occupation density" of the ball-stopped motion).  Cited
-classical potential theory: Peter Mörters and Yuval Peres, *Brownian Motion*
-(Cambridge University Press, 2010), Chapter 3, the Green's function of a ball.
-The theorem number is left unstated: the citation has not been checked against
-the printed text.
+(`sandpile.tex:2108-2121` defines `𝒳_s` by the closed-form kernel, and
+`sandpile.tex:2538-2549` gives the stopped-occupation interpretation and the
+factor `2d`). Mörters and Peres, *Brownian Motion*, Theorem 3.32, gives the
+bounded-domain occupation identity. Exercise 3.15 gives the planar disk
+kernel. In dimension three the free kernel from Theorem 3.33 is
+`1 / (2π |x - z|)`. Integrating the exit correction following Theorem 3.30,
+with target at the ball center, subtracts the constant `1 / (2π s)` because
+the exit point lies on the sphere of radius `s`. Symmetry from Theorem 3.35(ii)
+then gives the kernel for a motion started at the center.
+[Author-hosted edition](https://www.mi.uni-koeln.de/~moerters/book/book.pdf)
 
 Statement.  For the paper's motion (generator `Δ/(2d)`) started at `u`, killed
 on exiting the Euclidean ball `B(u,s)`, the EXPECTED occupation measure before

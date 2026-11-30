@@ -632,7 +632,7 @@ which reads finitely many distinct sites of the field and carries its law to the
 finite product of the one-site law; the variance of a linear functional is then
 Mathlib's `variance_sum_pi` and the covariance is polarization.
 
-## Four-dimensional linearization
+## Linearization in dimensions five and higher
 
 Proposition 6.9's `Sandpile.Support.dgt4_linearization_l2` supplies the cited inputs
 and proves square integrability of the tested error at each scale and convergence to

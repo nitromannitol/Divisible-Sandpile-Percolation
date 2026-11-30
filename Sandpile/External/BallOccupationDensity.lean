@@ -32,7 +32,7 @@ Normalization.  For the STANDARD motion (generator `Δ/2`, one real Brownian
 coordinate per dimension with no rescaling) the Green function of `B(0,s)` at
 its centre is the classical `(1/π) log(s/|z|)` in `d = 2` and
 `(1/(2π))(1/|z| − 1/s)` in `d = 3`.  The paper's motion runs `d` times
-SLOWER (generator `Δ/(2d)` against `Δ/2`, `sandpile.tex:1069-1071`), which
+SLOWER (generator `Δ/(2d)` against `Δ/2`, `sandpile.tex:2549`), which
 multiplies every occupation time — hence every occupation density — by `d`:
 occupying `[0,dt]` for the slow motion matches occupying `[0,t]` for the
 standard one, after the time change `t ↦ dt`, and the ball radius, an

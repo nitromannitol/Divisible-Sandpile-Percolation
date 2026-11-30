@@ -163,7 +163,7 @@ beyond the setting of the paper. Here `u_t` is the odometer and `ζ = (σ − 1)
 | Theorem 6.6 | `Sandpile.Frozen.dgt4_height_upper_tail` | `E u_t(0) ≤ C (log t)^(1/min{γ, d/2})` under a lower-tail bound of order `γ`. |
 | Theorem 6.7 | `Sandpile.Frozen.dgt4_diffusive_membrane` † | Diffusive limits of the odometer: weighted membrane fields. |
 | Proposition 6.8 | `Sandpile.Frozen.weighted_membrane_limit` † | Scaling limit of time-weighted sums of the evolved masses. |
-| Proposition 6.9 | `Sandpile.Frozen.dgt4_linearization` † | Asymptotic linearization of the odometer. |
+| Proposition 6.9 | `Sandpile.Support.dgt4_linearization_l2` | The tested linearization error is square integrable and converges to zero in `L²`. |
 | Lemma 6.10 | `Sandpile.Frozen.dgt4_last_visits` | An asymptotic for the last visits of simple random walk. |
 | Proposition 6.11 | `Sandpile.Frozen.dgt4_contact_asymptotics` † | `P(u_n(0) = 0) ∼ G(0, 0) κ/n`. |
 | Lemma 6.12 | `Sandpile.Frozen.dgt4_origin_frozen` | Comparison with the odometer killed at the origin. |

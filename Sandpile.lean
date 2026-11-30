@@ -452,6 +452,7 @@ import Sandpile.Support.Dgt4Killed
 import Sandpile.Support.Dgt4LargeSites
 import Sandpile.Support.Dgt4LinAllPaths
 import Sandpile.Support.Dgt4LinInputs
+import Sandpile.Support.Dgt4LinearizationL2
 import Sandpile.Support.Dgt4LowerTailMoment
 import Sandpile.Support.Dgt4MeanDiv
 import Sandpile.Support.Dgt4Mills

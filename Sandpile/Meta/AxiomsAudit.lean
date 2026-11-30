@@ -1,6 +1,7 @@
 import Sandpile.MainTheorems
 import Sandpile.PercolationCorollaries
 import Sandpile.PercolationBoundaryCorollaries
+import Sandpile.Support.Dgt4LinearizationL2
 
 /-!
 # Axioms audit
@@ -8,6 +9,7 @@ import Sandpile.PercolationBoundaryCorollaries
 Building this module prints the axiom dependencies of the twelve main theorems of
 `Sandpile/MainTheorems.lean` and of the variants of Theorems 1.1 and 1.2 in
 `Sandpile/PercolationCorollaries.lean` and `Sandpile/PercolationBoundaryCorollaries.lean`.
+It also checks the tested `L²` linearization of Proposition 6.9.
 Each must report exactly the three standard foundational axioms of Mathlib: `propext`, `Classical.choice`, `Quot.sound`.
 
 The results the paper cites without proof are not axioms here: each is a `Prop` in
@@ -36,3 +38,5 @@ This file is not imported by the library root; the report runs when it is built 
 #print axioms Sandpile.External.exteriorBoundaryConnected_holds
 #print axioms Sandpile.percolation_below_criticality_without_exterior_boundary
 #print axioms Sandpile.critical_level_percolation_without_exterior_boundary
+
+#print axioms Sandpile.Support.dgt4_linearization_l2

@@ -26,6 +26,7 @@ import Sandpile.Support.BrownianOptimalStoppingUnconditional
 import Sandpile.External.ContinuumRSW
 import Sandpile.External.ContinuumRSWProved
 import Sandpile.External.CubeStoppingStability
+import Sandpile.External.Dgt4LinearizationFromSurvivalL2
 import Sandpile.External.ExteriorBoundaryConnected
 import Sandpile.External.ExteriorBoundaryConnectedProved
 import Sandpile.External.GaussianFourierProved

@@ -1,3 +1,4 @@
+import Sandpile.External.Dgt4LinearizationFromSurvivalL2
 import Sandpile.MainTheorems
 import Sandpile.PercolationCorollaries
 import Sandpile.PercolationBoundaryCorollaries
@@ -10,8 +11,8 @@ import Sandpile.Support.LatticePairingSobolevMeasurable
 Building this module prints the axiom dependencies of the twelve main theorems of
 `Sandpile/MainTheorems.lean` and of the variants of Theorems 1.1 and 1.2 in
 `Sandpile/PercolationCorollaries.lean` and `Sandpile/PercolationBoundaryCorollaries.lean`.
-It also checks the tested `L²` linearization of Proposition 6.9 and the measurability of the
-Sobolev norm in Lemma 6.14.
+It also checks the tested `L²` linearization of Proposition 6.9 and the tested `L²` limit and
+measurable norm tails of Lemma 6.14.
 Each must report exactly the three standard foundational axioms of Mathlib: `propext`, `Classical.choice`, `Quot.sound`.
 
 The results the paper cites without proof are not axioms here: each is a `Prop` in
@@ -47,3 +48,5 @@ This file is not imported by the library root; the report runs when it is built 
 #print axioms Sandpile.Support.measurable_negSobolevNorm_latticePairing
 #print axioms Sandpile.Support.measurable_negSobolevNorm_odometer_error
 #print axioms Sandpile.Support.measurableSet_negSobolevNorm_odometer_error_gt
+#print axioms Sandpile.Support.memLp_two_odometer_error_pairing
+#print axioms Sandpile.dgt4_linearization_from_survival_l2

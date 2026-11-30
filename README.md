@@ -168,7 +168,7 @@ beyond the setting of the paper. Here `u_t` is the odometer and `ζ = (σ − 1)
 | Proposition 6.11 | `Sandpile.Frozen.dgt4_contact_asymptotics` † | `P(u_n(0) = 0) ∼ G(0, 0) κ/n`. |
 | Lemma 6.12 | `Sandpile.Frozen.dgt4_origin_frozen` | Comparison with the odometer killed at the origin. |
 | Lemma 6.13 | `Sandpile.Frozen.dgt4_path_survival` † | A survival probability limit and a covariance bound. |
-| Lemma 6.14 | `Sandpile.Frozen.dgt4_linearization_from_survival` † | Linearization of the odometer from the survival probabilities. |
+| Lemma 6.14 | `Sandpile.dgt4_linearization_from_survival_l2` | Tested `L²` linearization and vanishing probabilities of measurable local Sobolev norm tails. |
 | Theorem 6.15 | `Sandpile.Frozen.dgt4_many_limits` † | A law of the masses with a continuum of diffusive subsequential limits. |
 | Lemma 6.16 | `Sandpile.Frozen.dgt4_localization` | `u_t` on a finite set depends mainly on the masses nearby. |
 | Lemma 6.17 | `Sandpile.Frozen.dgt4_level_shift_decoupling` | Decoupling of low-level events at distant boxes. |

@@ -704,7 +704,7 @@ Mathlib's `variance_sum_pi` and the covariance is polarization.
 | `prop-dgt4-height-lower-stretched` | `Sandpile.Frozen.dgt4_height_lower_stretched` | `sandpile.tex:4366-4377`, `prop-dgt4-height-lower-stretched` | PROVED |
 | `thm-dgt4-height-upper-tail` | `Sandpile.Frozen.dgt4_height_upper_tail` | `sandpile.tex:4528-4539`, `thm-dgt4-height-upper-tail` | PROVED |
 | `lem-dgt4-level-shift-decoupling` | `Sandpile.Frozen.dgt4_level_shift_decoupling` | `sandpile.tex:6499-6513`, `lem-dgt4-level-shift-decoupling` | PROVED |
-| `lem-dgt4-linearization-from-survival` | `Sandpile.Frozen.dgt4_linearization_from_survival` | `sandpile.tex:5686-5731`, `lem-dgt4-linearization-from-survival` | PROVED |
+| `lem-dgt4-linearization-from-survival` | `Sandpile.Frozen.dgt4_linearization_from_survival`, `Sandpile.Support.measurableSet_negSobolevNorm_odometer_error_gt` (norm event) | `sandpile.tex:5686-5731`, `lem:dgt4-linearization-from-survival`. The strict negative-Sobolev norm threshold is a measurable event under the product measurable space of the scenery. | PROVED |
 | `prop-dgt4-linearization` | `Sandpile.Frozen.dgt4_linearization`, `Sandpile.Support.dgt4_linearization_l2` | `sandpile.tex:4809-4825`, `prop:dgt4-linearization`. The `L²` theorem supplies the cited results and proves square integrability of the tested error at each scale as well as convergence to zero. | PROVED |
 | `lem-dgt4-localization` | `Sandpile.Frozen.dgt4_localization` | `sandpile.tex:6451-6462`, `lem-dgt4-localization` | PROVED |
 | `thm-dgt4-nontriviality` | `Sandpile.Frozen.dgt4_nontriviality` | `sandpile.tex:6699-6721`, `thm-dgt4-nontriviality` | PROVED |

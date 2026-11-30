@@ -591,6 +591,7 @@ import Sandpile.Support.KillStability
 import Sandpile.Support.KillValueStability
 import Sandpile.Support.Killed
 import Sandpile.Support.KilledWalk
+import Sandpile.Support.LatticePairingSobolevMeasurable
 import Sandpile.Support.LevelShift
 import Sandpile.Support.LimBallBounds
 import Sandpile.Support.LimBallContinuity

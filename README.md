@@ -9,12 +9,10 @@ A Lean 4 formalization of the paper
 > [*Quantitative explosion and percolation of the divisible sandpile*](https://arxiv.org/abs/2609.02829),
 > arXiv:2609.02829.
 
-The divisible sandpile on `ℤᵈ` starts from independent random masses; every site holding more than
-one unit keeps one and shares the excess equally among its neighbours. The paper shows that the set
-of toppled sites percolates at every mean close to the critical value one, and finds the growth and
-scaling limits of the toppled mass at mean one. Every labelled result of the paper is proved in
-Lean, with no `sorry` and only the standard axioms. The results that the paper quotes from other
-works are proved too, so nothing beyond the setting of the paper is assumed.
+Start with independent, identically distributed masses on $\mathbb Z^d$. A site with more than one unit keeps one and shares its excess among its neighbours.
+The odometer records how much mass a site has sent to each neighbour. The paper determines its growth and scaling limits at mean one.
+It also shows that the toppled set percolates for means sufficiently close to one from below when the variance is bounded below and an exponential moment is bounded above.
+Lean proves every labelled result under the paper's hypotheses.
 
 ## The paper
 

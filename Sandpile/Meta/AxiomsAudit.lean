@@ -4,6 +4,9 @@ import Sandpile.PercolationCorollaries
 import Sandpile.PercolationBoundaryCorollaries
 import Sandpile.Support.Dgt4LinearizationL2
 import Sandpile.Support.LatticePairingSobolevMeasurable
+import Sandpile.Continuum.DomainSobolev.MembraneCovariance
+import Sandpile.Support.DiffusiveDomainLimit
+import Sandpile.Support.LinearizationDomainLimit
 
 /-!
 # Axioms audit
@@ -12,7 +15,8 @@ Building this module prints the axiom dependencies of the twelve main theorems o
 `Sandpile/MainTheorems.lean` and of the variants of Theorems 1.1 and 1.2 in
 `Sandpile/PercolationCorollaries.lean` and `Sandpile/PercolationBoundaryCorollaries.lean`.
 It also checks the tested `L²` linearization of Proposition 6.9 and the tested `L²` limit and
-measurable norm tails of Lemma 6.14.
+measurable norm tails of Lemma 6.14. The audit includes the domain-law companion
+of Theorem 6.7 and the domain-norm limit in Lemma 6.14.
 Each must report exactly the three standard foundational axioms of Mathlib: `propext`, `Classical.choice`, `Quot.sound`.
 
 The results the paper cites without proof are not axioms here: each is a `Prop` in
@@ -50,3 +54,9 @@ This file is not imported by the library root; the report runs when it is built 
 #print axioms Sandpile.Support.measurableSet_negSobolevNorm_odometer_error_gt
 #print axioms Sandpile.Support.memLp_two_odometer_error_pairing
 #print axioms Sandpile.dgt4_linearization_from_survival_l2
+
+#print axioms Sandpile.Continuum.dgt4_diffusive_membrane_with_domain_law
+#print axioms Sandpile.Continuum.isGaussian_map_domain_test_evaluations
+#print axioms Sandpile.Continuum.covariance_domain_test_evaluations
+#print axioms Sandpile.Continuum.dgt4_linearization_from_survival_domain
+#print axioms Sandpile.Continuum.measurable_linearization_domain_dual

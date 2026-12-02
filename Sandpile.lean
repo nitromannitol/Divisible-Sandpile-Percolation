@@ -979,6 +979,9 @@ import Sandpile.Support.ContSelfSimilarLimit
 import Sandpile.Support.ContSelfSimilarMesh
 import Sandpile.Support.ContSelfSimilarMoments
 import Sandpile.Support.ContSelfSimilarFromScaling
+import Sandpile.Continuum.DomainSobolev.MembraneCovariance
+import Sandpile.Support.DiffusiveDomainLimit
+import Sandpile.Support.LinearizationDomainLimit
 import Sandpile.MainTheorems
 import Sandpile.External.ContinuumRSW.Consequences
 import Sandpile.CriticalBerryEsseenCorollaries

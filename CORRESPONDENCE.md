@@ -84,6 +84,20 @@ All twelve hold without any cited hypothesis.  Theorems 1.3(ii)(a), (ii)(b) and
 statements proved, `Sandpile.percolation_below_criticality_proved` and
 `Sandpile.critical_level_percolation_proved` are Theorems 1.1 and 1.2 without hypotheses.
 
+## Local Sobolev convergence
+
+For a bounded smooth domain, `domainSobolevZero` is the closure of the compact
+smooth tests in the restriction quotient of the real Fourier Sobolev space.
+The field takes values in its continuous dual with the operator norm and its
+Borel sigma algebra. The compact test evaluations agree with the paper's
+lattice rescaling. Quantification over bounded smooth domains implements
+the local convergence convention in `sandpile.tex:698–722`.
+
+| Source | Domain-valued theorem | Content |
+|---|---|---|
+| Theorem 6.7, `sandpile.tex:4687–4709`, `thm:dgt4-diffusive-membrane` | `Sandpile.Continuum.dgt4_diffusive_membrane_with_domain_law` | Weak convergence of the Borel laws on the strong dual, with the original covariance and survival asymptotic. |
+| Lemma 6.14, `sandpile.tex:5687–5730`, `lem:dgt4-linearization-from-survival` | `Sandpile.Continuum.dgt4_linearization_from_survival_domain` | Tested second moment and convergence in measure for the norm on the strong dual. The error bound is eventually uniform in the scale for each fixed cutoff. |
+
 ## How the paper's objects are modelled
 
 | paper | Lean | where |

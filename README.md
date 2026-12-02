@@ -157,14 +157,14 @@ is the odometer and `ζ = (σ − 1)/(2d)` the centred mass.
 | Lemma 6.4 | `Sandpile.Frozen.dgt4_green_scenery_tail` | Lower tail of the Green-weighted sum of the masses. |
 | Lemma 6.5 | `Sandpile.Frozen.dgt4_smoothed_odometer_tail` | Lower tail of the smoothed odometer. |
 | Theorem 6.6 | `Sandpile.Frozen.dgt4_height_upper_tail` | `E u_t(0) ≤ C (log t)^(1/min{γ, d/2})` under a lower-tail bound of order `γ`. |
-| Theorem 6.7 | `Sandpile.Frozen.dgt4_diffusive_membrane` † | Diffusive limits of the odometer: weighted membrane fields. |
+| Theorem 6.7 | `Sandpile.Frozen.dgt4_diffusive_membrane` † | Diffusive limits of the odometer: weighted membrane fields. The domain-law companion is `Sandpile.Continuum.dgt4_diffusive_membrane_with_domain_law`. |
 | Proposition 6.8 | `Sandpile.Frozen.weighted_membrane_limit` † | Scaling limit of time-weighted sums of the evolved masses. |
 | Proposition 6.9 | `Sandpile.Support.dgt4_linearization_l2` | The tested linearization error is square integrable and converges to zero in `L²`. |
 | Lemma 6.10 | `Sandpile.Frozen.dgt4_last_visits` | An asymptotic for the last visits of simple random walk. |
 | Proposition 6.11 | `Sandpile.Frozen.dgt4_contact_asymptotics` † | `P(u_n(0) = 0) ∼ G(0, 0) κ/n`. |
 | Lemma 6.12 | `Sandpile.Frozen.dgt4_origin_frozen` | Comparison with the odometer killed at the origin. |
 | Lemma 6.13 | `Sandpile.Frozen.dgt4_path_survival` † | A survival probability limit and a covariance bound. |
-| Lemma 6.14 | `Sandpile.dgt4_linearization_from_survival_l2` | Tested `L²` linearization and vanishing probabilities of measurable local Sobolev norm tails. |
+| Lemma 6.14 | `Sandpile.dgt4_linearization_from_survival_l2` | Tested `L²` linearization and vanishing probabilities of measurable local Sobolev norm tails. The domain-norm companion is `Sandpile.Continuum.dgt4_linearization_from_survival_domain`. |
 | Theorem 6.15 | `Sandpile.Frozen.dgt4_many_limits` † | A law of the masses with a continuum of diffusive subsequential limits. |
 | Lemma 6.16 | `Sandpile.Frozen.dgt4_localization` | `u_t` on a finite set depends mainly on the masses nearby. |
 | Lemma 6.17 | `Sandpile.Frozen.dgt4_level_shift_decoupling` | Decoupling of low-level events at distant boxes. |

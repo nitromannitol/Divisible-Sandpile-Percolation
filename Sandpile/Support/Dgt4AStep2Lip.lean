@@ -87,6 +87,7 @@ theorem exists_abs_avgIterate_innerGreenLp_le (hGH : Sandpile.External.GreenBoun
   have hCtn : (0 : ℝ) ≤ Real.sqrt Ct := Real.sqrt_nonneg _
   nlinarith [hcs, hmul, hjp, hgn, hCtn]
 
+
 /-- **The Lipschitz constant of Step 2** (`sandpile.tex:5109-5119`):
 `P^j\Cov(V_\infty(\cdot),V_\infty(0))(0)/\Sigma^2\leq Cj^{(4-d)/4}`.  The one-site variance
 of the scenery cancels between the covariance and `\Sigma^2`, so the statement is about the

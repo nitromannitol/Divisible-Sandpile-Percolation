@@ -66,6 +66,7 @@ theorem ballExcessStep_of_restart_of_envelope (B : ℝ≥0 → ΩB → Space d) 
     ring
   exact h3.integrableOn
 
+
 /-- The event `{τ_{u,A} < τ}` is measurable for every Brownian stopping time `τ`. -/
 theorem measurableSet_ballExitTime_lt (B : ℝ≥0 → ΩB → Space d) (u : Space d) (A T : ℝ)
     (hm : ∀ t : ℝ≥0, StronglyMeasurable (B t)) (hcont : ∀ ω, Continuous fun s => B s ω)

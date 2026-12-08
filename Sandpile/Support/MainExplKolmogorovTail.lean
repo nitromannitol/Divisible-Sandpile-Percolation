@@ -62,6 +62,7 @@ theorem measurableSet_exists_lt_abs {k : ℕ} {a b : Fin k → ℝ} (hab : a ≤
   rw [hset]
   exact MeasurableSet.biUnion hEc (fun u _ => measurableSet_lt measurable_const (hmeas u).abs)
 
+
 /-- **A polynomial tail for the supremum on a box, from the tightness criterion alone.**  The
 constant `B` depends only on the box, the moment exponents and the moment bound, and the tail
 exponent is the moment exponent, which is what an infinite union over a lattice of boxes needs. -/

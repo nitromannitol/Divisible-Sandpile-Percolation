@@ -169,6 +169,7 @@ theorem integral_bandComponent_lowerTail_le {a' θ' : ℝ} {m' : ℕ} (hθ : 0 <
   refine (integral_mono hint hdom hpt).trans (le_of_eq ?_)
   rw [integral_mul_const, integral_bandComponent_eq_one hθ hm hl0 hl1 ha, one_mul]
 
+
 /-- The pointwise, non-integral form of `integral_bandComponent_lowerTail_eq_zero`: a band
 component supported at or above the level `l1 * a'` and the lower-tail weight below the
 threshold `c ≤ l1 * a'` never overlap, so their product vanishes at every point. -/
@@ -299,6 +300,8 @@ theorem integral_lowerTail_bandLaw_le (hw0 : 0 ≤ w0) (hw : ∀ k, 0 ≤ w k)
   rw [hsplit, hbridge, hhead]
   linarith [hgauss, hheadle]
 
+
+
 /-- `k e^{-c A^k} → 0` for `A > 1` and `c > 0`. -/
 lemma tendsto_nat_mul_exp_neg_pow {A c : ℝ} (hA : 1 < A) (hc : 0 < c) :
     Tendsto (fun k : ℕ => (k : ℝ) * Real.exp (-(c * A ^ k))) atTop (𝓝 0) := by
@@ -424,6 +427,7 @@ theorem bandLowerIsolation_law (P : BandParameters) (hlam1 : 1 < P.lam0 * P.l1)
     rw [e1, e2]
     field_simp
 
+
 /-- **The whole Step-1 output of `thm:dgt4-many-limits` for the constructed law.** -/
 theorem bandLawProfile_law (P : BandParameters) (hA : P.A⁻¹ ≤ P.l1)
     (hlam1 : 1 < P.lam0 * P.l1)
@@ -435,5 +439,6 @@ theorem bandLawProfile_law (P : BandParameters) (hA : P.A⁻¹ ≤ P.l1)
     bandDensity_law P hA m hm mu v hv htot,
     bandUpperIsolation_law P hA m hm hmtop mu v hv htot,
     bandLowerIsolation_law P hlam1 hparam m hm mu v hv htot⟩
+
 
 end Sandpile.Support

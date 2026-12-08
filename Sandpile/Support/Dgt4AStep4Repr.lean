@@ -257,4 +257,5 @@ theorem integral_condMeanReflected_pdf (hd : 5 ≤ d) (v : ℝ≥0) (hv : v ≠ 
   rw [hgoal, hrep]
   field_simp
 
+
 end Sandpile

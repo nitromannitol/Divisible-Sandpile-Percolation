@@ -212,6 +212,7 @@ theorem expected_processed_le {α C : ℝ} (hα : 0 < α) (hC : 0 ≤ C) {R : �
     linarith
   linarith
 
+
 /-- The expected number of revealed sites is the sum of the site probabilities:
 the count of a random finite set is the sum of the indicators of its membership
 events, and the Bochner integral exchanges with a finite sum of integrable

@@ -140,6 +140,7 @@ theorem trunc_sq_le_sq (M y : ℝ) (hy : 0 ≤ y) :
     (max 0 (min y M)) ^ 2 ≤ y ^ 2 :=
   pow_le_pow_left₀ (le_max_left _ _) (trunc_le_self M y hy) 2
 
+
 /-- The squared truncation `y ↦ (0 ∨ (y ∧ M))²`, as a bounded continuous function. -/
 noncomputable def truncSqBdd (M : ℝ) : BoundedContinuousFunction ℝ ℝ :=
   BoundedContinuousFunction.mkOfBound

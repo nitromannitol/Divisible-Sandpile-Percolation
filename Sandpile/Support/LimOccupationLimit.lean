@@ -154,6 +154,7 @@ theorem tendsto_ball_capped_occupation
     simp only [ENNReal.coe_toReal] at he
     rw [he]
 
+
 /-- The capped and full bounded occupation rewards converge in `L¹(P)`. -/
 theorem tendsto_ball_capped_occupation_L1
     (hOcc : Sandpile.External.BallOccupationDensity)

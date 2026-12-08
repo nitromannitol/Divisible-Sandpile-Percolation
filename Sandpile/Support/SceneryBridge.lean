@@ -92,6 +92,7 @@ theorem meanOdometer_eq (d : ℕ) (ν : Measure ℝ) [IsProbabilityMeasure ν] (
   rw [map_scenery_centeredMassLaw d ν hd] at h2
   rw [h1, ← h2]
 
+
 open MeasureTheory ProbabilityTheory
 
 /-- The mean odometer of the mass field transports to the mean of the scenery

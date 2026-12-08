@@ -130,6 +130,7 @@ theorem reachSq_mono {a b : Fin 2 → ℝ} {lev : ℝ} {bf : Space 2 → Ω → 
   · exact Or.inl h
   · exact Or.inr ⟨p, reachedPt_mono hD hp, hadj⟩
 
+
 /-! ### The cells the exploration reveals, and the rule itself -/
 
 /-- The cells of the unit mesh of `ℤ^d` that the exploration of the rectangle can reveal. -/
@@ -238,6 +239,7 @@ theorem reachSq_subset_doneSq_of_none {d : ℕ} {a b : Fin 2 → ℝ} {lev : ℝ
     (h : exploreNext d a b lev bf A ω = none) :
     reachSq a b lev bf (doneSq d a b A) ω ⊆ doneSq d a b A :=
   subset_doneSq_of_pickIdx_none reachSq_subset h
+
 
 /-! ### The rule is admissible -/
 

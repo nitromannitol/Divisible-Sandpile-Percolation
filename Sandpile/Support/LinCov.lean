@@ -81,6 +81,7 @@ theorem integral_indNoRetEver [NeZero d] :
   rw [← h, ← integral_survInd (d := d) 0]
   exact integral_congr_ae (Filter.Eventually.of_forall fun X => (survInd_zero X).symm)
 
+
 section Indep
 variable {d : ℕ}
 

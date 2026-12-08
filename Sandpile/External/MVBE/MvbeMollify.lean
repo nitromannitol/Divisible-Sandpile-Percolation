@@ -82,6 +82,7 @@ theorem mvbeMollifyKernel_exists (μ : Measure E) [μ.IsAddHaarMeasure] {r : ℝ
 
 end Kernel
 
+
 section Mollify
 
 variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
@@ -277,6 +278,7 @@ theorem mvbeMollify_fderiv_eq_zero (hφ : MvbeMollifyKernel μ φ r) {f : E → 
         Filter.eventually_of_mem (isOpen_ball.mem_nhds hmem) hc
       simp [hev.fderiv_eq]
   simp [this]
+
 
 /-- **Mollification of a `C¹` function with Lipschitz gradient** (measure-explicit form).
 See `mvbeMollify_exists` for the statement without a measure. -/

@@ -61,6 +61,7 @@ theorem integrable_heatKernelBM_mul (hd : 1 ≤ d) {t : ℝ} (ht : 0 < t)
   rw [Real.norm_eq_abs, abs_of_nonneg (heatKernelBM_nonneg d ht.le u v)]
   exact heatKernelBM_le d ht u v
 
+
 /-- The kernel paired with a test function is bounded by the sup norm of the test
 function, uniformly in the time and in the point: the kernel has total mass one. -/
 theorem abs_integral_heatKernelBM_mul_le (hd : 1 ≤ d) {t : ℝ} (ht : 0 < t)
@@ -402,5 +403,6 @@ theorem integral_swap_time (hd : 1 ≤ d) {T : ℝ} (hT : 0 ≤ T)
   refine MeasureTheory.setIntegral_congr_fun measurableSet_Ioo fun r hr => ?_
   exact integral_swap_time_inner hd hr.1 (fun r' => w r r')
     (hw.comp (measurable_const.prodMk measurable_id)) Wb (fun s => hWb r s) φ hφ u
+
 
 end Sandpile.Support

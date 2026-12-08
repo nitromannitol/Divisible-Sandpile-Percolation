@@ -111,6 +111,7 @@ theorem arm_bound_ballField {Ω : Type} [MeasurableSpace Ω] {d : ℕ} {P : Meas
   have hc41 : c ^ 4 < 1 := pow_lt_one₀ hc.le hc1 (by norm_num)
   exact arm_bound_of_blocking P _ hmeas hind hc4 hc41 hprob κ hκ r₁ r₂ hr₁ hr S hS
 
+
 /-- The arm bound `eq:fixed-scale-arm` in the `C (1+z₂)^{-α}` shape the
 exploration's per-square estimate consumes, from `arm_bound_ballField` at
 `r₁ = 1` and `r₂ = 1 + z₂`. -/
@@ -161,6 +162,7 @@ theorem arm_bound_real {Ω : Type} [MeasurableSpace Ω] {d : ℕ} {P : Measure �
   apply mul_nonneg
   · exact inv_nonneg.mpr (by linarith)
   · exact Real.rpow_nonneg (by linarith) _
+
 
 /-- The circuit events of the annuli of separated scales are independent: the
 regions are at distance more than the dependence range `2s`, and each circuit

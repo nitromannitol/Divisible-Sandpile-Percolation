@@ -218,6 +218,7 @@ theorem integral_ballStoppedKernel [MeasurableSpace ΩB] {d : ℕ} (hd : 1 ≤ d
   simp only [one_mul, intervalIntegral.integral_const, smul_eq_mul, mul_one, sub_zero] at h
   exact h
 
+
 /-- `Real.toNNReal` tends to `atTop` along `atTop`: for every `N`, the reals
 past `(N : ℝ≥0) : ℝ` truncate to an `NNReal` at least `N`. -/
 theorem tendsto_real_toNNReal_atTop : Tendsto Real.toNNReal atTop atTop := by

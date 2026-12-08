@@ -127,6 +127,7 @@ lemma exists_finite_kernel_two_scale_tail (θ K : ℝ) (hθ : 0 < θ) :
   rw [integral_linear_pi_zero μ (integrable_id_of_exp_moment μ θ hθ hexp) hmean coeff] at hh
   simpa only [sub_zero] using hh
 
+
 /-- The two-scale tail transported to the finite kernel field `finiteKernelField a ζ z`
 at an arbitrary base point `z`: the same conclusion as
 `exists_finite_kernel_two_scale_tail` holds for `a` compactly supported and summably

@@ -146,4 +146,5 @@ theorem gaussianPotential_stopped_increment_integral {ΩW ΩB : Type*}
       simp [M, hb]
     _ = Z (t + δ) x ω - Z t x ω := by simp
 
+
 end Sandpile.Support

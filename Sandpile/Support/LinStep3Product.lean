@@ -179,6 +179,7 @@ theorem card_inter_image_le_pairs (i j : ℕ) (X Y : ℕ → ι) :
       rw [← hr1, ← hr2, this]
   exact_mod_cast hcard
 
+
 /-- **Step 3 in the shape `eq:dgt4-positive-path-covariance` needs.**  With every threshold
 at most `c`, the two products differ by at most `2c` times the number of shared time pairs. -/
 theorem abs_prod_joint_sub_prod_sep_le_count (i j : ℕ) (X Y : ℕ → ι) (p q : ι → ℝ) (c : ℝ)

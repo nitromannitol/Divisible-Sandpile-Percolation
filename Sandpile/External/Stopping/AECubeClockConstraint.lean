@@ -57,4 +57,6 @@ theorem cubeStoppingPayoffs_eq_clockPayoffs_of_brownian {Ω : Type*} [Measurable
     exact (cube_constraint_iff_le_truncated_regular_clock (fun t => B t ω) x _ _ T
       (hτT ω) hregω.2.1 hregω.2.2).2 hkillω
 
+
+
 end Sandpile.External.Stopping

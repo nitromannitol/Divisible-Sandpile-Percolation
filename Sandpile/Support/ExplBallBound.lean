@@ -169,6 +169,7 @@ theorem brownianValue_le_of_pointwise_bound {P : Measure Ω} [IsProbabilityMeasu
   rw [hdisc]
   linarith [h0, hsup]
 
+
 /-- The bundle of `lem:brownian-ball-localization` at one sample point, from the samplewise
 polynomial growth of the field, its continuity on the time strip, and the strong Markov step. -/
 theorem ballLocalizationInput_of_growth {P : Measure Ω} [IsProbabilityMeasure P]
@@ -223,6 +224,7 @@ theorem ballInput_of_samplewise_growth {PW : Measure ΩW} [IsProbabilityMeasure 
               mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (by positivity) h1 p) hC
           _ = C * (1 + ‖u‖) ^ p * (1 + ‖y - u‖) ^ p := by rw [mul_pow]; ring)
   exact BallLocalizationInput.of B PB (fun t z => Z t z ω) T A K u hfull hf (hst u hu)
+
 
 /-- Almost surely, the far values `farValues B PB (fun t z => Z t z ω) T A K` are bounded
 above, from a uniform polynomial growth bound on `Z` and a uniform bound `M` on the `p`-th

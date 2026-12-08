@@ -175,4 +175,5 @@ theorem exists_log_floor_sqrt (Aex : ℕ) :
     linarith
   linarith
 
+
 end Sandpile

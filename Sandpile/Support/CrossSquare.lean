@@ -152,6 +152,7 @@ theorem sqAdj_segPt {p p' : Space 2} (h : sqAdj (sqOf p) (sqOf p')) (t : ℝ)
   rw [abs_le]
   constructor <;> omega
 
+
 /-- The squares that can meet the rectangle with corners `a` and `b`. -/
 noncomputable def rectSq (a b : Fin 2 → ℝ) : Finset (Sandpile.Site 2) :=
   Finset.Icc (fun i => ⌊a i⌋) (fun i => ⌊b i⌋)

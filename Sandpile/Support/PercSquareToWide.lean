@@ -66,4 +66,6 @@ theorem tb_square_to_wide {r : ℕ} (_hr : 1 ≤ r) (F : Site 2 → ℝ) (ℓ : 
     simp [Matrix.vecHead]
     omega
 
+
+
 end Sandpile

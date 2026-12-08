@@ -72,4 +72,5 @@ theorem stoppingSup_congr_of_le (n : ℕ) (x : Site d) (F G : ℕ → (ℕ → S
         integral_congr_ae (Filter.Eventually.of_forall fun X => (h (τ X) (hτn X) X).symm)⟩
   simp only [stoppingSup, hset]
 
+
 end Sandpile

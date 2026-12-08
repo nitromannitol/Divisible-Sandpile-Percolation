@@ -268,4 +268,5 @@ theorem exists_correlation_gap (hd : 5 ≤ d) :
   rw [tsum_green_mul_shift x y]
   exact hval
 
+
 end Sandpile

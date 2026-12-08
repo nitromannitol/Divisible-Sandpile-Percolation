@@ -70,6 +70,7 @@ theorem integrable_abs_rpow_of_exp (ν : Measure ℝ) [IsProbabilityMeasure ν]
     rw [Real.norm_eq_abs, abs_of_nonneg (Real.rpow_nonneg (abs_nonneg z) p)]
     exact hdom z
 
+
 /-- **The dyadic-annulus bound for the interpolated rescaled field, with power one and one
 amplitude at every scale.**  Outside an event of the prescribed probability, and for every
 cutoff radius at least one, the field on the `j`-th dyadic annulus is at most `K` times the

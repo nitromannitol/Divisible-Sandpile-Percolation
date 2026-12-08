@@ -84,6 +84,7 @@ theorem negSobolevNorm_le_finset_sup_add_of_le {d : ℕ} (D : Set (Space d))
           ← mul_assoc, mul_inv_cancel₀ hrne, one_mul]
       · rw [← ENNReal.ofReal_mul hr.le, show r * (ε / r) = ε by field_simp]
 
+
 end LatticeProb.Sobolev
 
 end
@@ -166,6 +167,7 @@ theorem domain_dual_dist_le_fin_coordinates {d : ℕ} {s s₀ t : ℝ} (hs : 0 �
     ‖U - V‖ ≤ C * (negSobolevNorm d t D H).toReal := hdual
     _ ≤ C * (‖f‖ + ε / C) := mul_le_mul_of_nonneg_left htReal hC.le
     _ = C * ‖f‖ + ε := by field_simp
+
 
 end Sandpile.Continuum
 
@@ -287,6 +289,7 @@ theorem isCompact_closure_rawDualBall {d : ℕ} {s s₀ t : ℝ} (hs : 0 ≤ s)
     · intro U hU V hV
       exact hdist U V hU hV
   exact htotal.closure.isCompact_of_isClosed isClosed_closure
+
 
 end Sandpile.Continuum
 

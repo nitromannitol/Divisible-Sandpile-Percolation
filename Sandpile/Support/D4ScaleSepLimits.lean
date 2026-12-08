@@ -33,6 +33,7 @@ open Real Filter Topology
 
 namespace Sandpile.D4Super
 
+
 /-- An affine function of `log R` divided by a positive power of `R` tends to `0`, via
 `Real.isLittleO_log_rpow_atTop`. -/
 theorem tendsto_affine_log_div_rpow (a b c : ℝ) (hc : 0 < c) :
@@ -119,6 +120,7 @@ theorem tendsto_scale_sep_first (α : ℝ) (hα : 2 < α) :
     rw [mul_div_assoc]
     gcongr
 
+
 /-- Eventually the intermediate scale `n_R = ⌊R √t_R⌋₊` is at most half of `t_R = ⌊R^α⌋₊`. -/
 theorem nR_le_half_floor (α : ℝ) (hα : 2 < α) :
     ∀ᶠ R : ℝ in atTop,
@@ -146,6 +148,7 @@ theorem nR_le_half_floor (α : ℝ) (hα : 2 < α) :
   have hprod : R * Real.sqrt (⌊R ^ α⌋₊ : ℝ) ≤ (⌊R ^ α⌋₊ : ℝ) / 2 := by
     nlinarith [Real.sq_sqrt ht0]
   exact le_trans (Nat.floor_le (by positivity)) hprod
+
 
 /-- For `R ≥ 2` the logarithm of `R^α + 2` is nonnegative and at most `log 2 + α log R`. -/
 theorem log_rpow_add_two_bounds (α : ℝ) (hα : 2 < α) (R : ℝ) (hR : 2 ≤ R) :

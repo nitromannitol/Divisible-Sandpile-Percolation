@@ -22,6 +22,7 @@ namespace Sandpile
 
 variable {d : ℕ}
 
+
 variable {d : ℕ}
 
 /-- In dimensions one to three the variance rate of `eq:Qt-table` is the power
@@ -44,6 +45,7 @@ theorem supOverSd_nonneg (d n : ℕ) : 0 ≤ supOverSd d n := by
   rw [supOverSd]
   exact div_nonneg (greenSupRate_nonneg d n) (Real.rpow_nonneg (Nat.cast_nonneg n) _)
 
+
 variable {d : ℕ}
 
 /-- The lattice power at a geometric scale. -/
@@ -58,6 +60,8 @@ theorem rpow_geom_scale {q N : ℕ} (hq : 1 ≤ q) (hN : 1 ≤ N) (j : ℕ) (α 
     ← Real.rpow_natCast ((q : ℝ) ^ α) j, ← Real.rpow_mul hq0.le]
   congr 1
   ring
+
+
 
 variable {d : ℕ}
 
@@ -123,6 +127,8 @@ theorem greenSupRate_geom_le (hd : 1 ≤ d) (hd3 : d ≤ 3) {q N : ℕ} (hq : 1 
     rw [hleft, hright, Real.rpow_zero, one_pow]
     norm_num
 
+
+
 variable {d : ℕ}
 
 /-- The third-moment rate `supOverSd d (N q^j)` at the geometric scale `N q^j` is at most
@@ -175,5 +181,6 @@ theorem sum_supOverSd_geom_le (hd : 1 ≤ d) (hd3 : d ≤ 3) {q N : ℕ} (hq : 1
     linarith
   rw [← Finset.mul_sum] at hbound
   nlinarith [hbound, hgeom, hs]
+
 
 end Sandpile

@@ -100,6 +100,7 @@ theorem sobolevWeight_le_coordinate_symbols (m : ℕ) (θ : ℝ) (hθ : 0 < θ)
       simpa only [mul_assoc] using
         mul_le_mul_of_nonneg_left h (Real.rpow_nonneg (by norm_num : (0 : ℝ) ≤ 2) ((m : ℝ) + θ))
 
+
 end LatticeProb.Sobolev
 
 end
@@ -192,6 +193,7 @@ theorem lintegral_sobolevWeight_le_coordinate_derivatives {d : ℕ}
       have hn : ‖u‖ = ‖f.toLp 2‖ := (Lp.fourierTransformₗᵢ (Space d) ℂ).norm_map _
       rw [← ofReal_norm, ← ofReal_norm, hn]
       rfl
+
 
 end Sandpile.Continuum
 

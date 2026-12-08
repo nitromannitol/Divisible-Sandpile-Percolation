@@ -245,6 +245,8 @@ lemma bandShape_monotone {θ : ℝ} (hθ : 0 ≤ θ) (m : ℕ) : Monotone (bandS
   have := mul_le_mul_of_nonneg_right hab hm
   linarith
 
+
+
 /-- `bandShape θ m` is nonnegative, as a sum of products of the nonnegative `bandCoeff θ m i`
 and `bandStep`. -/
 lemma bandShape_nonneg {θ : ℝ} (hθ : 0 ≤ θ) (m : ℕ) (r : ℝ) : 0 ≤ bandShape θ m r :=

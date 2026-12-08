@@ -77,6 +77,7 @@ theorem sum_scaledCoeff_sq_eq_time {R : ℝ} (hR : 0 < R) (L T : ℝ) (q : ℝ �
     (fun a b => q ((a : ℝ) / R ^ 2) * q ((b : ℝ) / R ^ 2)) ⌊R ^ 2 * T⌋₊
     (fun n x y => Sandpile.heatKernel d n x y), Finset.sum_product]
 
+
 /-- **The cut weight changes the sum of squares by `O(δ)`, uniformly in the
 scale.**  The two weights agree unless one of the two times is below `2δR²`, and
 the pairs of times with that property number at most `2(2δR²+1)(R²T)`, each
@@ -281,6 +282,7 @@ theorem sum_scaledCoeff_sq_eq_timeKernel {R : ℝ} (hR : 0 < R) (L T : ℝ) (g :
   rw [timeKernel]
   simp only [div_eq_mul_inv]
   ring
+
 
 /-- The double interval integral of `q` against the Brownian heat kernel equals the double
 integral over the open square of any `q'` agreeing with `q` on `[0, T]`, by applying

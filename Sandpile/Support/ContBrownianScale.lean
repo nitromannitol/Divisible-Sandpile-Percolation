@@ -128,6 +128,8 @@ theorem isBrownianStopping_scaled {ΩB : Type*} (d : ℕ) {T : ℝ≥0} (hT : T 
     (τ ω : ℝ≥0∞) ≤ ((T * t : ℝ≥0) : ℝ≥0∞)
   rw [ENNReal.coe_le_coe, ENNReal.coe_le_coe, div_le_iff₀ (pos_iff_ne_zero.mpr hT), mul_comm]
 
+
+
 /-- The converse: multiplying a stopping time of the rescaled motion by `T` gives a
 stopping time of the original one.  Together with the previous lemma this is the
 identification of the two families of stopping times. -/
@@ -156,5 +158,7 @@ theorem isBrownianStopping_unscaled {ΩB : Type*} (d : ℕ) {T : ℝ≥0}
   change ((T * σ ω : ℝ≥0) : ℝ≥0∞) ≤ (t : ℝ≥0∞) ↔
     (σ ω : ℝ≥0∞) ≤ ((t / T : ℝ≥0) : ℝ≥0∞)
   rw [ENNReal.coe_le_coe, ENNReal.coe_le_coe, le_div_iff₀ (pos_iff_ne_zero.mpr hT), mul_comm]
+
+
 
 end Sandpile.Support

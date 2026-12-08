@@ -82,6 +82,7 @@ theorem perimB_dyadic {α : Type*} [MeasurableSpace α] (ν : Measure α) (N : �
   have h2 : q ^ n ≤ q ^ (n + 1) := pow_le_pow_right₀ hq.le (Nat.le_succ n)
   nlinarith
 
+
 /-- **Open outer band for `N = √(perimN2 h ·)` on the product measure** from (G4): for
 `0 < s < s' ≤ 2 s`, `μ{s < N < s'} ≤ 3 C (s' - s)` when `Ψ(t) ≤ C t`. -/
 theorem perimB_open_band {m : ℕ} (h : Fin m → ℝ) {C : ℝ} (hC0 : 0 ≤ C)

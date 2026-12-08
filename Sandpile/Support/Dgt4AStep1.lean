@@ -31,6 +31,7 @@ namespace Sandpile
 
 variable {d : ℕ}
 
+
 /-- `D_n(x)=(V_\infty-u_n)(x)-P(V_\infty-u_n)(x)` at a general site. -/
 theorem sceneryDeviationField_eq_centered (hd : 3 ≤ d) (ζ : Site d → ℝ)
     (hconv : ∀ y : Site d, ∃ L : ℝ,
@@ -80,6 +81,8 @@ theorem centeredValue_eq_telescope (hd : 3 ≤ d) (ζ : Site d → ℝ)
     ring
   rw [hsplit] at htel
   linarith [htel]
+
+
 
 /-- `\E P^ju_n(0)=\E u_n(0)`: the mean odometer does not depend on the site and the heat
 kernel is a probability. -/

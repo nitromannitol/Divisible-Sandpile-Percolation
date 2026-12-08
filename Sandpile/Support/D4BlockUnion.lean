@@ -17,6 +17,7 @@ open MeasureTheory
 noncomputable section
 namespace Sandpile
 
+
 /-- Union bound for the good-block event: the block of a coarse site fails only
 if the low set of the field has one of the four blocking `∗`-crossings. -/
 theorem measure_not_blockGood_le {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω)

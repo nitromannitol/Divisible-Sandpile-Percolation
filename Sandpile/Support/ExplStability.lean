@@ -320,6 +320,7 @@ theorem stability_gap_of_close (hStab : Sandpile.External.ContinuumStoppingStabi
     exact this
   exact hR₀ R hR T hTmem x hx F i hwalk hbm
 
+
 /-- A bounded walk reward has a bounded set of attainable payoffs. -/
 theorem bddAbove_walkPayoffs_of_bound (hd : 1 ≤ d) (x : Site d) (n : ℕ)
     (F : ℕ → (ℕ → Site d) → ℝ) (M : ℝ)
@@ -337,5 +338,6 @@ theorem bddAbove_walkPayoffs_of_bound (hd : 1 ≤ d) (x : Site d) (n : ℕ)
         intro X
         exact hb (τ X) X
     _ = M := by simp
+
 
 end Sandpile

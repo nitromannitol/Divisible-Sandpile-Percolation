@@ -87,4 +87,5 @@ theorem integral_abs_sceneryDeviation_le_two_mean_div (hd : 1 ≤ d) (ν : Measu
   rw [le_div_iff₀ hnR] at hbound ⊢
   nlinarith [hmono, hbound, hnR]
 
+
 end Sandpile

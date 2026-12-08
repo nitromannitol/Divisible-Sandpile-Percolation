@@ -268,4 +268,5 @@ theorem exists_deterministic_growth_ae {Ω : Type*} [MeasurableSpace Ω]
     rw [← h4]
     exact not_lt.mp h3
 
+
 end Sandpile.Support

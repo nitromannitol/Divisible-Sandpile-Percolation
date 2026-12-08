@@ -96,6 +96,7 @@ theorem binaryProjection_ae_eq_condExp (ν : Measure ℝ) [IsProbabilityMeasure 
     rw [he, integral_const, measure_smul_average]
   · simpa [h] using integral_binaryProjection ν hint hS
 
+
 /-- If `Set.Iic (-a)` has positive `ν`-mass, its conditional average `⨍ z in Set.Iic (-a), z ∂ν`
 is at most `-a`, since every point of the set is at most `-a`. -/
 theorem average_Iic_neg_le (ν : Measure ℝ) [IsProbabilityMeasure ν]

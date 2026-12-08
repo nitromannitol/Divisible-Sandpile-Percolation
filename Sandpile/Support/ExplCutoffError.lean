@@ -147,6 +147,7 @@ theorem bddAbove_stoppingPayoffs_of_bound (B : ℝ≥0 → ΩB → Space d) (P :
         exact le_trans (neg_le_abs _) (hb _ _)
     _ = M := by simp
 
+
 /-- **The Brownian cutoff error of the four-term bound, with Gaussian decay in `A`.** -/
 theorem exists_brownianDiscount_cutoff_gap (d : ℕ) :
     ∃ C c : ℝ, 0 < C ∧ 0 < c ∧
@@ -176,6 +177,7 @@ theorem exists_brownianDiscount_cutoff_gap (d : ℕ) :
   intro τ hτ hτT
   exact hbound x Ω mΩ P hP B hB h T A M ρ hT hM hxρ hρA hb τ hτT (hmeas τ hτ hτT)
     (hint τ hτ hτT)
+
 
 end Sandpile.Continuum
 
@@ -237,5 +239,6 @@ theorem integral_cutoff_le_measure_walk (hd : 1 ≤ d) (x : Site d)
         rfl
     _ = M * (walkLaw d x).real
         {X : ℕ → Site d | A ≤ ‖Sandpile.External.Lclt.scaledSite R (X (τ X))‖} := by ring
+
 
 end Sandpile

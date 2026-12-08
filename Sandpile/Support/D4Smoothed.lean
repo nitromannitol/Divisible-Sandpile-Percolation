@@ -194,6 +194,8 @@ theorem abs_diffSmoothed_update_le (s : Finset (Site d)) (m n : ℕ) (x : Site d
   have := smoothedCoeff_nonneg (d := d) m n x (siteEnum s i)
   nlinarith [abs_nonneg (ξ i - y), hodo]
 
+
+
 /-! ### The window coefficient at a general site -/
 
 /-- Some window coefficient is nonzero, which is what the concentration lemma

@@ -103,6 +103,7 @@ theorem exists_uniform_brownian_le_grid_value
     (le_max_right 0 _).trans ((le_abs_self _).trans he)
   linarith
 
+
 /-- The uniform lower bound in the real-horizon parameterization. -/
 theorem exists_uniform_brownian_le_grid_value_real
     {d : ℕ} [NeZero d] {ΩB : Type*} [MeasurableSpace ΩB]

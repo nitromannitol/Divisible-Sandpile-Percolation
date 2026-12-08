@@ -187,6 +187,7 @@ theorem integrable_exitOvershoot (hm : ∀ t, StronglyMeasurable (B t))
     have h2 : -t ≤ |t| := neg_le_abs t
     linarith
 
+
 /-- The integrated one-step inequality. -/
 theorem integral_exitOvershoot_step (_hd : 0 < d) (_hB : IsBrownian d y B P)
     (hc : ∀ ω, Continuous fun t => B t ω) (hm : ∀ t, StronglyMeasurable (B t)) (_hs : 0 < s)

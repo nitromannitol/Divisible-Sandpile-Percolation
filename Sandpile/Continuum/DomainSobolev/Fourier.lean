@@ -215,6 +215,7 @@ theorem weightedFourierTestMap_norm_sq {d : ℕ} (D : Set (Space d)) (s : ℝ)
     ‖weightedFourierTestMap D s φ‖ ^ 2 = (sobolevNormSq d s φ.1).toReal :=
   (weightedFourierVector_spec s φ).2
 
+
 end Sandpile.Continuum
 
 end

@@ -230,6 +230,7 @@ theorem swap_kernel_sub (hd : 1 ≤ d) {T r : ℝ} (hr : 0 < r)
   refine MeasureTheory.integral_congr_ae (Filter.Eventually.of_forall fun r' => ?_)
   ring
 
+
 /-- The map `v ↦ (∫_{(0,T)} w r' * heatKernelBM d (r + r') u v dr') * φ v` is
 integrable, being `φ` dominated by the constant bound
 `T * (Wb * (4π r / (2d))^{-d/2})` on the inner time integral. -/
@@ -346,6 +347,7 @@ theorem abs_time_pairing_sub_le (hd : 1 ≤ d) {T : ℝ} (hT : 0 ≤ T) {r : ℝ
             (fun z => by rw [abs_abs]; exact hC z) u
           exact le_trans (le_abs_self _) this
 
+
 /-! ### The difference of the two double time integrals -/
 
 /-- The difference of the two double time integrals, each paired with `φ` through
@@ -424,6 +426,7 @@ theorem aesm_space_pairing (d : ℕ) (T : ℝ) (w : ℝ → ℝ → ℝ)
       ((volume : Measure (Space d)).prod (volume : Measure (Space d))) :=
     h4.mul hφ.aestronglyMeasurable.comp_snd
   exact h5.integral_prod_right'
+
 
 /-- The double space integral of the double time integral is bounded by the
 square of the length of the interval times the bound on the weight times the sup
@@ -561,6 +564,7 @@ theorem integral_cut_majorant_eq {T δ : ℝ} (hT : 0 ≤ T) (a : ℝ) :
     linarith
   rw [MeasureTheory.integral_add (integrable_const _) hint,
     MeasureTheory.setIntegral_const, volume_Ioo_toReal hT, smul_eq_mul]
+
 
 /-- A continuous function bounded in absolute value by a constant `M` is
 integrable on the interval `(0, T)`, by domination by the constant `M` on that

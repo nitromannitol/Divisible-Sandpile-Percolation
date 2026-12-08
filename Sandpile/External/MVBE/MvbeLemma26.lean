@@ -10,6 +10,7 @@ public import Sandpile.External.MVBE.MvbeGaussConv
 open MeasureTheory ProbabilityTheory Matrix
 open scoped MatrixOrder RealInnerProductSpace
 
+
 /-!
 # Raic's Lemma 2.6: the Gaussian average of the derivatives of the Mehler smoothing
 
@@ -52,6 +53,7 @@ theorem mvbe_iteratedDeriv_integral {X : Type*} [MeasurableSpace X] (P : Measure
       (ae_of_all _ fun x s _ => by rw [Real.norm_eq_abs]; exact hC x s)
       (integrable_const C) (ae_of_all _ fun x s _ => hd x s)
     exact this.2.deriv
+
 
 section mehlerFamily
 
@@ -105,6 +107,8 @@ theorem mvbe_iteratedDeriv_integral_mehlerN {X : Type*} [MeasurableSpace X] (P :
     · exact (mvbe_continuous_mehlerNHerm k u).measurable.comp measurable_snd
 
 end mehlerFamily
+
+
 
 theorem mvbe_psd_aux {d : ℕ} {Sq : Matrix (Fin d) (Fin d) ℝ} {σ c s : ℝ} (hσ : 0 ≤ σ)
     (hσ1 : σ ≤ 1) (hcs : c ^ 2 + s ^ 2 = 1)
@@ -173,6 +177,7 @@ theorem mvbe_conv_decomp {Sq : Matrix (Fin d) (Fin d) ℝ} (hSq : 0 ≤ Sq) {σ 
   rw [hdec, Measure.conv_comm]
   simp
 
+
 /-- Parametric integral of a measurable function against a convolution kernel is measurable. -/
 theorem mvbe_measurable_integral_add {M : Type*} [AddCommMonoid M] [MeasurableSpace M]
     [MeasurableAdd₂ M] (ν : Measure M) [SFinite ν] {h : M → ℝ} (hh : Measurable h) :
@@ -236,6 +241,7 @@ theorem mvbe_integral_decomp {Sq : Matrix (Fin d) (Fin d) ℝ} (hSq : 0 ≤ Sq) 
   rw [← e1, ← e2, hdec]
 
 end gaussianPart
+
 
 section main
 
@@ -394,5 +400,6 @@ theorem mvbe_lemma_2_6_min {d r : ℕ} (hr1 : 1 ≤ r) (hr3 : r ≤ 3) {α : ℝ
   exact smul_nonneg (sub_nonneg.2 (min_le_left _ _)) zero_le_one
 
 end main
+
 
 end Sandpile.External.MVBE

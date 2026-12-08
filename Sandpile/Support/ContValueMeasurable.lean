@@ -38,6 +38,7 @@ theorem aemeasurable_of_continuousMap {ΩW : Type*} [MeasurableSpace ΩW]
     AEMeasurable (fun ω => Φ (ContinuousMap.mkD (fun _ : E => (0:ℝ)) 0) ω) PW :=
   (hΦ (ContinuousMap.mkD (fun _ : E => (0:ℝ)) 0)).aemeasurable
 
+
 /-- The compact box `[0,T] × B(0,L)` on which the field is read. -/
 def valueBox (d : ℕ) (T L : ℝ) : Set (ℝ × Space d) :=
   Set.Icc (0:ℝ) T ×ˢ Metric.closedBall (0 : Space d) L
@@ -52,6 +53,7 @@ theorem continuous_subtype_of_continuousOn_box {ΩW : Type*} (d : ℕ) (T L : �
     Continuous (fun p : Set.Icc (0:ℝ) T ×ˢ Metric.closedBall (0 : Space d) L =>
       Z p.1.1 p.1.2 ω) := by
   exact (continuous_apply ω).comp (h.comp_continuous continuous_subtype_val fun p => p.2)
+
 
 /-- The same, for a field already evaluated at the sample point. -/
 theorem continuous_subtype_of_continuousOn_box_apply {ΩW : Type*} (d : ℕ) (T L : ℝ)
@@ -82,6 +84,8 @@ theorem aemeasurable_field_box {ΩW : Type*} [MeasurableSpace ΩW]
     (E := ↥(Set.Icc (0:ℝ) T ×ˢ Metric.closedBall (0 : Space d) L))
     PW (fun ω (p : ↥(Set.Icc (0:ℝ) T ×ˢ Metric.closedBall (0 : Space d) L)) =>
       Z p.1.1 p.1.2 ω) hf hc
+
+
 
 /-- The value, read through the continuous function on a compact box, is measurable in
 the continuous function.  The box is a closed ball, so that the space of continuous

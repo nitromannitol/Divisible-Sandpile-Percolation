@@ -109,6 +109,7 @@ theorem bandProfile_law (P : BandParameters) (hA : P.A⁻¹ ≤ P.l1)
       = Iio (-(P.level k - bandWidth P.l1 (P.level k) * r)) from hset]
   exact hmain.trans hk.le
 
+
 /-- **The first half of `eq:dgt4-band-upper-isolation`.**  The mass the law puts
 above the `k`th band level is `o(ω_k)`: it is the profile estimate at `r = 0`. -/
 theorem bandUpperIsolation_tail_law (P : BandParameters) (hA : P.A⁻¹ ≤ P.l1)
@@ -125,5 +126,6 @@ theorem bandUpperIsolation_tail_law (P : BandParameters) (hA : P.A⁻¹ ≤ P.l1
   rw [hset, hzero, sub_zero] at hr
   rw [Real.norm_eq_abs]
   linarith
+
 
 end Sandpile.Support

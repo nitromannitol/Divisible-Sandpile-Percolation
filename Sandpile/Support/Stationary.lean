@@ -213,6 +213,7 @@ theorem odometerOf_le_bound (ζ : Site d → ℝ) :
       rw [hcast]
       exact add_le_add hzeta havg
 
+
 /-! ### Integrability and stationarity of the mean odometer -/
 
 /-- Under a stationary scenery law the positive part of the scenery is

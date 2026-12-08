@@ -62,6 +62,7 @@ theorem exists_joint_version_of_ae_continuous {E Ω : Type*}
     exact hω n ⟨s n x, (s n).mem_range_self x⟩
   exact ht.limsup_eq
 
+
 end Sandpile.Support
 
 namespace Sandpile.Continuum
@@ -102,6 +103,7 @@ theorem whiteNoise_integral_comm_continuous {E Ω U : Type*}
   · exact hi.2.trans (hG.mono fun ω hω => integral_congr_ae
       (Eventually.of_forall fun u => hω (q u)))
 
+
 /-- If `Z` is almost surely jointly continuous on every compact strip
 `Set.Icc 0 T ×ˢ Set.univ`, then almost surely its restriction to nonnegative times
 `ℝ≥0 × Space d` is continuous, patching the strips using the one strip that contains
@@ -132,6 +134,7 @@ theorem ae_continuous_nonneg_of_time_strips {d : ℕ} {Ω : Type*} [MeasurableSp
       (gt_mem_nhds hn')
   filter_upwards [ht] with q hq
   rw [min_eq_left hq.le]
+
 
 /-- The Gaussian-potential specialization of `whiteNoise_integral_comm_continuous`: for
 `Z t x =ᵐ gaussianPotential d ν2 W t x` and `q : U → ℝ≥0 × Space d` with time coordinate

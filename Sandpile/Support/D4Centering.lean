@@ -25,6 +25,7 @@ open MeasureTheory ProbabilityTheory
 noncomputable section
 namespace Sandpile
 
+
 /-- The centring change of variables in dimension four: the mass law of `μ` is
 the centred mass law of the law of `(s-1)/8`, since `σ = 1 + 8ζ`. -/
 theorem centeredMassLaw_map_centering (μ : Measure ℝ) :
@@ -42,6 +43,7 @@ theorem centeredMassLaw_map_centering (μ : Measure ℝ) :
   unfold Sandpile.centeredMassLaw
   rw [hmap]
 
+
 /-- After centering and rescaling by `s ↦ (s - 1) / 8`, the pushed-forward law has mean zero,
 since the original mean is `1`. -/
 theorem integral_centering_eq_zero (μ : Measure ℝ) [IsProbabilityMeasure μ]
@@ -56,6 +58,7 @@ theorem integral_centering_eq_zero (μ : Measure ℝ) [IsProbabilityMeasure μ]
     rw [integral_div]
   rw [h2, integral_sub hint' (integrable_const 1), hmean, integral_const]
   simp
+
 
 /-- The exponential-moment integral transforms under the centering map exactly as expected:
 `∫ exp(8θ₀|z|)` against the pushed-forward law of `s ↦ (s - 1) / 8` equals `∫ exp(θ₀|s - 1|)`
@@ -74,6 +77,7 @@ theorem integral_exp_centering (μ : Measure ℝ) (θ₀ : ℝ) :
   rw [abs_div, show |(8 : ℝ)| = 8 by norm_num]
   ring
 
+
 /-- Integrability of the exponential moment `exp(θ₀|s - 1|)` under `μ` transfers to
 integrability of `exp(8θ₀|z|)` under the centered and rescaled pushed-forward law, since the two
 integrands agree pointwise via `z = (s - 1) / 8`. -/
@@ -87,6 +91,7 @@ theorem integrable_exp_centering (μ : Measure ℝ) (θ₀ : ℝ)
   congr 1
   rw [abs_div, show |(8 : ℝ)| = 8 by norm_num]
   ring
+
 
 /-- The variance lower bound `ν₀² ≤ evariance id μ` transfers to `(ν₀/8)² ≤ evariance id`
 under the centered, rescaled pushed-forward law, since `evariance` is quadratic under scaling by
@@ -125,6 +130,7 @@ theorem evariance_centering_le (μ : Measure ℝ) [IsProbabilityMeasure μ]
     ring
   rw [hsplit]
   gcongr
+
 
 /-- A finite exponential moment `∫ exp(θ₀|s - 1|) dμ` for some `θ₀ > 0` implies `id` itself is
 integrable, using the elementary bound `θ₀ t ≤ exp(θ₀ t) - 1` (`Real.add_one_le_exp`) applied at

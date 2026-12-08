@@ -94,6 +94,7 @@ theorem integrable_stopped_martingale_and_integral_eq {Ω : Type*} [mΩ : Measur
     simpa using hM.setIntegral_eq (show (0 : ℝ≥0) ≤ T + 1 from zero_le) MeasurableSet.univ
   exact ⟨hτint, he.trans hzero.symm⟩
 
+
 open LatticeProb
 
 variable {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}

@@ -22,6 +22,7 @@ namespace Sandpile
 
 variable {d : ℕ}
 
+
 open MeasureTheory Filter Topology
 open scoped Classical
 

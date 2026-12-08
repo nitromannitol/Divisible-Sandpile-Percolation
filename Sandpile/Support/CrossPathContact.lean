@@ -62,4 +62,5 @@ theorem exists_last_contact {f : ℝ → ℝ} (hf : Continuous f)
   rw [hvu] at hev
   exact hlt.ne hev
 
+
 end Sandpile.Support.CrossPathContact

@@ -77,6 +77,7 @@ theorem stronglyMeasurable_toLp_of_uncurry {U X : Type*}
   rw [hid]
   exact Real.continuous_sqrt.measurable.comp hi
 
+
 open Sandpile.Continuum Sandpile.Support
 open scoped NNReal ENNReal
 

@@ -36,6 +36,7 @@ open Sandpile Sandpile.Continuum
 
 variable {d : ℕ}
 
+
 /-- Convergence of the second moment to zero is convergence of the `L²` norm to
 zero, which is what convergence in measure needs. -/
 theorem tendsto_eLpNorm_of_tendsto_integral_sq {Ω : Type*} [MeasurableSpace Ω]
@@ -62,6 +63,7 @@ theorem tendsto_eLpNorm_of_tendsto_integral_sq {Ω : Type*} [MeasurableSpace Ω]
     have := hcc.tendsto 0
     simpa using this
   exact hcomp.comp h
+
 
 /-- The pairing of a field with a test function is a finite linear combination of
 the values of the field, so it is square integrable when they are. -/
@@ -113,6 +115,7 @@ theorem weightedMembraneCov_eq (d : ℕ) (ν2 κ T : ℝ) (φ ψ : Space d → �
     Sandpile.Continuum.weightedMembraneCov d ν2 κ T φ ψ
       = Sandpile.Frozen.WeightedMembraneLimit.generalWeightedMembraneCov d ν2 T
           (fun r => (1 - r / T) ^ κ) φ ψ := rfl
+
 
 /-- A centred square-integrable law has an integrable positive part. -/
 theorem integrable_max_zero (ν : Measure ℝ) [IsProbabilityMeasure ν]

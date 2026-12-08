@@ -89,6 +89,7 @@ theorem log_count_pow {q t m : ℕ} (hq : 2 ≤ q) (ht : 3 ≤ t)
     _ = (1 + 1 / Real.log (q:ℝ)) ^ ((3 : ℝ) / 4) * Real.log (t:ℝ) ^ ((3 : ℝ) / 4) :=
         Real.mul_rpow h1 h2
 
+
 /-- **`thm:critical-toppling` in real form.**  The two-term bound of
 `sandpile.tex:1735-1793`, before the passage to `ℝ≥0∞`. -/
 theorem exists_critical_toppling_bound

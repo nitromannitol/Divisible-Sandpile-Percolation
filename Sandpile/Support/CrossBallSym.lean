@@ -234,6 +234,7 @@ theorem cov_ballKernel_comp {d : ℕ} (s : ℝ)
   unfold ballKernel
   rw [hu y, hv y]
 
+
 /-- The covariance of the ball field is invariant under the plane symmetries of
 `sandpile.tex:2103`: the lift of the symmetry to `ℝ^d` is an isometry that
 preserves Lebesgue measure and carries the centre of one kernel to the centre of

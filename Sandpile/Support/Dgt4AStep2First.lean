@@ -271,6 +271,7 @@ theorem exists_step2_first_bound
     linarith only [h]
   exact add_le_add (mul_le_mul_of_nonneg_right hc1 hq1) (mul_le_mul_of_nonneg_right hc2 hq2)
 
+
 /-- **The first display of Step 2 of case (a)** (`sandpile.tex:5099-5102`):
 `\E u_n(0)\,\E[P^{k_n+1}|V_\infty-u_{n-k_n}+\E u_n(0)|(0)]\to0` for any horizon `k_n`
 with `2k_n\leq n` and `k_n\log n/n\to0`. -/

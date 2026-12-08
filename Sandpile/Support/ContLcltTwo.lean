@@ -306,4 +306,5 @@ theorem tendsto_scaled_time_sum_of_localCLT'
   rw [hAdef, hFdef]
   exact (scaled_time_sum_eq_filter' hR T g₁ g₂ (X R) (Y R)).symm
 
+
 end Sandpile.Support

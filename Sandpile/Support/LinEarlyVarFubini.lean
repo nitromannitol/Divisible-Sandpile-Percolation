@@ -87,6 +87,7 @@ theorem integral_mean_eq_mean_integral {α β : Type*} [MeasurableSpace α] [Mea
     · filter_upwards with p
       rw [Real.norm_eq_abs]; exact hFb p.1 p.2
 
+
 /-- **The Fubini step of the early variance expansion.**  For jointly measurable,
 uniformly bounded `F, G`, the covariance of the `ν`- and `ν₂`-integrals of `F` and
 `G` equals the `ν.prod ν₂`-integral of the pointwise covariance, i.e.
@@ -188,5 +189,6 @@ theorem covariance_integral_integral {α β : Type*} [MeasurableSpace α] [Measu
   unfold covariance
   simp_rw [hFc, hGc, hprod]
   rw [hswap]
+
 
 end Sandpile

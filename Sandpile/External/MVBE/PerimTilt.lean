@@ -138,6 +138,7 @@ theorem perimAct_nonneg (c z : ℝ) : 0 ≤ perimAct c z := by
 theorem perimAct_le_one (c z : ℝ) : perimAct c z ≤ 1 := by
   unfold perimAct; split_ifs <;> norm_num
 
+
 /-! ### One-coordinate integrability -/
 
 theorem integrable_perimPos_pow (c : ℝ) (n : ℕ) :
@@ -196,6 +197,7 @@ theorem integrable_mul_perimWt (t c : ℝ) {C : ℝ → ℝ} (hC : Integrable C 
   filter_upwards with z
   rw [norm_mul, Real.norm_of_nonneg (perimWt_pos t c z).le]
   exact mul_le_of_le_one_right (norm_nonneg _) (perimWt_le_one t c z)
+
 
 /-! ### (a) Product formulas on `Measure.pi` -/
 
@@ -297,6 +299,7 @@ theorem perim_integrable_pair {i j : Fin m} (hij : i ≠ j) (c₁ c₂ : ℝ →
 
 end Prod
 
+
 /-! ### One-coordinate constants -/
 
 theorem perimU_nonneg (t c : ℝ) : 0 ≤ perimU t c :=
@@ -372,6 +375,7 @@ theorem perimE4_eq_integral (t c : ℝ) :
   refine (setIntegral_eq_integral_of_forall_compl_eq_zero fun z hz => ?_).symm
   rw [perimPos_of_le (not_lt.mp hz)]; simp
 
+
 /-! ### Vector-level elementary facts -/
 
 section Vec
@@ -426,6 +430,7 @@ theorem measurable_perimTilt (h : Fin m → ℝ) (t : ℝ) : Measurable (perimTi
   unfold perimTilt
   have := measurable_perimTN2 h
   fun_prop
+
 
 /-- **Tail product bound.** Removing the factors of a finite set `S` costs at most `e ^ #S`:
 `∏_{l ∉ S} a_l ≤ e ^ #S * exp (-U)`, because `a_l = 1 - u_l ≤ exp (-u_l)` and `u_l ≤ 1`. -/
@@ -498,6 +503,7 @@ theorem perim_integral_pair_tilt (h : Fin m → ℝ) (t : ℝ) {i j : Fin m} (hi
   simp_rw [perimTilt_eq_prod]
   exact perim_integral_pair hij c₁ c₂ (fun l => perimWt t (h l))
 
+
 theorem perim_tail_prod_empty_le (h : Fin m → ℝ) (t : ℝ) :
     ∏ l, perimA t (h l) ≤ Real.exp (-perimUsum h t) := by
   simpa using perim_tail_prod_le t h ∅
@@ -568,6 +574,7 @@ theorem perim_integral_N2_tilt_le (h : Fin m → ℝ) {t : ℝ} (ht : t ≠ 0) :
   rw [mul_comm]
   exact mul_le_mul_of_nonneg_right (perim_tail_prod_erase_le h t j)
     (mul_nonneg (sq_nonneg t) (perimE2_nonneg t (h j)))
+
 
 theorem integrable_perimPos_div_pow (c t : ℝ) (n : ℕ) :
     Integrable (fun z => (perimPos c z / t) ^ n) (gaussianReal 0 1) := by
@@ -673,6 +680,7 @@ theorem perim_integral_N2sq_tilt_le (h : Fin m → ℝ) (t : ℝ) :
   unfold perimE4sum perimE2sum
   have : (∑ i, perimE2 t (h i)) * ∑ j, perimE2 t (h j) = (∑ i, perimE2 t (h i)) ^ 2 := by ring
   nlinarith [this]
+
 
 /-! ### The second moment and the Cauchy-Schwarz step -/
 
@@ -788,6 +796,7 @@ theorem perim_integral_S_tilt_le_K (h : Fin m → ℝ) (t : ℝ) :
   integral_mono (perimS_tilt_integrable h t) (perimTK_tilt_integrable h t) fun x =>
     mul_le_mul_of_nonneg_right (perimS_le_K h x) (perimTilt_pos h t x).le
 
+
 end Vec
 
 /-! ### (b) The abstract real inequalities -/
@@ -854,6 +863,7 @@ theorem perim_tilt_real_chain {Ψ I A B E Q E2 E4 t : ℝ}
     _ ≤ Real.exp 1 * (K * (√(min 1 Q) * √R)) :=
         mul_le_mul_of_nonneg_left (hI.trans hsq) he0.le
     _ = Real.exp 1 ^ 2 * E * √(min 1 Q) * √R := by rw [hK]; ring
+
 
 /-! ### (c) The tilted Cauchy-Schwarz chain -/
 

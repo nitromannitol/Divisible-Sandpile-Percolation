@@ -82,6 +82,7 @@ theorem kstBridge_sq_of_bad_scales
   obtain ⟨g, hg⟩ := exists_intervalIso_comparison_of_finite_steps (kstScaleIso 1) b K hb
   exact sq_le_of_sqrt_mul_le_of_scale g (b K) (b 0) hg hclose'
 
+
 /-- Primal and dual bad-scale estimates turn the last good comparison into the final
 bridge comparison. -/
 theorem kstBridge_comparison_of_bad_scales

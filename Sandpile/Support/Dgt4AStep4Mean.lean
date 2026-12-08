@@ -208,4 +208,5 @@ theorem gaussianMeanIncrement_of
       = green d 0 0 * Δ n / I n
   field_simp
 
+
 end Sandpile

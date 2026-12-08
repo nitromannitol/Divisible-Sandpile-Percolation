@@ -117,6 +117,7 @@ theorem exists_setIntegral_gt_sq_lt {α : Type*} [MeasurableSpace α] {μ : Meas
   refine ⟨(n : ℝ), Nat.cast_nonneg n, ?_⟩
   rwa [integral_indicator (hmeas n)] at hn
 
+
 /-! ### The `L²` convergence of the kernel -/
 
 /-- `ballKernel d s u` is measurable, as the translate of the measurable
@@ -197,6 +198,7 @@ theorem tendsto_integral_sq_ballStoppedKernel
     _ < ε / 2 + ε / 2 := by
         exact add_lt_add hTsmall hMlt
     _ = ε := add_halves ε
+
 
 /-! ### Chebyshev for the white noise, and the convergence in probability -/
 

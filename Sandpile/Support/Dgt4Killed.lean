@@ -58,6 +58,7 @@ theorem symmDiff_contact_eq_killed
   measure_symmDiff_congr_left _
     ((Sandpile.Frozen.dgt4_origin_frozen d hd ν hatom hmean hvar hvar').1 n).1
 
+
 /-- `ThresholdRelativeError`, the threshold comparison of both case proofs, written
 with the contact event replaced by `{-ζ(0) > Pw_n(0)}`. -/
 theorem thresholdRelativeError_killed

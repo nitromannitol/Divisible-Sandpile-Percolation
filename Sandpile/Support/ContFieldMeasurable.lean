@@ -27,6 +27,8 @@ theorem aemeasurable_gaussianPotential {ΩW : Type*} [MeasurableSpace ΩW]
     AEMeasurable (fun ω => gaussianPotential d ν2 W t x ω) PW := by
   exact ((hW.meas _ (memLp_greenTimeBM hd hd3 ht x)).const_mul (Real.sqrt ν2)).aemeasurable
 
+
+
 /-- A modification of the Gaussian heat potential is a.e. measurable in the sample
 point at every `(t,x)`. -/
 theorem aemeasurable_of_modification {ΩW : Type*} [MeasurableSpace ΩW]

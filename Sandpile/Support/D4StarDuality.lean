@@ -84,6 +84,7 @@ lemma starGraph_adj_planeTranslate {z w : Site 2}
     · show planeTranslate x z 3 = planeTranslate x w 3
       rw [planeTranslate_apply_three, planeTranslate_apply_three]
 
+
 /-- The star hom from the plane rectangle into the ambient lattice. -/
 def planeRectStarHom (ϑ : ℝ) (r : ℕ) (x : Site 4) :
     ((starLatticeGraph 2).induce ((planeRectangle ⌊ϑ * r⌋₊ r : Finset (Site 2)) : Set (Site 2)))

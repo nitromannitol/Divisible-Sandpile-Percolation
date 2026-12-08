@@ -281,6 +281,7 @@ theorem exists_mesh {s δ : ℝ} (hs : 0 < s) (hδ : 0 < δ) :
       div_le_iff₀ hmpos]
     nlinarith
 
+
 /-- Continuum planar duality for a square, at the cost of the level `η`: for a
 continuous field on the plane and every `η > 0`, either the superlevel set at
 `-η` contains a compact connected left-right crossing of the square `[0,s]²`, or

@@ -173,6 +173,7 @@ theorem integrableOn_centredKernel_sq {d : ℕ} (hd : d = 2 ∨ d = 3) {s : ℝ}
     filter_upwards [hae] with x hx
     exact centredKernel_three_sq_le hs hx
 
+
 /-- Hence it is integrable on the plane: it vanishes off that ball. -/
 theorem integrable_centredKernel_sq {d : ℕ} (hd : d = 2 ∨ d = 3) {s : ℝ} (hs : 0 < s) :
     Integrable (fun y : Sandpile.Continuum.Space d => centredKernel d s y ^ 2) volume := by

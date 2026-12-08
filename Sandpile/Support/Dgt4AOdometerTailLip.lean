@@ -49,4 +49,5 @@ theorem abs_avgIterate_odometerOf_update_le (hd : 5 ≤ d) (ζ : Site d → ℝ)
   rw [Sandpile.avg_iterate_green_eq_tailKernel (by omega : 3 ≤ d) j z,
     Sandpile.tsum_heatKernel_add_eq_tailKernel j z]
 
+
 end Sandpile

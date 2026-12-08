@@ -206,6 +206,7 @@ theorem abs_cutoff_sub_le (A : ℝ) (hA : 0 < A) (w w' : Space d) :
         div_le_div_of_nonneg_right
           (by simpa [norm_sub_rev] using abs_norm_sub_norm_le w' w) hA0
 
+
 end Continuum
 
 /-- **The oscillation of the cutoff-weighted mesh field between two lattice sites at unit
@@ -692,5 +693,6 @@ theorem exists_odometer_cell_oscillation
           ← ENNReal.ofReal_add (by positivity) (by positivity)]
         congr 1
         ring
+
 
 end Sandpile

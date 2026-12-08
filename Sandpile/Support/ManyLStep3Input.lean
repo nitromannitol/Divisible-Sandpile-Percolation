@@ -92,4 +92,5 @@ theorem dgt4_many_limits_of_step3 (d : ℕ) (hd : 5 ≤ d)
   exact dgt4_many_limits_of_sub d hd ν hprob hmean hvar hdens htail
     (hstep3 ν hmean hvar hdens htail)
 
+
 end Sandpile.Support

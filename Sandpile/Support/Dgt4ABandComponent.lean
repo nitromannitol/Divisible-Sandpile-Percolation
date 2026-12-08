@@ -95,6 +95,7 @@ lemma bandComponentCDF_eq_one_of_ge (hθ : 0 < θ) (hm : 0 < m) (hl1 : l1 < 1) (
     nlinarith
   rw [bandComponentCDF, bandShape_eq_one_of_one_le hθ hm this]
 
+
 /-- The band CDF is nonnegative, inherited from `bandShape_nonneg`. -/
 lemma bandComponentCDF_nonneg (hθ : 0 ≤ θ) (s : ℝ) : 0 ≤ bandComponentCDF l1 a θ m s :=
   bandShape_nonneg hθ m _

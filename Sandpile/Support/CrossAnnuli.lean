@@ -153,6 +153,7 @@ theorem uniform_annulus_side_crossing (hRSW : Sandpile.External.ContinuumRSW) :
   exact (min_le_left _ _).trans
     ((ENNReal.ofReal_le_iff_le_toReal (measure_ne_top P _)).1 (h.trans htrans))
 
+
 /-- Annuli with radii increasing by a factor eight are separated by more than
 the dependence range of the unit ball field. -/
 theorem annulusRegion_separated (x : Space 2) {r : ℝ} (hr : 2 ≤ r) :
@@ -212,6 +213,7 @@ theorem uniform_annulus_avoidance (hRSW : Sandpile.External.ContinuumRSW)
     (fun i j => annulus_rect_subset x (by linarith [hrad i]) j)
     (fun i => annulus_nondegenerate x (by linarith [hrad i])) hc0.le hc1.le
     (fun i j => hside Ω P (ballField d W 1) hm hc hsym hass x _ (hrad i) j) n
+
 
 /-- Negating every white-noise coordinate preserves the white-noise law and
 its jointly measurable versions. -/

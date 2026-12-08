@@ -95,6 +95,7 @@ theorem exists_integral_sq_omegaShift_le {s : ℝ} (hs : 0 ≤ s)
     mul_le_mul_of_nonneg_right (by linarith) hwnn2
   linarith
 
+
 /-- **The `H^{-s}(D)` norm of an `ω`-representative.**  For every rescaled
 lattice field `f`, the norm of `[f^{(R)}]^ω` is at most a constant of `D`, `ω`
 and `s` times `(R^{-d}∑_x f(x)^2)^{1/2}`, the sum running over the cells of the

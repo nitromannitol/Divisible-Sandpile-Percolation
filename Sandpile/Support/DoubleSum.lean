@@ -34,6 +34,7 @@ theorem sum_time_pair_identity (f : ℕ → ℝ) (t : ℕ) (ht : 1 ≤ t) :
     push_cast
     ring
 
+
 /-- The double sum `∑_{a,b<t} f(a+b)` is within `5M` of the singly-weighted sum
 `∑_{1≤s<t} s * f(s)`, given `f` is nonnegative, bounded by `M` at `0`, and bounded by
 `M/n^2` beyond, via `LatticeProb.pairCount` and the inverse-square tail bound
@@ -99,6 +100,7 @@ theorem double_sum_sub_weighted_bound (f : ℕ → ℝ) (M : ℝ) (hM : 0 ≤ M)
   rw [abs_of_nonneg (by
     linarith [hf 0, Finset.sum_nonneg (fun s (_ : s ∈ Finset.Ico 1 t) => hf s)])]
   linarith
+
 
 /-- Combining `double_sum_sub_weighted_bound` with `sum_time_pair_identity` and a pointwise
 paired approximation `f n + f (n + 1) ≈ A/n^2 * exp (-2q/n)` (error `C/n^3`) bounds the double

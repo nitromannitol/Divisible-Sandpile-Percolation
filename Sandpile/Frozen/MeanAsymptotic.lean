@@ -29,6 +29,7 @@ open scoped NNReal ENNReal
 
 universe u
 
+
 -- FROZEN-STATEMENT-BEGIN
 theorem Sandpile.Frozen.dlt4_mean_asymptotic
     (hStab : Sandpile.External.ContinuumStoppingStability.{u})

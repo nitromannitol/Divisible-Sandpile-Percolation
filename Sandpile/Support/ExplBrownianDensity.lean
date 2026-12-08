@@ -45,6 +45,7 @@ theorem brownian_shift_coord_hasLaw {Ω : Type*} [MeasurableSpace Ω]
   rw [hb]
   rw [mul_div_cancel_left₀ _ hs]
 
+
 /-- The measure on `Space d` with density the product Gaussian density
 `∏ i, gaussianPDF (z i) v` equals the pushforward of the product measure
 `Measure.pi (fun i => gaussianReal (z i) v)` under the coordinate isometry
@@ -70,6 +71,7 @@ theorem euclidean_gaussDensity_mean_eq_map {d : ℕ} (z : Space d)
   rw [hpi, map_withDensity_measurePreserving (MeasurableEquiv.toLp 2 (Fin d → ℝ))
     (PiLp.volume_preserving_toLp (Fin d)) hm]
   rfl
+
 
 /-- For a Brownian motion `B` on `Space d`, the pushforward law of `z + (B r - B 0)` under
 `P` is the measure on `Space d` with density `heatKernelBM d r z`, obtained by transporting
@@ -138,5 +140,6 @@ theorem brownian_transition_integral {Ω : Type*} [MeasurableSpace Ω]
       (integral_map hF hf.aestronglyMeasurable).symm
     _ = ∫ y, heatKernelBM d r z y * f y := by
       rw [hmap, integral_heatKernelBM_measure (show 0 ≤ (r : ℝ) from r.property)]
+
 
 end Sandpile.Support

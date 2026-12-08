@@ -115,6 +115,7 @@ theorem exists_uniform_brownian_cube_le_killed_grid_value
     (hCv T G hGc M hG).2.trans_eq (hCv T G hGc M hG).1.symm
   linarith
 
+
 /-- The uniform lower bound in the real-horizon parameterization. -/
 theorem exists_uniform_brownian_cube_le_killed_grid_value_real
     {d : ℕ} [NeZero d] {ΩB : Type*} [MeasurableSpace ΩB]

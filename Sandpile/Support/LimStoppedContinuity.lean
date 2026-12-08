@@ -143,6 +143,7 @@ theorem continuous_stoppedReward {ΩW : Type*} {d : ℕ} {Z : ℝ → Space d �
   unfold stoppedReward
   exact (h1.neg).mul ((continuous_ballCutoff d s).comp continuous_snd)
 
+
 /-- `planePoint (d := d)` embedding a point of the plane `Space 2` into `Space d` by
 padding with zero coordinates is continuous. -/
 theorem continuous_planePoint (d : ℕ) : Continuous (planePoint (d := d)) := by
@@ -220,6 +221,7 @@ theorem exists_bound_stoppedReward {ΩW : Type*} {d : ℕ} {Z : ℝ → Space d 
           exact ballCutoff_le_one s p.2
       _ = C := mul_one C
       _ ≤ max C 0 := le_max_left _ _
+
 
 /-! ### The continuity of the ball-stopped field -/
 
@@ -323,6 +325,7 @@ theorem continuous_ballStoppedField {PB : Measure ΩB} [IsProbabilityMeasure PB]
       exact hMb (v n) hn (st b)
     · filter_upwards with b
       exact ((continuous_stoppedReward_point hT.le hZω s (st b)).tendsto w).comp hvw
+
 
 /-- **The approximation on a set is decided by countably many points.**  Both fields are
 continuous in the plane point on one event of full measure, and being within `c` is a closed

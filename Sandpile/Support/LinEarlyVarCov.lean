@@ -42,4 +42,5 @@ theorem covariance_pathIntegral_eq_walkPair [NeZero d]
     (walkLaw d x) (walkLaw d y) g h hg hh C hgb hhb]
   rfl
 
+
 end Sandpile

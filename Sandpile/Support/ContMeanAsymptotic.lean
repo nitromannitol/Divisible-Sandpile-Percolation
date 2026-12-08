@@ -141,6 +141,7 @@ theorem memLp_two_of_integrable_exp_abs {Ω : Type*} [MeasurableSpace Ω] (P : M
       rw [Real.norm_eq_abs, abs_of_nonneg (Real.exp_nonneg _)]
       exact Real.exp_le_exp.mpr (by nlinarith [neg_le_abs (f ω), abs_nonneg (f ω), hθ.le])))
 
+
 /-- The exponential moment of the continuum value in the absolute value,
 together with its measurability, gives its square integrability. -/
 theorem memLp_continuumValue_of_exp_moment {ΩW ΩB : Type*} [MeasurableSpace ΩW]

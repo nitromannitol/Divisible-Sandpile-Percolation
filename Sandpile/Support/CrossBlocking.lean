@@ -67,6 +67,7 @@ theorem no_lattice_walk_of_levels {X : Sandpile.Continuum.Space 2 → ℝ}
   have h2 : X (gridPt t (z : Site 2)) ≤ l' := hq z hzq
   linarith
 
+
 /-- Two lattice sites `z` and `w` that agree off a coordinate `i` and differ by exactly `1`
 in coordinate `i` are adjacent in `lattice 2`. -/
 theorem adj_of_coord {z w : Site 2} (i : Fin 2) (hother : ∀ j ≠ i, z j = w j)
@@ -144,6 +145,7 @@ theorem exists_lattice_walk_pair {z w : Site 2}
         exact ⟨SimpleGraph.Walk.cons hzm (SimpleGraph.Walk.cons hmw SimpleGraph.Walk.nil),
           SimpleGraph.Walk.start_mem_support _, SimpleGraph.Walk.end_mem_support _⟩
 
+
 /-- A sequence of sites that are pairwise within Chebyshev distance `1` of their successor is
 carried by a `lattice 2` walk from `v 0` to `v n` that visits every `v j`, obtained by
 concatenating the two-step walks of `exists_lattice_walk_pair` along the sequence. -/
@@ -165,6 +167,8 @@ theorem exists_lattice_walk_seq {v : ℕ → Site 2} {n : ℕ}
       · have hje : j = n + 1 := by omega
         subst hje
         exact (SimpleGraph.Walk.mem_support_append_iff p q).mpr (Or.inr hq2)
+
+
 
 /-- The blocking of Step 1 (`sandpile.tex:2233-2235`) in the form the arm bound
 consumes: a nearest-neighbour left-right walk of a lattice rectangle at level

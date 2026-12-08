@@ -141,6 +141,7 @@ theorem mean_localization_uniform (d : ℕ) (hd : 1 ≤ d) (T : ℝ) (hT : 0 < T
   refine mul_le_mul_of_nonneg_right (le_trans hP ?_) hU0
   exact mul_le_mul_of_nonneg_left hexp hC₀.le
 
+
 /-- The Step-1a localized mean lower bound with the mean bounds carried only
 beyond a threshold `t₁`, as `thm:critical-toppling-d4` gives them. -/
 theorem uniform_localized_mean_lower_thresh

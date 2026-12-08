@@ -122,6 +122,7 @@ theorem tendsto_membrane_gaussian_four (hPaired : External.PairedLocalCLTFour)
     ring
   simpa only [he, hvQ] using hclt
 
+
 /-- The variance of the dimension-four membrane at the origin, divided by `log t`, tends to
 `4·Var(ν)/π²`: the exact identity `variance_membrane` rewrites the variance as `Var(ν)` times
 the sum of squared Green weights, and `tendsto_green_square_div_log_four` supplies the limit of

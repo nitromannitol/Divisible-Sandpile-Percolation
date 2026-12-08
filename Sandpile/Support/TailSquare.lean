@@ -67,6 +67,7 @@ theorem lintegral_initial_linear (L : ℝ) (hL : 0 ≤ L) :
   rw [← intervalIntegral.integral_of_le hL, intervalIntegral.integral_const_mul, integral_id]
   ring
 
+
 /-- Given an exponential tail bound `μ{|F| > r} ≤ C·exp(-c r)` valid for all `r ≥ L`, `F` is
 square-integrable and `∫ F² ≤ L² + M` for a single constant `M` (built from the tail integral of
 `(2C)·r·exp(-c r)` via `integrableOn_rpow_mul_exp_neg_mul_rpow`) that works uniformly over every

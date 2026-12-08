@@ -59,6 +59,7 @@ theorem circuit_probability {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω}
     (fun i => hcA i)
   simpa using h
 
+
 /-- The circuit probability of the four sides of an annulus, from the FKG
 inequality: the four crossing events are increasing events of the field, each of
 probability at least `c`, so their intersection has probability at least `c ^ 4`. -/

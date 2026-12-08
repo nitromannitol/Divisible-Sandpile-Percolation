@@ -83,6 +83,7 @@ theorem Sandpile.Continuum.aemeasurable_stopped_position {Ω : Type*} [Measurabl
   filter_upwards [hc] with ω hω
   exact ite_eq_left hω
 
+
 /-- Each time-slice `B t` of a Brownian motion `IsBrownian d x B P` is almost-everywhere
 measurable under `P`, since each coordinate is an affine rescaling of an a.e.-measurable real
 Brownian motion. -/
@@ -105,6 +106,7 @@ theorem Sandpile.Continuum.IsBrownian.aemeasurable {Ω : Type*} [MeasurableSpace
   exact (WithLp.measurable_toLp 2 (Fin d → ℝ)).comp_aemeasurable
     (AEMeasurable.of_eval hm)
 
+
 /-- The stopped payoff `ω ↦ -h(T - τ ω, B (τ ω) ω)` is almost-everywhere measurable under `P`,
 given a jointly measurable reward `h`, a Brownian motion `B`, and a Brownian stopping time `τ`. -/
 theorem Sandpile.Continuum.aemeasurable_brownian_payoff {Ω : Type*} [MeasurableSpace Ω]
@@ -120,6 +122,7 @@ theorem Sandpile.Continuum.aemeasurable_brownian_payoff {Ω : Type*} [Measurable
   exact (hh.comp_aemeasurable ((aemeasurable_const.sub
     (measurable_coe_nnreal_real.comp_aemeasurable ht)).prodMk hY)).neg
 
+
 /-- A stopped payoff `ω ↦ -h(T - τ ω, Y ω)` that is almost-everywhere measurable and
 almost-everywhere bounded in absolute value by a constant `M` is integrable under a finite
 measure `P`, by comparison with the constant function `M`. -/
@@ -134,6 +137,7 @@ theorem Sandpile.Continuum.integrable_ae_bounded_stopped_payoff {Ω : Type*} [Me
     (measurable_coe_nnreal_real.comp_aemeasurable hτ)).prodMk hY)).neg
   refine (integrable_const M).mono' hm.aestronglyMeasurable ?_
   exact hb.mono fun ω hω => by simpa only [norm_neg, Real.norm_eq_abs] using hω
+
 
 /-- The stopped payoff `ω ↦ -h(T - τ ω, Y ω)` is almost-everywhere measurable when `h` is only
 continuous on the relevant time strip `Set.Icc 0 T ×ˢ Set.univ` and every value of `τ` is at
@@ -159,6 +163,7 @@ theorem Sandpile.Continuum.aemeasurable_stopped_payoff_of_continuousOn
     funext ω
     simp only [H, Set.piecewise, ite_eq_left (hmem ω)]
   exact heq ▸ (hm.comp_aemeasurable hp).neg
+
 
 /-- Every natural stopping time has an integrable bounded Borel reward. -/
 theorem Sandpile.Continuum.integrable_brownian_payoff {Ω : Type*} [MeasurableSpace Ω]

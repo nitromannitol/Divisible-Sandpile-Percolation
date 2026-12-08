@@ -47,6 +47,7 @@ theorem Sandpile.Support.measurable_erasePrefix_tail (n : ℕ) :
         (le_iSup (fun j => ⨆ (_ : n ≤ j), coordinateSigma j) i)
     simpa only [erasePrefix, ite_eq_right hi] using hm.mono hle le_rfl
 
+
 /-- A measurable set `E` invariant under changing finitely many of the initial
 coordinates (`hinv`) is measurable for the tail sigma-algebra `limsup coordinateSigma atTop`,
 since `erasePrefix n ⁻¹' E = E` for every `n`, by `measurable_erasePrefix_tail`. -/
@@ -61,6 +62,7 @@ theorem Sandpile.Support.measurableSet_tail_of_finite_changes {E : Set (ℕ → 
     exact hinv (erasePrefix n x) x ⟨n, fun i hi => by simp [erasePrefix, Nat.not_lt.mpr hi]⟩
   rw [← heq]
   exact hE.preimage (measurable_erasePrefix_tail n)
+
 
 /-- **Kolmogorov's zero-one law** for events invariant under finitely many coordinate
 changes: if the coordinates are independent (`hind`) and the invariant measurable event

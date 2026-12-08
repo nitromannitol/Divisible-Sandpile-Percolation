@@ -92,6 +92,7 @@ theorem heatKernel_eq_zero_of_not_sameParity (n : ℕ) (x y : Site d)
   by_contra hne
   exact h (sameParity_of_heatKernel_ne_zero n x y hne)
 
+
 /-- The sign of the parity class: `+1` inside it, `-1` outside.  Averaging
 against it is what restricts a lattice sum to the class. -/
 noncomputable def parSign (n : ℕ) (x y : Site d) : ℝ :=

@@ -76,6 +76,7 @@ theorem bandLaw_toReal_Iic (hw0 : 0 ≤ w0) (hw : ∀ k, 0 ≤ w k) (hθ : ∀ k
     ← ENNReal.ofReal_add (mul_nonneg hw0 hgnn) (tsum_nonneg hcdf0),
     ENNReal.toReal_ofReal (add_nonneg (mul_nonneg hw0 hgnn) (tsum_nonneg hcdf0))]
 
+
 /-- Each term `w k * bandComponentCDF l1 (a k) (θ k) (m k) s` lies between `0` and `w k`, so
 the series over `k` is summable by comparison whenever `w` is. -/
 lemma summable_weight_mul_bandComponentCDF (hw : ∀ k, 0 ≤ w k) (hθ : ∀ k, 0 < θ k)
@@ -127,6 +128,7 @@ theorem bandLaw_toReal_Iic_band (hw0 : 0 ≤ w0) (hw : ∀ k, 0 ≤ w k) (hθ : 
     show (∑' b : ℕ, w (b + 1 + k) *
         bandComponentCDF l1 (a (b + 1 + k)) (θ (b + 1 + k)) (m (b + 1 + k)) (-t))
         = ∑' i : ℕ, w (i + 1 + k) from tsum_congr hhigh, hreindex, add_assoc]
+
 
 /-- **The Step-1 tail profile estimate** (`eq:dgt4-band-profile`).  On the `k`th
 band the law's lower tail, divided by the band's weight, is `r^{ϑ_k}` up to the

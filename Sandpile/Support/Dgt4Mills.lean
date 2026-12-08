@@ -553,6 +553,8 @@ theorem integral_pdf_div_four_le (v : ℝ≥0) {a : ℝ} (ha : 0 < a) :
     _ = 3 * (v : ℝ) / a ^ 2 * ∫ s in Set.Ioi a, gaussianPDFReal 0 v s / s ^ 2 :=
         integral_const_mul _ _
 
+
+
 /-- The upper Mills bound for the integrated tail, `I(a) ≤ v²φ(a)/a²`: rewrite `I(a)` via
 `integratedTail_eq_mul_weight`, bound `∫_a^∞ φ(s)/s² ds` by `(v/a³)φ(a)` from `weight3_identity`
 using that the second weight integral is nonnegative (`integral_pdf_div_four_nonneg`). -/

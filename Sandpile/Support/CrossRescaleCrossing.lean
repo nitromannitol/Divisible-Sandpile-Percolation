@@ -164,4 +164,5 @@ theorem rescaled_crossing_estimate
   rw [hid3] at hmain
   exact le_trans (le_of_lt hmain) hscale
 
+
 end Sandpile.Support

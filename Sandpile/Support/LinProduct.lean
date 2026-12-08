@@ -323,6 +323,7 @@ theorem abs_prod_pow_sub_rpow_le {ι : Type*} (A : Finset ι) (π : ι → ℝ) 
   rw [hsplit]
   exact (abs_add_le _ _).trans (add_le_add h1 h2)
 
+
 /-- The square sum of the paper's weights along a path, `∑_{r=0}^{j} 1/(n-r)^2 ≤ 2/(n-j)`.
 With `n - j ≥ ε n` this is the paper's `∑_r π_{R,r}^2 ≤ C(ε)/n_R`. -/
 theorem sum_inv_sq_range_le (n j : ℕ) (hj : j < n) :

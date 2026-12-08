@@ -102,6 +102,7 @@ theorem integral_survival_mul_eq_measureReal (ν : Measure ℝ) [IsProbabilityMe
   rw [hfun, integral_indicator_one
     ((measurableSet_survivalSet n i X).inter (measurableSet_survivalSet n j Y))]
 
+
 /-- **The covariance estimate of Step 3 along one pair of paths**
 (`sandpile.tex:5579-5605`). -/
 theorem abs_cov_survival_le [NeZero d]

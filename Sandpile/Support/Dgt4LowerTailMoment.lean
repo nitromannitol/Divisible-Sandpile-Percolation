@@ -147,6 +147,7 @@ theorem integrable_abs_rpow_of_lowerTail (ν : Measure ℝ) [IsProbabilityMeasur
     rw [hasFiniteIntegral_iff_enorm] at hfin
     exact lt_of_le_of_lt (lintegral_mono fun t => Real.ofReal_le_enorm _) hfin
 
+
 /-- Markov's inequality for the lower tail at the exponent `p`: the second ingredient of
 "Independence, Markov's inequality, and \eqref{eq:dgt4-green-tail} give ..."
 (`sandpile.tex:5352`). -/
@@ -260,6 +261,7 @@ theorem exists_rpow_le_of_regularlyVarying {F : ℝ → ℝ} {α : ℝ}
         = F s * ((1 + δ) * r₀ ^ (-α - δ)) * (s ^ (-α - δ) * s ^ (α + δ)) := by ring
     rw [heq, hcancel, mul_one] at hmul
     linarith
+
 
 /-- The comparison behind `\P(|A_n|\geq2)=o(\P(-\zeta(0)>\E Pw_n(0)))`
 (`sandpile.tex:5353-5354`): at the level `\eta_n\E Pw_n(0)` with
@@ -447,6 +449,8 @@ theorem measure_inter_card_le_one_le {Omega iota : Type*} [MeasurableSpace Omega
         rw [measure_biUnion_finset hdisj fun B hB => hmeasEq B (hTsub B hB)]
     _ ≤ ε * 1 := by gcongr; exact prob_le_one
     _ = ε := mul_one ε
+
+
 
 /-- The same splitting with a separate bound for each value of `A_n`, which is the form the
 truncation uses: the empty value and each single site contribute separately. -/

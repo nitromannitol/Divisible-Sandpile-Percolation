@@ -225,6 +225,7 @@ theorem measurable_trace_cubes {Ω : Type} [MeasurableSpace Ω] {d n : ℕ}
       (memLp_indicator_const 2 (hmeas i) (1 : ℝ)
         (Or.inr (by rw [hvol i]; exact ENNReal.one_ne_top)))
 
+
 /-- `prop:fixed-scale-crossings` from the cube exploration: the level loss of
 Steps 2-3 is supplied by the trace law on the revealed unit cubes, and the
 assembly is `fixed_scale_crossings_of_ball`. -/

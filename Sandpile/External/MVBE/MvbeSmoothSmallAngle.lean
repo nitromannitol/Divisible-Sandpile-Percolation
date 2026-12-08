@@ -101,6 +101,7 @@ theorem mvbe_ball_disjoint_layer (C : MvbeRegularClass m κ) (hneg : MvbeNegOpen
 
 end Geometry
 
+
 section Helpers
 
 variable {m : ℕ} {κ : ℝ}
@@ -159,6 +160,7 @@ theorem mvbe_ss_layer_mass (C : MvbeRegularClass m κ) {A : Set (EuclideanSpace 
   field_simp
 
 end Helpers
+
 
 section Diff
 

@@ -298,6 +298,7 @@ theorem tendsto_truncatedGap (ν : Measure ℝ) [IsProbabilityMeasure ν]
     simpa using h
   exact (Filter.Tendsto.congr (fun L => (hrepr L).symm) key)
 
+
 /-- The second moment of a linear functional of finitely many sites of the field, bounded
 by the variance of the scenery times the square of the sum of the absolute values of the
 coefficients.  This is `Sandpile.integral_sq_linear_le` read on `Measure.infinitePi`. -/
@@ -334,6 +335,7 @@ theorem integral_sq_linear_le_site {V : Type*} [DecidableEq V]
   rw [← hint]
   have h := integral_sq_linear_le ν hmean hsq (fun j => c (e j))
   rwa [hsumS (fun v => |c v|)] at h
+
 
 /-- The right derivative of a coordinatewise convex functional of the field is a
 measurable function of the field. -/

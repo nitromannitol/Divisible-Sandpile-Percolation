@@ -113,6 +113,8 @@ theorem integral_ballKernel_eq_centred (d : ℕ) (u : Space 2) :
     Measure.measurePreserving_sub_left volume _
   exact hmp.integral_comp (MeasurableEquiv.subLeft (planePoint (d := d) u)).measurableEmbedding _
 
+
+
 /-! ### The mass of the unit kernel is positive
 
 `sandpile.tex:2090-2100` records the mass as `𝔪 = 1/4` in dimension two and `𝔪 = 1/6` in

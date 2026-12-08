@@ -80,6 +80,7 @@ theorem ae_nonneg_of_tendstoInDistribution [l.NeBot]
   have h3 : max 0 (min 1 (-(Z ω))) = 0 := hω
   linarith
 
+
 /-- **A variable dominating an unbounded variable has positive variance.**  This is
 `sandpile.tex:2024-2026`: the two stopping rules give `𝒰(1,0) ≥ max{Z(1,0),0}`, and a
 nondegenerate centred Gaussian is unbounded above, so the value is nonconstant. -/

@@ -20,6 +20,7 @@ open LatticeProb
 
 noncomputable section
 
+
 variable {E : Type*} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
   [MeasurableSpace E] [BorelSpace E]
 
@@ -78,6 +79,7 @@ theorem mehlerN_split_map {v : E} (hv : ‖v‖ = 1) :
   simp [hnC]
   ring
 
+
 theorem mehlerN_split_integral {v : E} (hv : ‖v‖ = 1) {F : E → ℝ}
     (hF : Integrable F (stdGaussian E)) :
     ∫ z, F z ∂(stdGaussian E) =
@@ -112,6 +114,7 @@ theorem mehlerN_map_inner {v : E} (hv : ‖v‖ = 1) :
     funext z; simp [real_inner_comm]
   rw [e, h]
   simp
+
 
 /-- The one-dimensional slice of `f` through `cos a • w + sin a • P y` in the direction `v`. -/
 def mehlerNSlice (a : ℝ) (f : E → ℝ) (w v y : E) (x : ℝ) : ℝ :=
@@ -155,6 +158,7 @@ theorem mehlerN_H_abs_le (a : ℝ) (g : ℝ → ℝ) {C : ℝ} (hC : ∀ x, |g x
   rw [mehlerH_eq_integral]
   simpa [Real.norm_eq_abs] using hle
 
+
 /-- The Hermite-weighted slice average along the line `t ↦ w + t (lam • v)`. -/
 def mehlerNPhi (a : ℝ) (f : E → ℝ) (w v : E) (lam : ℝ) (r : ℕ) (t : ℝ) : ℝ :=
   ∫ y, mehlerH a (mehlerNSlice a f w v y) r (t * lam) ∂(stdGaussian E)
@@ -183,6 +187,7 @@ theorem mehlerNPhi_eq (a : ℝ) {f : E → ℝ} (hf : Measurable f) {C : ℝ} (h
   refine integral_congr_ae (ae_of_all _ fun σ => ?_)
   simp only [mehlerN_inner_Psi hv, mehlerN_arg]
   rfl
+
 
 theorem mehlerN_H_stronglyMeasurable (a : ℝ) {f : E → ℝ} (hf : Measurable f) (w v : E)
     (k : ℕ) (τ : ℝ) :
@@ -240,6 +245,7 @@ theorem mehlerNPhi_hasDerivAt (a : ℝ) {f : E → ℝ} (hf : Measurable f) {C :
   refine h4.congr_deriv ?_
   ring
 
+
 omit [BorelSpace E] in
 theorem mehlerNPhi_abs_le (a : ℝ) {f : E → ℝ} {C : ℝ} (hC : ∀ x, |f x| ≤ C) (w v : E)
     (lam : ℝ) (r : ℕ) (t : ℝ) :
@@ -272,6 +278,7 @@ theorem mehlerN_iteratedDeriv_unit (a : ℝ) {f : E → ℝ} (hf : Measurable f)
     funext t
     exact (((mehlerNPhi_hasDerivAt a hf hC hs w v lam r t).const_mul
       ((lam * (Real.cos a / Real.sin a)) ^ r)).deriv).trans (by ring)
+
 
 theorem mehlerN_iteratedDeriv_line_at (a : ℝ) {f : E → ℝ} (hf : Measurable f)
     (hb : ∃ C, ∀ x, |f x| ≤ C) (hs : 0 < Real.sin a) (r : ℕ) (w u : E) (t : ℝ) :
@@ -310,6 +317,7 @@ theorem mehlerN_iteratedDeriv_line (a : ℝ) {f : E → ℝ} (hf : Measurable f)
       (Real.cos a / Real.sin a) ^ r *
         ∫ z, f (Real.cos a • w + Real.sin a • z) * mehlerNHerm r z u ∂(stdGaussian E) := by
   simpa using mehlerN_iteratedDeriv_line_at a hf hb hs r w u 0
+
 
 omit [BorelSpace E] in
 theorem mehlerN_abs_le (a : ℝ) {f : E → ℝ} {C : ℝ} (hC : ∀ x, |f x| ≤ C) (w : E) :
@@ -359,6 +367,7 @@ theorem mehlerN_iteratedDeriv_line_bound (a : ℝ) {f : E → ℝ} (hf : Measura
         ∫ z, |Polynomial.aeval z (Polynomial.hermite r)| ∂(gaussianReal 0 1) :=
   mehlerN_iteratedDeriv_line_bound_at a hf hC hs r w u 0
 
+
 /-! ### First-order calculus: Lipschitz bound and Fréchet differentiability -/
 
 theorem mehlerN_hasDerivAt_line (a : ℝ) {f : E → ℝ} (hf : Measurable f) {C : ℝ}
@@ -403,6 +412,7 @@ theorem mehlerN_hasDerivAt_line (a : ℝ) {f : E → ℝ} (hf : Measurable f) {C
     have hl : lam ≠ 0 := hu'
     field_simp
 
+
 /-- The Lipschitz constant of `mehlerN a f` for `|f| ≤ C`. -/
 def mehlerNLip (a C : ℝ) : NNReal :=
   Real.toNNReal (C * |Real.cos a / Real.sin a| *
@@ -442,6 +452,7 @@ theorem mehlerN_lipschitz (a : ℝ) {f : E → ℝ} (hf : Measurable f) {C : ℝ
     _ ≤ _ := h
     _ = _ := by ring
 
+
 /-- The Fréchet derivative of `mehlerN a f` at `w`:
 `u ↦ cot a ∫ f (cos a • w + sin a • z) ⟪z, u⟫ dγ(z)`. -/
 def mehlerNGrad (a : ℝ) (f : E → ℝ) (w : E) : StrongDual ℝ E :=
@@ -476,6 +487,7 @@ theorem mehlerN_hasFDerivAt (a : ℝ) {f : E → ℝ} (hf : Measurable f) {C : �
   rw [mehlerNGrad_apply a hf hC]
   simpa [HasLineDerivAt] using this
 
+
 /-! ### The semigroup property -/
 
 theorem mehlerN_comp_map (α β : ℝ) :
@@ -507,6 +519,7 @@ theorem mehlerN_comp_map (α β : ℝ) :
   have hC : ((‖α • ξ‖ : ℝ) : ℂ) ^ 2 + ((‖β • ξ‖ : ℝ) : ℂ) ^ 2
       = ((‖Real.sqrt (α ^ 2 + β ^ 2) • ξ‖ : ℝ) : ℂ) ^ 2 := by exact_mod_cast hreal
   linear_combination (-1 / 2 : ℂ) * hC
+
 
 theorem mehlerN_comp (a a' a'' : ℝ) {f : E → ℝ} (hf : Measurable f) {C : ℝ}
     (hC : ∀ x, |f x| ≤ C) (hs : 0 < Real.sin a)
@@ -547,6 +560,7 @@ theorem mehlerN_comp (a a' a'' : ℝ) {f : E → ℝ} (hf : Measurable f) {C : �
   rw [← h2, mehlerN_comp_map, integral_map (by fun_prop) hmeasq.aestronglyMeasurable, hsqrt]
   rfl
 
+
 theorem mehlerN_aestronglyMeasurable_fderiv (a : ℝ) (g : E → ℝ) (w : E) :
     AEStronglyMeasurable
       (fun z : E => Real.cos a • fderiv ℝ g (Real.cos a • w + Real.sin a • z)) (stdGaussian E) := by
@@ -584,6 +598,7 @@ theorem mehlerN_hasFDerivAt_of_fderiv_bdd (a : ℝ) {g : E → ℝ} (hg : Differ
       simp)
   exact h
 
+
 theorem mehlerN_fderiv_apply_of_fderiv_bdd (a : ℝ) {g : E → ℝ} (hg : Differentiable ℝ g)
     {C K : ℝ} (hC : ∀ x, |g x| ≤ C) (hK : ∀ x, ‖fderiv ℝ g x‖ ≤ K) (w y : E) :
     fderiv ℝ (mehlerN a g) w y = Real.cos a * mehlerN a (fun x => fderiv ℝ g x y) w := by
@@ -594,6 +609,7 @@ theorem mehlerN_fderiv_apply_of_fderiv_bdd (a : ℝ) {g : E → ℝ} (hg : Diffe
         rw [norm_smul, Real.norm_eq_abs]
         exact mul_le_mul_of_nonneg_left (hK _) (abs_nonneg _))) y]
   simp [mehlerN, integral_const_mul]
+
 
 theorem mehlerN_exists_split (a : ℝ) (hs : 0 < Real.sin a) :
     ∃ a' a'' : ℝ, 0 < Real.sin a' ∧ 0 < Real.sin a'' ∧
@@ -653,6 +669,7 @@ theorem mehlerN_contDiff_nat (k : ℕ) : ∀ (a : ℝ) (f : E → ℝ), Measurab
       exact (ContinuousLinearMap.le_opNorm _ y).trans
         (mul_le_mul_of_nonneg_right (hgK x) (norm_nonneg y))
 
+
 /-- **Smoothness**: for a bounded Borel `f` and `0 < sin a`, `mehlerN a f` is `C^∞`
 (`ContDiff ℝ ((⊤ : ℕ∞) : WithTop ℕ∞)`; the bare `⊤ : WithTop ℕ∞` would mean analytic). -/
 theorem mehlerN_contDiff (a : ℝ) {f : E → ℝ} (hf : Measurable f) (hb : ∃ C, ∀ x, |f x| ≤ C)
@@ -685,6 +702,7 @@ theorem mehlerN_iteratedFDeriv_three (a : ℝ) {f : E → ℝ} (hf : Measurable 
   congr 1
   funext i
   fin_cases i <;> rfl
+
 
 /-! ### The `C²_b` form -/
 
@@ -719,6 +737,7 @@ theorem mehlerND2_continuous {f : E → ℝ} (hf : ContDiff ℝ 2 f) (u : E) :
   have h1 : ContDiff ℝ 1 (fderiv ℝ f) := hf.fderiv_right (m := 1) (by norm_num)
   have h2 : Continuous (fderiv ℝ (fderiv ℝ f)) := h1.continuous_fderiv one_ne_zero
   exact (h2.clm_apply continuous_const).clm_apply continuous_const
+
 
 omit [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] in
 theorem mehlerN_slice_hasDerivAt {f : E → ℝ} (hf : ContDiff ℝ 2 f) (q v : E) (x : ℝ) :
@@ -760,6 +779,7 @@ theorem mehlerN_slice_bounds {f : E → ℝ} (hf : ContDiff ℝ 2 f) {C0 C1 C2 :
         ≤ ‖iteratedFDeriv ℝ 2 f (q + x • v)‖ * ∏ _i : Fin 2, ‖v‖ :=
           ContinuousMultilinearMap.le_opNorm _ _
       _ ≤ C2 := by simp [hv, h2 (q + x • v)]
+
 
 omit [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] in
 theorem mehlerND2_abs_le {f : E → ℝ} (hf : ContDiff ℝ 2 f) {C2 : ℝ}
@@ -837,6 +857,7 @@ theorem mehlerN_iteratedDeriv_three_C2b_unit (a : ℝ) {f : E → ℝ} (hf : Con
           module
         simp only [mehlerN_inner_Psi hv, harg]
 
+
 /-- **The `C²_b` form of the third derivative** (Raic (2.7)), in direction `u`:
 `d³/dt³ U_a f (w + t u)|_{t=0} = cos³a / sin a · ∫ ⟪z,u⟫ D² f(cos a w + sin a z)[u,u] dγ(z)`. -/
 theorem mehlerN_iteratedDeriv_three_C2b (a : ℝ) {f : E → ℝ} (hf : ContDiff ℝ 2 f)
@@ -870,6 +891,7 @@ theorem mehlerN_iteratedDeriv_three_C2b (a : ℝ) {f : E → ℝ} (hf : ContDiff
     simp_rw [hint]
     rw [integral_const_mul]
     ring
+
 
 /-! ### Complements: conventions, marginal, Fréchet derivative formulas -/
 
@@ -954,6 +976,7 @@ theorem mehlerN_iteratedFDeriv_three_C2b (a : ℝ) {f : E → ℝ} (hf : ContDif
           ∂(stdGaussian E) := by
   rw [mehlerN_iteratedFDeriv_three a hf.continuous.measurable h0 hs,
     mehlerN_iteratedDeriv_three_C2b a hf h0 h1 h2 hs]
+
 
 /-! ### Consistency with the one-dimensional calculus (`d = 1`) -/
 

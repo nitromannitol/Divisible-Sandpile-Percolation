@@ -23,6 +23,7 @@ open MeasureTheory
 noncomputable section
 namespace Sandpile
 
+
 /-- `swapPlaneAbout x y` agrees with the coordinate swap
 `permuteSite (Equiv.swap (0 : Fin 4) 1)` applied to the translate
 `permuteSite (Equiv.swap (0 : Fin 4) 1) x + y - x`, checked coordinate by coordinate. -/
@@ -63,6 +64,7 @@ lemma swapPlaneAbout_eq_permute (x y : Site 4) :
     rw [hs3]
     ring
 
+
 /-- The ball Green field read through the diagonal reflection about `x` is the
 field of the reflected scenery at a translate: this is what makes the two
 bottom-top clauses of the good-block event have the same probability as the
@@ -74,6 +76,8 @@ lemma ballGreenField_swapPlaneAbout (r : ℕ) (ζ : Site 4 → ℝ) (x y : Site 
   rw [swapPlaneAbout_eq_permute]
   exact (ballGreenField_permute (Equiv.swap (0 : Fin 4) 1) r ζ
     (permuteSite (Equiv.swap (0 : Fin 4) 1) x + y - x)).symm
+
+
 
 /-- Adjacency in `starGraph` is translation invariant: if `starGraph.Adj z w` holds then so
 does `starGraph.Adj (z + v) (w + v)`, since each of the three defining clauses of `Adj` depends
@@ -97,6 +101,7 @@ lemma starGraph_adj_add (v : Site 4) {z w : Site 4} (h : starGraph.Adj z w) :
   · intro i hi
     have := hc i hi
     simp only [Pi.add_apply, this]
+
 
 /-- A `HasStarTopBottomCrossing` witness for the translated target set `{y | y + v ∈ S}` based
 at `x` transports to a witness for `S` based at `x + v`, by translating the crossing chain
@@ -137,6 +142,7 @@ lemma hasStarTopBottomCrossing_add (ϑ : ℝ) (r : ℕ) (x v : Site 4) (S : Set 
     obtain ⟨u, hu, rfl⟩ := Option.mem_map.mp hy
     have := hlast u hu
     simp only [Pi.add_apply, this]
+
 
 /-- The blocking `∗`-crossing of the diagonally reflected field at a block
 corner has at most the probability of the blocking `∗`-crossing of the field

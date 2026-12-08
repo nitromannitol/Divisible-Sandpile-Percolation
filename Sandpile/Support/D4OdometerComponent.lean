@@ -21,6 +21,7 @@ open MeasureTheory
 noncomputable section
 namespace Sandpile
 
+
 /-- Last step of the dimension-four percolation proof: an infinite
 nearest-neighbour component of a superlevel set of a field dominated by the
 odometer at an earlier time is an infinite component of the superlevel set of

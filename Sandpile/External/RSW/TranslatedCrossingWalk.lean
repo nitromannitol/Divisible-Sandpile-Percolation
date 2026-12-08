@@ -58,6 +58,7 @@ theorem translated_bondCrossingEvent_exists_walk (w h W H : ℕ) (x y : ℤ)
     simp only [v, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_fin_one]
     omega
 
+
 /-- Each auxiliary crossing supplies an open walk in the common large rectangle with
 its endpoints on the corresponding outer and inner vertical lines. -/
 theorem kstAuxCrossingEvent_exists_walk (m : ℕ) (left : Bool)

@@ -22,6 +22,7 @@ open MeasureTheory ProbabilityTheory
 noncomputable section
 namespace Sandpile
 
+
 /-- Step 3 of the dimension-four proof for the ball field: the good-block event
 of the ball field at the level `-ε log(2r)` fails with polynomially small
 probability, uniformly in the coarse site. -/

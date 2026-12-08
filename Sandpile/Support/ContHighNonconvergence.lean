@@ -204,4 +204,5 @@ theorem high_nonconvergence_of
         (weightedMembraneCov_nonneg hLocalCLT hHeatKernel hd1 (by norm_num) hT hν2 φ hφ) hne)
       Rs Rs' hRs hRs' (hRsconv φ hφ) (hRs'conv φ hφ)
 
+
 end Sandpile.Support

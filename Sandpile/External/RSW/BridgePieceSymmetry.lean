@@ -78,6 +78,7 @@ theorem IsBondOpenWalk.map_reflectBridgeRectangle {m : ℕ} {flipX flipY : Bool}
   rw [he]
   exact hp
 
+
 /-- Reflecting in the horizontal axis exchanges the upper and lower right-corner cases. -/
 theorem kstBridgePiece_one_reflect_y (m : ℕ) :
     kstBridgePieceEvent m 1 ⊆
@@ -95,6 +96,7 @@ theorem kstBridgePiece_one_reflect_y (m : ℕ) :
     change kstBridgeCorner m false true (reflectBridgeRectangle m false true b)
     simp [kstBridgeCorner, reflectBridgeRectangle_apply, reflectPlaneCoordinates] at hb ⊢
     omega
+
 
 /-- Reflecting in the horizontal axis also sends the upper right-corner case to the lower one. -/
 theorem kstBridgePiece_two_reflect_y (m : ℕ) :
@@ -150,6 +152,7 @@ theorem kstBridgePiece_four_reflect_xy (m : ℕ) :
     change kstBridgeCorner m false false (reflectBridgeRectangle m true true a)
     simp [kstBridgeCorner, reflectBridgeRectangle_apply, reflectPlaneCoordinates] at ha ⊢
     omega
+
 
 /-- A law invariant under coordinate interchange and vertical reflection is invariant under
 independent coordinate reflections. -/

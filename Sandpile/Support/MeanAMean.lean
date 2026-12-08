@@ -278,4 +278,5 @@ theorem exists_uniform_exp_moment_rescaled_mass (d : ℕ) (hd : 1 ≤ d) (hd3 : 
         ≤ Real.exp (θ * K) * A := by
           exact mul_le_mul hexple hB hnn (Real.exp_nonneg _)
 
+
 end Sandpile.Support

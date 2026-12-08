@@ -81,6 +81,7 @@ theorem exists_strip_subpath_outside_wall_endpoints {Q : Finset (Site 2)}
   exact strip_subpath_outside_wall_endpoints p q first second hk hpath hsub hfirst hsecond
     hstrip hu hv hfirstDisjoint hsecondDisjoint hbad
 
+
 /-- An exceptional strip subpath stays on the same side of both walls at its endpoints. -/
 theorem strip_subpath_endpoints_outside_walls {M N : ℕ}
     {a b u v c d e f : centeredPlaneRectangle M N}

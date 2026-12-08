@@ -42,4 +42,5 @@ theorem sceneryDeviation_congr_box (n : ℕ) (ζ η : Site d → ℝ)
       (hnbr _ (Sandpile.boxDist_add_unit 0 i)) (hnbr _ (Sandpile.boxDist_sub_unit 0 i))
   rw [Sandpile.sceneryDeviation, Sandpile.sceneryDeviation, h0, hu, havg]
 
+
 end Sandpile

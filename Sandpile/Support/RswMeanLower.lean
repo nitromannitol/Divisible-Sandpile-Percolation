@@ -100,4 +100,5 @@ lemma exists_gaussian_rectangle_mean_lower (hRSW : External.PlanarRSW)
       (ENNReal.ofReal_lt_ofReal_iff hq).mpr hsmall
     exact lt_irrefl _ (lt_of_le_of_lt hchain hstrict)
 
+
 end Sandpile

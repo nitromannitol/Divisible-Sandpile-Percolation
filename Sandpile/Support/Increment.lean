@@ -106,6 +106,7 @@ theorem exists_log_upper_of_increment (C c : ℝ) (hC : 0 < C) (hc : 0 < c)
   rw [div_mul_eq_mul_div, le_div_iff₀ hc]
   nlinarith [hstep3, hstep4, hfin]
 
+
 /-- `log x ≤ (4/β) x^{β/4}` for `x ≥ 1`, a scale-free form of `log x ≤ x - 1`. -/
 theorem log_le_rpow_div (β : ℝ) (hβ : 0 < β) (x : ℝ) (hx : 1 ≤ x) :
     Real.log x ≤ 4 / β * x ^ (β / 4) := by
@@ -132,6 +133,7 @@ theorem log_rpow_inv_le (β : ℝ) (hβ : 0 < β) (x : ℝ) (hx : 1 ≤ x) :
   rw [Real.mul_rpow hβ4.le (Real.rpow_nonneg hx0.le _), ← Real.rpow_mul hx0.le]
   congr 2
   field_simp
+
 
 /-- **Integrating a stretched-exponential increment bound from below, with an
 explicit threshold.**  The constants and the time from which the bound holds are
@@ -275,6 +277,7 @@ theorem log_lower_of_increment_explicit (c C M β : ℝ) (hc : 0 < c) (hC : 0 < 
     have h2 : (⌈(2 * K₀ / c) ^ 4⌉₊ : ℝ) + 1 ≤ (t : ℝ) := by exact_mod_cast htbig
     linarith
   linarith
+
 
 /-- **Integrating a stretched-exponential increment bound from below.** -/
 theorem exists_log_lower_of_increment (c C M β : ℝ) (hc : 0 < c) (hC : 0 < C) (hβ : 0 < β)

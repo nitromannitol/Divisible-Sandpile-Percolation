@@ -73,6 +73,7 @@ theorem setIntegral_transition_of_restart [IsProbabilityMeasure P] {d : ℕ}
       ((hFm.comp (measurable_const.prodMk measurable_id)).aestronglyMeasurable)
   simpa only [he, hemap] using hr
 
+
 /-- If `H` satisfies the backward transition identity `hS` (transporting its value at time
 `t - u` forward under the restart law recovers its value at time `t - r`) and is integrable
 along the motion up to horizon `t`, then `r ↦ H (t - min r t) (B (min r t))` is a martingale
@@ -107,6 +108,7 @@ theorem backward_semigroup_martingale [IsProbabilityMeasure P] {d : ℕ}
     have he : (∫ ω in E, M j ω ∂P) = ∫ ω in E, M i ω ∂P := by
       simpa only [M, min_eq_left hit, hS i (min j t) hijt (min_le_right _ _)] using hr
     exact he.symm
+
 
 /-- The Brownian corollary of `backward_semigroup_martingale`: for a Brownian motion `B` with
 continuous paths and strongly measurable time slices, any field `H` satisfying the same

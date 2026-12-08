@@ -34,4 +34,5 @@ theorem variance_finset_sum_eq (μ : Measure (Site d → ℝ)) [IsProbabilityMea
   refine Finset.sum_congr rfl fun x hx => ?_
   rw [covariance_fun_sum_right' hf (hf x hx)]
 
+
 end Sandpile

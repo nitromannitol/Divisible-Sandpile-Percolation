@@ -129,6 +129,7 @@ theorem level_loss_of_exploration (hPin : Sandpile.External.Pinsker)
   rw [hRsplit, hcancel] at hcount
   linarith
 
+
 /-- The level loss in the form the fixed-scale assembly asks for: a real
 comparison of two probabilities, read as a comparison of the two measures.  The
 crossing events are not known to be measurable, and `P` applied to a set is its

@@ -169,6 +169,7 @@ theorem abs_integral_sq_sub_truncSq_le {Ω₀ : Type*} [MeasurableSpace Ω₀] (
   rw [hsub, abs_of_nonneg hnn]
   exact hfin
 
+
 /-- `a ≤ θ n` eventually, for every real `a` and every `θ > 0`. -/
 theorem eventually_le_mul_nat (θ a : ℝ) (hθ : 0 < θ) : ∀ᶠ n : ℕ in atTop, a ≤ θ * n := by
   have h : Tendsto (fun n : ℕ => θ * (n : ℝ)) atTop atTop :=

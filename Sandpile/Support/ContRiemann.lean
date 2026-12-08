@@ -267,6 +267,7 @@ theorem abs_scaled_time_block_le (hd : 1 ≤ d) {R : ℝ} (hR : 0 < R) (L : ℝ)
         ring
     _ = (A.card : ℝ) * ((Q * Q) * (C * ∫ z, |φ z|)) * R ^ (-4 : ℝ) := by rw [hexp]
 
+
 /-- **The double cell sum against a lattice kernel is a double integral.**  Both
 space sums of the previous display are Riemann sums for the mesh `R^{-1}ℤ^d`,
 and this is the exact identity behind that: the kernel is read at the embedded

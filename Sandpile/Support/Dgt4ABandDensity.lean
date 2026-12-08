@@ -93,6 +93,7 @@ theorem contDiff_bandLawDensity (hl0 : 0 < l1) (hl1 : l1 < 1)
     (fun k => contDiff_const.mul (contDiff_bandComponent l1 (a k) (θ k) (m k)))
     (bandComponent_eventually_eq_zero hl0 hl1 ha hm hatop)
 
+
 /-- The density `bandLawDensity` is nonnegative whenever the smoothing weight `w0`, all band
 weights `w k`, and all band shape parameters `θ k` are nonnegative, since it is a sum of
 nonnegative terms (`gaussianPDFReal_nonneg`, `bandComponent_nonneg`). -/
@@ -117,6 +118,7 @@ theorem bandLawDensity_pos (hw0 : 0 < w0) (hv : v ≠ 0) (hθ : ∀ k, 0 ≤ θ 
   have h2 : 0 ≤ ∑' k, w k * bandComponent l1 (a k) (θ k) (m k) x :=
     tsum_nonneg fun k => mul_nonneg (hw k) (bandComponent_nonneg (hθ k) hl1 (ha k) x)
   exact add_pos_of_pos_of_nonneg h1 h2
+
 
 section Integrals
 

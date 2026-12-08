@@ -48,4 +48,5 @@ theorem integral_sceneryDeviation_eq_zero (hd : 1 ≤ d) (ν : Measure ℝ) [IsP
     Sandpile.integral_coord ν hint 0, hmean]
   ring
 
+
 end Sandpile

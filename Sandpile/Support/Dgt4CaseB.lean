@@ -47,6 +47,7 @@ theorem centeredMassLaw_threshold_linear (d : ℕ) (ν : Measure ℝ) [IsProbabi
   rw [hpre, ← Measure.map_apply (measurable_pi_apply (0 : Sandpile.Site d))
     (by rw [hz]; exact measurableSet_Iio), hiid, hz]
 
+
 /-- The threshold probability of case (b) at the paper's level `E u_n(0)`. -/
 theorem centeredMassLaw_threshold_caseB (d : ℕ) (ν : Measure ℝ) [IsProbabilityMeasure ν]
     (hd : 1 ≤ d) (hG : 0 < Sandpile.green d 0 0) (n : ℕ) :

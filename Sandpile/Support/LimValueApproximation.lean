@@ -110,6 +110,7 @@ def Sandpile.Support.BallStoppedApproximation (d : ℕ) : Prop :=
         |ballStoppedField d Z PB B (s i : ℝ) T u ω - ballField d W (s i : ℝ) u ω| ≤ c}ᶜ
       ≤ ENNReal.ofReal δ
 
+
 /-- **The transfer lemma of the approximation argument.** If a field `V` is
 almost surely dominated by `D * G i u` for every index `i` and point `u` in a
 set `K`, and `G` and `F` are within `c` of each other on `K` off an event of

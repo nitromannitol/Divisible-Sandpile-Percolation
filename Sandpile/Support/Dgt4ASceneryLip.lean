@@ -94,4 +94,5 @@ theorem abs_sceneryDeviation_update_le (hd : 5 ≤ d) (ζ : Site d → ℝ) (z :
   · rw [ite_eq_right hz] at e0 e2
     nlinarith [e0, e1, e2, hc]
 
+
 end Sandpile

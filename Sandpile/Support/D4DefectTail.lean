@@ -202,6 +202,7 @@ theorem tsum_sq_tail_l2_le {B : ℝ} (hB : 0 ≤ B) (t : ℕ) (ht : 1 ≤ t)
               mul_le_mul_of_nonneg_left hAA hcd
           _ = 25 * B * (t : ℝ) ^ (-(1 : ℝ) / 2) := by ring
 
+
 /-- **The `ℓ²` size of the truncation defect in dimension four**, for two sites
 of the same parity: `∑_y (∑_{j≥t}(p_j(x,y) - p_j(w,y)))² ≤ C|x-w| t^{-1/2}`. -/
 theorem exists_heatKernel_tail_l2_four (hHK : Sandpile.External.HeatKernelBounds) :

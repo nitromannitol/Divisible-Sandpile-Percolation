@@ -178,6 +178,7 @@ theorem integrable_centredKernel_rpow {d : ℕ} (hd : d = 2 ∨ d = 3) {s : ℝ}
     filter_upwards [hae] with y hy
     exact centredKernel_three_rpow_le hs hy
 
+
 /-! ### From the mass to the `L²` norm, with a rate -/
 
 /-- The pointwise split: for `0 ≤ D ≤ G` and `M > 0`, `D² ≤ M·D + M^{-1/2}G^{5/2}`. -/

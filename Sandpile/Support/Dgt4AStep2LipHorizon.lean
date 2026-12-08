@@ -121,4 +121,5 @@ theorem tendsto_meanOdometer_sq_mul_horizon_lip
           exact mul_le_mul hsqlog hLip hLipnn (by positivity)
       _ = (C * K ^ 2) * (Real.log n * (dgt4Horizon d n : ℝ) ^ (-(((d : ℝ) - 4) / 4))) := by ring
 
+
 end Sandpile

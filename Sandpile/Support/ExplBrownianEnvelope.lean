@@ -33,6 +33,7 @@ noncomputable def brownianPathRadius {Ω : Type*} {d : ℕ}
     (B : ℝ≥0 → Ω → Space d) (x : Space d) (T : ℝ≥0) (ω : Ω) : ℝ :=
   sSup ((fun s : ℝ≥0 => ‖B s ω - x‖) '' Set.Icc 0 T)
 
+
 /-- `a < brownianPathRadius B x T ω` iff the path exceeds displacement `a` from `x`
 at some time `s ≤ T`: the defining `sSup` over a compact, continuous image is
 attained, so `lt_csSup_iff` reduces the strict inequality to this witness form. -/

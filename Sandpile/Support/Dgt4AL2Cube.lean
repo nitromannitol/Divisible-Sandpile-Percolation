@@ -52,4 +52,5 @@ theorem exists_integral_sceneryDeviation_sq_le_cube (hd : 5 ≤ d) (ν : Measure
         * ((n : ℝ) ^ ((1 : ℝ) / 3) / (n : ℝ)) by ring, hTn]
   ring
 
+
 end Sandpile

@@ -82,6 +82,7 @@ theorem measurable_meshFloor_comp (h : ℝ) (g : ℝ → ℝ) :
   (Measurable.of_discrete (f := fun n : ℤ => g (h * (n : ℝ)))).comp
     (Int.measurable_floor.comp (measurable_id.div_const h))
 
+
 /-- Distinct mesh intervals are disjoint. -/
 theorem mesh_Ico_disjoint {h : ℝ} (hh : 0 < h) {a b : ℕ} (hab : a ≠ b) :
     Disjoint (Set.Ico ((a : ℝ) * h) (((a : ℝ) + 1) * h))
@@ -128,6 +129,7 @@ theorem integral_meshFloor_eq_sum {h : ℝ} (hh : 0 < h) (N : ℕ) (g : ℝ → 
   have hle : (a : ℝ) * h ≤ ((a : ℝ) + 1) * h := by nlinarith
   rw [hEq, MeasureTheory.setIntegral_const, Real.volume_real_Ico_of_le hle, smul_eq_mul]
   ring
+
 
 /-- **The Riemann sums of a bounded continuous function converge to its
 integral.**  This is the analytic content of the Riemann-sum argument of

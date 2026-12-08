@@ -235,6 +235,7 @@ lemma corner_replacement_bound {I : Type*} [Fintype I] [DecidableEq I]
       exact (Finset.abs_sum_le_sum_abs _ _).trans (hB t ⟨ht.1, ht.2.le⟩)))
   simpa only [Real.norm_eq_abs, cornerAverage_one, cornerAverage_zero] using h
 
+
 /-- `cornerAverage` commutes with a finite sum over an auxiliary index `j`. -/
 lemma cornerAverage_sum {I J : Type*} [Fintype I] [DecidableEq I] [Fintype J]
     (F : J → (I → Bool) → ℝ) (t : ℝ) :

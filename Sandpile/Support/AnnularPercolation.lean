@@ -254,4 +254,5 @@ lemma origin_connection_lower_of_compl_le {d : ℕ} (ν : Measure ℝ) [IsProbab
         ← measure_compl (measurableSet_odometerOriginConnectEvent t s).compl (measure_ne_top _ _),
         compl_compl]
 
+
 end Sandpile

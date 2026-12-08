@@ -18,6 +18,7 @@ neither uses anything about the sandpile.
 
 namespace Sandpile
 
+
 /-- The number of geometric scales below `t`: the least `m` with `N q^m > t`. -/
 theorem exists_scaleCount {N q t : ℕ} (hq : 2 ≤ q) (hNt : 1 ≤ N) (hNle : N ≤ t) :
     ∃ m : ℕ, 1 ≤ m ∧ (∀ j < m, N * q ^ j ≤ t) ∧ t < N * q ^ m := by
@@ -41,6 +42,7 @@ theorem exists_scaleCount {N q t : ℕ} (hq : 2 ≤ q) (hNt : 1 ≤ N) (hNle : N
     omega
   · have := Nat.find_spec hex
     omega
+
 
 /-- If `N ≤ t * L ^ (-a)` and `t < N * q ^ m`, then `a * log L / log q ≤ m`: substituting the
 bound on `N` forces `L ^ a < q ^ m`, and taking logarithms gives the stated lower bound on
@@ -96,6 +98,7 @@ theorem scaleCount_log_upper {N q t m : ℕ} (hq : 2 ≤ q) (hN : 1 ≤ N) (hm :
     exact hlog
   linarith
 
+
 /-- Converts the logarithmic lower bound `A * log L / log q ≤ m` on `m` into a power-law decay
 bound on `κ ^ m` for `κ ∈ (0, 1)`: `κ ^ m ≤ L ^ (-(A * (-log κ) / log q))`, by writing both
 sides as exponentials and comparing exponents. -/
@@ -122,5 +125,6 @@ theorem pow_le_rpow_of_scales {κ : ℝ} (hκ0 : 0 < κ) (hκ1 : κ < 1) {q : �
       = (-(A * (-Real.log κ) / Real.log (q : ℝ))) * Real.log L := by
     field_simp
   linarith
+
 
 end Sandpile

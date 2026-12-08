@@ -88,6 +88,7 @@ theorem exists_finite_stage {Ω : Type} [MeasurableSpace Ω] (P : Measure Ω)
   obtain ⟨m, hm⟩ := hev.exists
   exact ⟨m, le_of_lt hm⟩
 
+
 /-- The chain form of the transport, which is the one Step 1's zero-one argument
 needs: the lower bound it produces is a bound on a MEASURABLE event.  It is the
 first two steps of `measure_crossing_ballField_scale`, stopped before the last
@@ -141,5 +142,6 @@ theorem measurableSet_union_rational_chain
       crossApprox (ballField d W (s : ℝ)) p q i (lev s)) :=
   MeasurableSet.iUnion fun s => MeasurableSet.iUnion fun _ =>
     measurableSet_crossApprox (hmeas (s : ℝ)) p q i (lev s)
+
 
 end Sandpile.Support

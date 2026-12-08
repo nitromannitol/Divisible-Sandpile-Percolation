@@ -75,6 +75,7 @@ def BandModuli (P : BandParameters) (d : ℕ) (ν : Measure ℝ) (e : ℕ → �
         Set.indicator {z : ℝ | -(z) ≤ P.l1 * P.level k} (fun _ => (1 : ℝ)) z ∂ν) /
       P.weight k ≤ e k)
 
+
 /-- **The diagonal argument.**  A family of properties, each holding eventually in `k`
 for every fixed positive tolerance, holds eventually at the tolerance `e k` of ONE
 positive null sequence.  For each `j` take an index beyond which the property holds at

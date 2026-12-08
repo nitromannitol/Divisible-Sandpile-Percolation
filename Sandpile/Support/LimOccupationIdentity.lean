@@ -125,6 +125,7 @@ theorem integral_mul_greenTimeBM {d : ℕ} (hd : 1 ≤ d) {t : ℝ} (ht : 0 ≤ 
     _ = ∫ r, (∫ y : Space d, F (r, y)) ∂μ := (integral_integral_swap hi).symm
     _ = ∫ r in Set.Ioo (0 : ℝ) t, transAvg d φ r z := rfl
 
+
 /-- Fubini for a bounded measurable function of two finite measure spaces. -/
 theorem integral_integral_swap_bdd {α β : Type*} [MeasurableSpace α] [MeasurableSpace β]
     (μ : Measure α) (ν : Measure β) [IsFiniteMeasure μ] [SFinite ν] [IsFiniteMeasure ν]
@@ -155,6 +156,7 @@ theorem transAvg_eq_integral {d : ℕ} (hd : 1 ≤ d) [MeasurableSpace ΩB] {PB 
   refine integral_congr_ae (Eventually.of_forall fun y => ?_)
   rw [hrc]
   exact mul_comm _ _
+
 
 /-- Joint measurability of a bounded reward along the motion. -/
 theorem measurable_reward_uncurry [MeasurableSpace ΩB] {d : ℕ} {X : ℝ≥0 → ΩB → Space d}
@@ -200,6 +202,7 @@ theorem integral_mul_greenTimeBM_motion [MeasurableSpace ΩB] {d : ℕ} (hd : 1 
         show (∫ r, φ (X r.toNNReal b) ∂μ) = ∫ r in (0 : ℝ)..T, φ (X r.toNNReal b)
         rw [intervalIntegral.integral_of_le hT, hμ, ← integral_Ioc_eq_integral_Ioo]
 
+
 /-- Joint measurability of `transAvg d φ` in the time-space pair `(r, z)`, obtained from
 `StronglyMeasurable.integral_prod_right'` applied to the jointly measurable integrand. -/
 theorem measurable_transAvg {d : ℕ} (φ : Space d → ℝ) (hφ : Measurable φ) :
@@ -217,6 +220,8 @@ theorem toNNReal_add_coe {c : ℝ≥0} {r : ℝ} (hr : 0 ≤ r) :
     Real.toNNReal ((c : ℝ) + r) = c + Real.toNNReal r := by
   refine NNReal.coe_injective ?_
   rw [NNReal.coe_add, Real.coe_toNNReal _ (by positivity), Real.coe_toNNReal r hr]
+
+
 
 /-- The stopped time-space parameter of a bounded stopping rule, as a measurable map into the
 time-space cylinder the Green kernels are indexed by. -/
@@ -451,6 +456,7 @@ theorem integral_mul_expectedGreen [MeasurableSpace ΩB] {d : ℕ} (hd : 1 ≤ d
     _ = ∫ b, (∫ r in ((τ b : ℝ))..T, φ (X r.toNNReal b)) ∂PB :=
         integral_congr_ae (Eventually.of_forall hstep6)
 
+
 /-! ### The accumulated reward as a random variable -/
 
 /-- The reward accumulated up to a measurable nonnegative time is a random variable. -/
@@ -493,6 +499,7 @@ theorem integrable_reward_upTo [MeasurableSpace ΩB] {d : ℕ} (PB : Measure ΩB
       simpa only [Real.norm_eq_abs] using hM (X r.toNNReal b))
   rw [sub_zero, abs_of_nonneg (hc0 b)] at hbnd
   exact hbnd.trans (mul_le_mul_of_nonneg_left (hcT b) hM0)
+
 
 /-- **The occupation identity, for an arbitrary bounded stopping rule.**  The kernel produced by
 the increment of the heat potential along a bounded stopping rule is the expected occupation

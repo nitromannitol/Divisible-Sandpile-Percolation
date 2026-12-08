@@ -22,7 +22,13 @@ project:
     SandpileAudit/ comparator pairs over a Mathlib-only vocabulary.
   authors:
     - "Ahmed Bou-Rabee"
+  responsible_maintainers:
+    - "Ahmed Bou-Rabee"
   license: "Apache-2.0"
+
+classification:
+  arxiv: ["math.PR"]
+  msc2020: ["60K35", "82B43", "60G60", "31C20"]
 
 sources:
   - title: "Quantitative explosion and percolation of the divisible sandpile"

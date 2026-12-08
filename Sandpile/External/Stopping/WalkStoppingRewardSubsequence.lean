@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.VaryingWeakIntegral
-import Sandpile.External.Stopping.VaryingFloorTime
+module
+
+public import Sandpile.External.Stopping.VaryingWeakIntegral
+public import Sandpile.External.Stopping.VaryingFloorTime
+
+@[expose] public section
 
 /-!
 # Subsequential limits of lattice stopping rewards

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.UnorientedCascadeProbability
-import Sandpile.External.RSW.CorridorCascade
+module
+
+public import Sandpile.External.RSW.UnorientedCascadeProbability
+public import Sandpile.External.RSW.CorridorCascade
+
+@[expose] public section
 
 /-!
 # The unoriented corridor cascade

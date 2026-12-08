@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.RoundedRewardIntegral
-import LatticeProb.Prob.BrownianExcursions.BrownianDriftExitMoment
+module
+
+public import Sandpile.External.Stopping.RoundedRewardIntegral
+public import LatticeProb.Prob.BrownianExcursions.BrownianDriftExitMoment
+
+@[expose] public section
 
 /-!
 # Integrability of stopped step-walk rewards

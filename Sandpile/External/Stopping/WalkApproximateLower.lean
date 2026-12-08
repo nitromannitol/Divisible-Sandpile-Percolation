@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkBrownianGeneralLower
-import Sandpile.External.Stopping.KilledRewardApproximation
+module
+
+public import Sandpile.External.Stopping.WalkBrownianGeneralLower
+public import Sandpile.External.Stopping.KilledRewardApproximation
+
+@[expose] public section
 
 /-!
 # Lower bounds for uniformly approximating rewards

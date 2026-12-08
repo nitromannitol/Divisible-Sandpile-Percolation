@@ -1,6 +1,10 @@
-import Mathlib
-import Sandpile.External.MVBE.PerimCoord
-import Sandpile.External.MVBE.PerimTilt
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.PerimCoord
+public import Sandpile.External.MVBE.PerimTilt
+
+@[expose] public section
 
 /-!
 # Regime II (large `t`) of the two-regime arithmetic for the orthant perimeter bound

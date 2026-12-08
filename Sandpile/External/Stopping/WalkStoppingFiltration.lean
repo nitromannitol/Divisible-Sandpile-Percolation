@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.ScaledSiteDecode
-import LatticeProb.Graph.WalkAverage
+module
+
+public import Sandpile.External.Stopping.ScaledSiteDecode
+public import LatticeProb.Graph.WalkAverage
+
+@[expose] public section
 
 /-!
 # Discrete stopping events in the step-walk filtration

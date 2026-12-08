@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.PlanarRSWReduction
-import Sandpile.External.RSW.AdjacentArmReduction
+module
+
+public import Sandpile.External.RSW.PlanarRSWReduction
+public import Sandpile.External.RSW.AdjacentArmReduction
+
+@[expose] public section
 
 /-!
 # Planar RSW from arm and corridor estimates

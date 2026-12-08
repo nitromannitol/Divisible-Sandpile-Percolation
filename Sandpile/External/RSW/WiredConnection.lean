@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.LastEntryFirstExit
+module
+
+public import Sandpile.External.RSW.LastEntryFirstExit
+
+@[expose] public section
 
 /-!
 # Connections between wired boundaries

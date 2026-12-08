@@ -1,5 +1,9 @@
-import Sandpile.Support.D4LogRatio
-import Sandpile.Support.ContMeshPoint
+module
+
+public import Sandpile.Support.D4LogRatio
+public import Sandpile.Support.ContMeshPoint
+
+@[expose] public section
 
 /-!
 # Distance comparison for the four-dimensional lattice mesh

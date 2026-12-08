@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.JointClockCompactness
+module
+
+public import Sandpile.External.Stopping.JointClockCompactness
+
+@[expose] public section
 
 /-!
 # Joint laws of paths and bounded clocks

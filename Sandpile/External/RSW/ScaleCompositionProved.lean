@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.MatrixProbability
+module
+
+public import Sandpile.External.RSW.MatrixProbability
+
+@[expose] public section
 
 /-!
 # Composition of the RSW scale comparisons

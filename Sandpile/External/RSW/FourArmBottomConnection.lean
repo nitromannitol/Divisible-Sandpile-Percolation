@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.ReflectY
-import Sandpile.External.RSW.FourArmTopConnection
+module
+
+public import Sandpile.External.RSW.ReflectY
+public import Sandpile.External.RSW.FourArmTopConnection
+
+@[expose] public section
 
 /-!
 # Connecting the four-arm configuration to the bottom

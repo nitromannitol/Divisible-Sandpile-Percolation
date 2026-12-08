@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.WiredKSTDualEdges
-import Sandpile.External.RSW.WiredDualCoordinates
-import Sandpile.External.RSW.TranslatedCrossingWalk
+module
+
+public import Sandpile.External.RSW.WiredKSTDualEdges
+public import Sandpile.External.RSW.WiredDualCoordinates
+public import Sandpile.External.RSW.TranslatedCrossingWalk
+
+@[expose] public section
 
 /-!
 # A dual walk around a scale path

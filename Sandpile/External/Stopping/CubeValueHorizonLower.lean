@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ValueHorizonLower
+module
+
+public import Sandpile.External.Stopping.ValueHorizonLower
+
+@[expose] public section
 
 /-!
 # Lower semicontinuity of cube stopping values in the horizon

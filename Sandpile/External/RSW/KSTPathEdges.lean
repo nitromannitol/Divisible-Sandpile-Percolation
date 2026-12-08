@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.PathEdgeSubwalk
-import Sandpile.External.RSW.QuasiCascadeCover
+module
+
+public import Sandpile.External.RSW.PathEdgeSubwalk
+public import Sandpile.External.RSW.QuasiCascadeCover
+
+@[expose] public section
 
 /-!
 # Scale paths carried by another path

@@ -1,9 +1,13 @@
-import Mathlib
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeSmoothing
-import Sandpile.External.MVBE.MvbeKeyEstimate
-import Sandpile.External.MVBE.MvbeLargeAngle
-import Sandpile.External.MVBE.MvbeLemma26
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeSmoothing
+public import Sandpile.External.MVBE.MvbeKeyEstimate
+public import Sandpile.External.MVBE.MvbeLargeAngle
+public import Sandpile.External.MVBE.MvbeLemma26
+
+@[expose] public section
 
 /-!
 # Raic's Lemma 2.7, assembly of the key estimate (paper (2.11), (2.21))

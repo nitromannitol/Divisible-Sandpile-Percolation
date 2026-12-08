@@ -1,4 +1,8 @@
-import LatticeProb.Prob.BrownianExcursions.BrownianFirstPassageStrict
+module
+
+public import LatticeProb.Prob.BrownianExcursions.BrownianFirstPassageStrict
+
+@[expose] public section
 
 /-!
 # Brownian motion crosses its level at the first hit

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CenteredBridgeDecomposition
-import Sandpile.External.RSW.BridgePieceSymmetry
+module
+
+public import Sandpile.External.RSW.CenteredBridgeDecomposition
+public import Sandpile.External.RSW.BridgePieceSymmetry
+
+@[expose] public section
 
 /-!
 # Symmetry of centered bridge pieces
@@ -51,7 +55,6 @@ theorem IsBondOpenWalk.map_reflectCenteredBridgeRectangle {m d : ℕ} {flipX fli
   rw [he]
   exact hp
 
-
 /-- Reflecting in the horizontal axis exchanges the upper and lower right-corner cases. -/
 theorem centeredBridgePiece_one_reflect_y (m d : ℕ) :
     centeredBridgePieceEvent m d 1 ⊆
@@ -69,7 +72,6 @@ theorem centeredBridgePiece_one_reflect_y (m d : ℕ) :
     change centeredBridgeCorner m d false true (reflectCenteredBridgeRectangle m d false true b)
     simp [centeredBridgeCorner, reflectCenteredBridgeRectangle_apply, reflectPlaneCoordinates] at hb ⊢
     omega
-
 
 /-- Reflecting in the horizontal axis also sends the upper right-corner case to the lower one. -/
 theorem centeredBridgePiece_two_reflect_y (m d : ℕ) :
@@ -125,7 +127,6 @@ theorem centeredBridgePiece_four_reflect_xy (m d : ℕ) :
     change centeredBridgeCorner m d false false (reflectCenteredBridgeRectangle m d true true a)
     simp [centeredBridgeCorner, reflectCenteredBridgeRectangle_apply, reflectPlaneCoordinates] at ha ⊢
     omega
-
 
 /-- The square-root bridge lower bound is attained by either the vertical-side crossing
 or the lower right-corner event. -/

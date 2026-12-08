@@ -1,5 +1,9 @@
-import Sandpile.Support.Dgt4AStep4Neg
-import Sandpile.Support.Dgt4ASceneryFirstMoment
+module
+
+public import Sandpile.Support.Dgt4AStep4Neg
+public import Sandpile.Support.Dgt4ASceneryFirstMoment
+
+@[expose] public section
 
 /-!
 **The integral representation of Step 4 of case (a)**
@@ -252,6 +256,5 @@ theorem integral_condMeanReflected_pdf (hd : 5 ≤ d) (v : ℝ≥0) (hv : v ≠ 
     ring
   rw [hgoal, hrep]
   field_simp
-
 
 end Sandpile

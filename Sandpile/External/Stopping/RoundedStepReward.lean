@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.DiffusiveRounding
+module
+
+public import Sandpile.External.Stopping.DiffusiveRounding
+
+@[expose] public section
 
 /-!
 # Time-dependent rewards at rounded step-walk stops

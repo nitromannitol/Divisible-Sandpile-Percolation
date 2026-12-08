@@ -1,6 +1,10 @@
-import Sandpile.Frozen.CriticalToppling
-import Sandpile.Frozen.CriticalMeanOne
-import Sandpile.External.MultivariateBerryEsseenProved
+module
+
+public import Sandpile.Frozen.CriticalToppling
+public import Sandpile.Frozen.CriticalMeanOne
+public import Sandpile.External.MultivariateBerryEsseenProved
+
+@[expose] public section
 
 /-!
 # Critical lower-tail estimates

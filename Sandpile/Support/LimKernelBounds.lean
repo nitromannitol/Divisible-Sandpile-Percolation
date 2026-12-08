@@ -1,4 +1,8 @@
-import Sandpile.Support.LimOccupationIdentity
+module
+
+public import Sandpile.Support.LimOccupationIdentity
+
+@[expose] public section
 
 /-!
 # Bounds on the ball-stopped kernel
@@ -213,7 +217,6 @@ theorem integral_ballStoppedKernel [MeasurableSpace ΩB] {d : ℕ} (hd : 1 ≤ d
     measurable_const (M := 1) (fun y => by norm_num)
   simp only [one_mul, intervalIntegral.integral_const, smul_eq_mul, mul_one, sub_zero] at h
   exact h
-
 
 /-- `Real.toNNReal` tends to `atTop` along `atTop`: for every `N`, the reals
 past `(N : ℝ≥0) : ℝ` truncate to an `NNReal` at least `N`. -/

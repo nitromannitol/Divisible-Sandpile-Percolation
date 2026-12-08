@@ -1,6 +1,10 @@
-import Mathlib
-import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
-import LatticeProb.Prob.GaussianComparisonInequalities.GaussDensity
+module
+
+public import Mathlib
+public import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
+public import LatticeProb.Prob.GaussianComparisonInequalities.GaussDensity
+
+@[expose] public section
 
 /-!
 # Mehler interpolation in dimension `d` (Raic (2.3)-(2.5))

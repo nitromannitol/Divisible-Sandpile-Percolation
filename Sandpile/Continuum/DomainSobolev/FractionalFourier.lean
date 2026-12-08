@@ -1,9 +1,13 @@
-import Sandpile.Continuum.DomainSobolev.FractionalExterior
-import Mathlib.Analysis.SpecialFunctions.Pow.Integral
-import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
-import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
-import LatticeProb.Analysis.Sobolev.PlancherelPackaging
-import Mathlib.MeasureTheory.Function.Holder
+module
+
+public import Sandpile.Continuum.DomainSobolev.FractionalExterior
+public import Mathlib.Analysis.SpecialFunctions.Pow.Integral
+public import Mathlib.Analysis.InnerProductSpace.Projection.Reflection
+public import Mathlib.MeasureTheory.Measure.Haar.NormedSpace
+public import LatticeProb.Analysis.Sobolev.PlancherelPackaging
+public import Mathlib.MeasureTheory.Function.Holder
+
+@[expose] public section
 
 /-! # Fourier identities for fractional seminorms -/
 

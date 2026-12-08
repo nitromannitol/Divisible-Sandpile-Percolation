@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StoppedPathSigma
+module
+
+public import Sandpile.External.Stopping.StoppedPathSigma
+
+@[expose] public section
 
 /-!
 # The future-increment path

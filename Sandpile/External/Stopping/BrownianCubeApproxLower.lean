@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.BrownianCubeGeneralLower
-import Sandpile.External.Stopping.KilledRewardApproximation
+module
+
+public import Sandpile.External.Stopping.BrownianCubeGeneralLower
+public import Sandpile.External.Stopping.KilledRewardApproximation
+
+@[expose] public section
 
 /-!
 # Cube lower bounds for uniformly approximating rewards

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.AdjacentSixEvents
-import Sandpile.External.RSW.ScalePowerBounds
+module
+
+public import Sandpile.External.RSW.AdjacentSixEvents
+public import Sandpile.External.RSW.ScalePowerBounds
+
+@[expose] public section
 
 /-!
 # Reducing adjacent quasi-crossings to arm geometry

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.BrownianLevelExit
+module
+
+public import Sandpile.External.Stopping.BrownianLevelExit
+
+@[expose] public section
 
 /-!
 # Regular exits through finitely many Brownian levels

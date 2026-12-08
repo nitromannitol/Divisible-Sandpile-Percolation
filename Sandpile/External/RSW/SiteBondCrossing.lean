@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.SiteBond
-import Sandpile.Support.RectangleMonotonicity
+module
+
+public import Sandpile.External.RSW.SiteBond
+public import Sandpile.Support.RectangleMonotonicity
+
+@[expose] public section
 
 /-!
 # Site and bond crossings

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.UnorientedCorridorCascade
-import Sandpile.External.RSW.CorridorContact
+module
+
+public import Sandpile.External.RSW.UnorientedCorridorCascade
+public import Sandpile.External.RSW.CorridorContact
+
+@[expose] public section
 
 /-!
 # Unoriented corridor contact

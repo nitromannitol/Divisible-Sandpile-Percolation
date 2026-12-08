@@ -1,6 +1,10 @@
-import Sandpile.External.PlanarRSWProved
-import Sandpile.External.LSSDominationProved
-import Sandpile.Frozen.D4CriticalLevelPercolation
+module
+
+public import Sandpile.External.PlanarRSWProved
+public import Sandpile.External.LSSDominationProved
+public import Sandpile.Frozen.D4CriticalLevelPercolation
+
+@[expose] public section
 
 /-!
 # Critical-level percolation in dimension four

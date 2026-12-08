@@ -1,8 +1,12 @@
-import Sandpile.Support.FiniteCoord
-import LatticeProb.Prob.MomentInequalities.LpSmooth
-import LatticeProb.Prob.MomentInequalities.EfronSteinInequality
-import LatticeProb.Prob.HarrisInequality.Harris
-import LatticeProb.Prob.MomentInequalities.EfronSteinCov
+module
+
+public import Sandpile.Support.FiniteCoord
+public import LatticeProb.Prob.MomentInequalities.LpSmooth
+public import LatticeProb.Prob.MomentInequalities.EfronSteinInequality
+public import LatticeProb.Prob.HarrisInequality.Harris
+public import LatticeProb.Prob.MomentInequalities.EfronSteinCov
+
+@[expose] public section
 
 /-!
 # Concentration of the odometer at the fluctuation scale

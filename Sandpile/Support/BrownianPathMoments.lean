@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianMaximalMoments
-import Sandpile.Continuum.Stopping
-import LatticeProb.Analysis.Polynomial.BallVanishing
+module
+
+public import Sandpile.Support.BrownianMaximalMoments
+public import Sandpile.Continuum.Stopping
+public import LatticeProb.Analysis.Polynomial.BallVanishing
+
+@[expose] public section
 
 /-!
 # Finite-dimensional Brownian path bounds

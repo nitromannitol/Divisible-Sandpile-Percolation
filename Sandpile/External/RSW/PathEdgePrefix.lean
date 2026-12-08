@@ -1,5 +1,9 @@
-import Mathlib.Combinatorics.SimpleGraph.Paths
-import Mathlib.Combinatorics.SimpleGraph.Walk.Subwalks
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Paths
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Subwalks
+
+@[expose] public section
 
 /-!
 # Paths determined by their edges

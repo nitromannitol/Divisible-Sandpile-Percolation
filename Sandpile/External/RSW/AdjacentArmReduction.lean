@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.AdjacentQuasiReduction
-import Sandpile.External.RSW.DualBridgeTall
-import Sandpile.External.RSW.DoubleDual
+module
+
+public import Sandpile.External.RSW.AdjacentQuasiReduction
+public import Sandpile.External.RSW.DualBridgeTall
+public import Sandpile.External.RSW.DoubleDual
+
+@[expose] public section
 
 /-!
 # Adjacent quasi-crossings from arm estimates

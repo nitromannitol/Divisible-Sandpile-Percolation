@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.TranslatedWalkLimitReward
-import Sandpile.External.Stopping.ClockHorizonWeakLimit
+module
+
+public import Sandpile.External.Stopping.TranslatedWalkLimitReward
+public import Sandpile.External.Stopping.ClockHorizonWeakLimit
+
+@[expose] public section
 
 /-!
 # Cube rewards of varying-horizon walk limits

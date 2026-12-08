@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.RefinedWiredAvoidance
-import Sandpile.External.RSW.BondWalk
+module
+
+public import Sandpile.External.RSW.RefinedWiredAvoidance
+public import Sandpile.External.RSW.BondWalk
+
+@[expose] public section
 
 /-!
 # Refined avoidance for rectangle walks

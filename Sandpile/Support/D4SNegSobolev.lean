@@ -1,7 +1,11 @@
-import Sandpile.Support.D4SCellL2
-import Sandpile.Support.D4SPlancherel
-import Sandpile.Support.D4DefectOmega
-import Sandpile.Support.TightNegSobolev
+module
+
+public import Sandpile.Support.D4SCellL2
+public import Sandpile.Support.D4SPlancherel
+public import Sandpile.Support.D4DefectOmega
+public import Sandpile.Support.TightNegSobolev
+
+@[expose] public section
 
 /-!
 # The `H^{-s}(D)` norm of the `ω`-representative of a rescaled lattice field
@@ -90,7 +94,6 @@ theorem exists_integral_sq_omegaShift_le {s : ℝ} (hs : 0 ≤ s)
       2 * VD * ∫ z : Space d, w z ^ 2 :=
     mul_le_mul_of_nonneg_right (by linarith) hwnn2
   linarith
-
 
 /-- **The `H^{-s}(D)` norm of an `ω`-representative.**  For every rescaled
 lattice field `f`, the norm of `[f^{(R)}]^ω` is at most a constant of `D`, `ω`

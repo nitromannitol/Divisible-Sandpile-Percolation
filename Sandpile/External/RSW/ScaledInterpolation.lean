@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ScaleInterpolation
+module
+
+public import Sandpile.External.RSW.ScaleInterpolation
+
+@[expose] public section
 
 /-!
 # Interpolation from a divisible base scale

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.KSTPathInclusion
-import Sandpile.External.RSW.BondWalk
+module
+
+public import Sandpile.External.RSW.KSTPathInclusion
+public import Sandpile.External.RSW.BondWalk
+
+@[expose] public section
 
 /-!
 # Restricting KST paths

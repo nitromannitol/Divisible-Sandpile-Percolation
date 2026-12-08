@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.HorizontalWalk
+module
+
+public import Sandpile.External.RSW.HorizontalWalk
+
+@[expose] public section
 
 /-!
 # Straight vertical lattice walks

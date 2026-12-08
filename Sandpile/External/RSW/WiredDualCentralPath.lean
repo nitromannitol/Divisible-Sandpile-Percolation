@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.WiredDualWalk
-import Sandpile.External.RSW.WiredDualBoundaryPath
-import Sandpile.External.RSW.HorizontalStripSubpath
+module
+
+public import Sandpile.External.RSW.WiredDualWalk
+public import Sandpile.External.RSW.WiredDualBoundaryPath
+public import Sandpile.External.RSW.HorizontalStripSubpath
+
+@[expose] public section
 
 /-!
 # A central dual path around an absent arm

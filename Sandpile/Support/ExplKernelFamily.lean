@@ -1,5 +1,9 @@
-import Sandpile.Support.ContBMGreenIdentity
-import Mathlib
+module
+
+public import Sandpile.Support.ContBMGreenIdentity
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Measurable L2 Families of Brownian Green Kernels
@@ -72,7 +76,6 @@ theorem stronglyMeasurable_toLp_of_uncurry {U X : Type*}
     rw [← he u, Real.sqrt_sq_eq_abs, abs_of_nonneg (norm_nonneg _), dist_eq_norm]
   rw [hid]
   exact Real.continuous_sqrt.measurable.comp hi
-
 
 open Sandpile.Continuum Sandpile.Support
 open scoped NNReal ENNReal

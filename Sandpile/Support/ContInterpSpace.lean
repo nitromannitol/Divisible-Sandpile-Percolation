@@ -1,5 +1,9 @@
-import Sandpile.Support.ContInterpLip
-import LatticeProb.Analysis.Elementary.ContSums
+module
+
+public import Sandpile.Support.ContInterpLip
+public import LatticeProb.Analysis.Elementary.ContSums
+
+@[expose] public section
 
 /-!
 # The interpolated field is Lipschitz in the space variable

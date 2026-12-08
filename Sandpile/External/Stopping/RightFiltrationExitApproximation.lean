@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.RightFiltrationApproximation
+module
+
+public import Sandpile.External.Stopping.RightFiltrationApproximation
+
+@[expose] public section
 
 /-!
 # Approximating stopping times before an exit

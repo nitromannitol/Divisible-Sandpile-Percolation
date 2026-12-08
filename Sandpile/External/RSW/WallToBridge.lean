@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.CorridorCascade
-import Sandpile.External.RSW.FirstRectangleExit
-import Sandpile.External.RSW.BondWalk
-import Sandpile.External.RSW.CenteredBridgeSymmetry
+module
+
+public import Sandpile.External.RSW.CorridorCascade
+public import Sandpile.External.RSW.FirstRectangleExit
+public import Sandpile.External.RSW.BondWalk
+public import Sandpile.External.RSW.CenteredBridgeSymmetry
+
+@[expose] public section
 
 /-!
 # A wall gives a translated bridge

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.IndependentWeakLimits
+module
+
+public import Sandpile.External.Stopping.IndependentWeakLimits
+
+@[expose] public section
 
 /-!
 # Independent observations under weak convergence

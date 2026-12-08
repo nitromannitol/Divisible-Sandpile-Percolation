@@ -1,5 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
-import LatticeProb.Analysis.Sobolev.Defs
+module
+
+public import Mathlib.Analysis.SpecialFunctions.JapaneseBracket
+public import LatticeProb.Analysis.Sobolev.Defs
+
+@[expose] public section
 
 /-! # Fractional kernels outside a domain -/
 

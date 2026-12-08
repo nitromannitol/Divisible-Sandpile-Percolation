@@ -1,7 +1,11 @@
-import Sandpile.Support.ContCovKappa
-import Sandpile.Continuum.DomainSobolev.Domain
-import Mathlib.Probability.Distributions.Gaussian.Basic
-import Sandpile.Support.ContHighNonconvergence
+module
+
+public import Sandpile.Support.ContCovKappa
+public import Sandpile.Continuum.DomainSobolev.Domain
+public import Mathlib.Probability.Distributions.Gaussian.Basic
+public import Sandpile.Support.ContHighNonconvergence
+
+@[expose] public section
 
 /-! # Covariance of the weighted membrane law -/
 

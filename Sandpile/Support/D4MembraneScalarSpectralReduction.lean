@@ -1,5 +1,9 @@
-import Sandpile.Support.D4MembraneScalarHeatReduction
-import Sandpile.Support.D4OmegaCovariance
+module
+
+public import Sandpile.Support.D4MembraneScalarHeatReduction
+public import Sandpile.Support.D4OmegaCovariance
+
+@[expose] public section
 
 /-!
 # Scalar membrane limits from the finite-time spectral identity

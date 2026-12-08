@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
+module
+
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
+
+@[expose] public section
 
 /-!
 # Integrable tails outside large balls

@@ -1,6 +1,10 @@
-import Mathlib
-import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
-import LatticeProb.Prob.BrownianExitEstimates.BrownianExit
+module
+
+public import Mathlib
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianExit
+
+@[expose] public section
 
 /-!
 # Ball-survival estimates for Brownian motion
@@ -35,7 +39,6 @@ theorem Sandpile.Support.gaussianReal_Icc_le_length {v : ℝ≥0} (hv : v ≠ 0)
   refine hi.trans_eq ?_
   rw [setIntegral_const, Measure.real, Real.volume_Icc]
   simp only [ENNReal.toReal_ofReal', smul_eq_mul, div_eq_mul_inv]
-
 
 /-- The probability that `d`-dimensional Brownian motion started at `u` has not
 yet exited the ball of radius `A` by time `T` decays like `1/√T`: it is at most
@@ -83,7 +86,6 @@ theorem Sandpile.Support.measure_ball_survival_le {Ω : Type*} [MeasurableSpace 
   have hCC : 0 ≤ 2 * C := by positivity
   simpa only [sub_neg_eq_add, ← two_mul, max_eq_left hCC] using hb
 
-
 /-- For every dimension `d`, radius `A`, and target `δ > 0`, there is a horizon
 `T₀` past which the ball-survival probability of `measure_ball_survival_le` is
 at most `δ`, uniformly over every Brownian model `(Ω, P, u, B)`: the bound
@@ -108,7 +110,6 @@ theorem Sandpile.Support.exists_ball_survival_small_uniform (d : ℕ) (hd : 0 < 
   intro T hT Ω mΩ P u B hB hcont
   exact (Sandpile.Support.measure_ball_survival_le hd hB hcont A hA (hT₀ T hT).2).trans
     (ENNReal.ofReal_le_ofReal (hT₀ T hT).1.le)
-
 
 /-- The exit time of Brownian motion from a ball is almost surely finite:
 letting `T → ∞` in `exists_ball_survival_small_uniform` drives the probability

@@ -1,4 +1,8 @@
-import Sandpile.Support.CrossFieldTilt
+module
+
+public import Sandpile.Support.CrossFieldTilt
+
+@[expose] public section
 
 /-!
 # Field versions and the mass of the unit kernel
@@ -108,8 +112,6 @@ theorem integral_ballKernel_eq_centred (d : ℕ) (u : Space 2) :
       (fun z : Space d => planePoint (d := d) u - z) volume volume :=
     Measure.measurePreserving_sub_left volume _
   exact hmp.integral_comp (MeasurableEquiv.subLeft (planePoint (d := d) u)).measurableEmbedding _
-
-
 
 /-! ### The mass of the unit kernel is positive
 

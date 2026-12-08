@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeConstraintWeakLimit
-import Sandpile.External.Stopping.JointClockReward
+module
+
+public import Sandpile.External.Stopping.CubeConstraintWeakLimit
+public import Sandpile.External.Stopping.JointClockReward
+
+@[expose] public section
 
 /-!
 # Clock bounds under weak convergence

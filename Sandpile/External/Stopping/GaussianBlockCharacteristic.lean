@@ -1,6 +1,10 @@
-import Mathlib.Probability.Distributions.Gaussian.Real
-import Mathlib.Probability.Independence.CharacteristicFunction
-import Mathlib.Probability.Independence.InfinitePi
+module
+
+public import Mathlib.Probability.Distributions.Gaussian.Real
+public import Mathlib.Probability.Independence.CharacteristicFunction
+public import Mathlib.Probability.Independence.InfinitePi
+
+@[expose] public section
 
 /-!
 # Characteristic function of independent Gaussian blocks

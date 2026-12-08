@@ -1,5 +1,9 @@
-import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
-import LatticeProb.Walk.LocalLimitTheorem.Fourier
+module
+
+public import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
+public import LatticeProb.Walk.LocalLimitTheorem.Fourier
+
+@[expose] public section
 
 /-!
 # Moments of a simple-walk increment

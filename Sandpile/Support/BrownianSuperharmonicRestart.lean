@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianRestart
-import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBound
-import Sandpile.Support.StoppingDyadicBounded
+module
+
+public import Sandpile.Support.BrownianRestart
+public import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBound
+public import Sandpile.Support.StoppingDyadicBounded
+
+@[expose] public section
 
 /-!
 # Restarting a superharmonic Brownian function

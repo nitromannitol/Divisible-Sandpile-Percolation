@@ -1,4 +1,8 @@
-import Sandpile.Support.D4RieszTightness
+module
+
+public import Sandpile.Support.D4RieszTightness
+
+@[expose] public section
 
 /-!
 # Membrane norm control from a localized covariance estimate

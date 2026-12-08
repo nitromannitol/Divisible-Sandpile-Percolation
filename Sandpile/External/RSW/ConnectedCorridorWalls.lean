@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.RectangleCrossingIntersection
+module
+
+public import Sandpile.External.RSW.RectangleCrossingIntersection
+
+@[expose] public section
 
 /-!
 # Intersecting corridor walls

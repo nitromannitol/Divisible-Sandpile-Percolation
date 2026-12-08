@@ -1,4 +1,8 @@
-import Sandpile.Support.SquareSummableTransferCLT
+module
+
+public import Sandpile.Support.SquareSummableTransferCLT
+
+@[expose] public section
 
 /-!
 # Weighted central limits under the centered mass law

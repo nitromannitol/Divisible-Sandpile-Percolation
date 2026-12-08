@@ -1,4 +1,8 @@
-import Sandpile.Support.D4MembraneInfiniteVariance
+module
+
+public import Sandpile.Support.D4MembraneInfiniteVariance
+
+@[expose] public section
 
 /-!
 # Scalar membrane limits from the continuum heat covariance

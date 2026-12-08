@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.TranslatedCenteredBottomBridge
-import Sandpile.External.RSW.EdgePathProbability
+module
+
+public import Sandpile.External.RSW.TranslatedCenteredBottomBridge
+public import Sandpile.External.RSW.EdgePathProbability
+
+@[expose] public section
 
 /-!
 # Gluing bottom bridges into a long crossing

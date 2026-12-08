@@ -1,9 +1,13 @@
-import Sandpile.External.CubeStoppingStabilityProved
-import Sandpile.External.ContinuumStoppingStabilityProved
-import Sandpile.External.ContinuumRSW.Consequences
-import Sandpile.External.BallOccupationDensityProved
-import Sandpile.External.LSSDominationProved
-import Sandpile.Support.DLT4KilledScalingUnconditional
+module
+
+public import Sandpile.External.CubeStoppingStabilityProved
+public import Sandpile.External.ContinuumStoppingStabilityProved
+public import Sandpile.External.ContinuumRSW.Consequences
+public import Sandpile.External.BallOccupationDensityProved
+public import Sandpile.External.LSSDominationProved
+public import Sandpile.Support.DLT4KilledScalingUnconditional
+
+@[expose] public section
 
 /-!
 # Consequences of cube-killed stopping stability

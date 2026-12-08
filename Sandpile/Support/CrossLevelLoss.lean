@@ -1,7 +1,11 @@
-import Sandpile.Support.CrossExplore
-import Sandpile.Support.CrossTrace
-import Sandpile.Support.CrossEntropyPi
-import Sandpile.External.Pinsker
+module
+
+public import Sandpile.Support.CrossExplore
+public import Sandpile.Support.CrossTrace
+public import Sandpile.Support.CrossEntropyPi
+public import Sandpile.External.Pinsker
+
+@[expose] public section
 
 /-!
 # The level loss from the Cameron-Martin shift
@@ -124,7 +128,6 @@ theorem level_loss_of_exploration (hPin : Sandpile.External.Pinsker)
     ring
   rw [hRsplit, hcancel] at hcount
   linarith
-
 
 /-- The level loss in the form the fixed-scale assembly asks for: a real
 comparison of two probabilities, read as a comparison of the two measures.  The

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Theorem 1.3(ii)(a), first clause (`thm:main-explosion`): comparator challenge

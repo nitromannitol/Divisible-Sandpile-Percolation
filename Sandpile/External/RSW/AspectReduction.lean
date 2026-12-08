@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.AspectDuality
-import Sandpile.External.RSW.Homeomorphisms
-import Sandpile.External.PlanarRSW
+module
+
+public import Sandpile.External.RSW.AspectDuality
+public import Sandpile.External.RSW.Homeomorphisms
+public import Sandpile.External.PlanarRSW
+
+@[expose] public section
 
 /-!
 # Reduction to aspect ratio two

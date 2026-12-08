@@ -1,10 +1,14 @@
-import Sandpile.Continuum.DomainSobolev.Fourier
-import LatticeProb.Analysis.Sobolev.Defs
-import Mathlib.Analysis.Fourier.LpSpace
-import Mathlib.Analysis.Distribution.Support
-import Sandpile.Continuum.DomainSobolev.FractionalFourier
-import Sandpile.Continuum.DomainSobolev.FractionalExterior
-import Sandpile.Continuum.DomainSobolev.HardyDomain
+module
+
+public import Sandpile.Continuum.DomainSobolev.Fourier
+public import LatticeProb.Analysis.Sobolev.Defs
+public import Mathlib.Analysis.Fourier.LpSpace
+public import Mathlib.Analysis.Distribution.Support
+public import Sandpile.Continuum.DomainSobolev.FractionalFourier
+public import Sandpile.Continuum.DomainSobolev.FractionalExterior
+public import Sandpile.Continuum.DomainSobolev.HardyDomain
+
+@[expose] public section
 
 /-! # Fractional control and locality of weak derivatives -/
 

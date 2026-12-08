@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.AspectGluing
+module
+
+public import Sandpile.External.RSW.AspectGluing
+
+@[expose] public section
 
 /-!
 # Duality across integer aspect ratios

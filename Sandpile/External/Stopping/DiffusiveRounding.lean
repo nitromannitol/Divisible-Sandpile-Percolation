@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.DiffusiveWalkStopping
+module
+
+public import Sandpile.External.Stopping.DiffusiveWalkStopping
+
+@[expose] public section
 
 /-!
 # Diffusive time rounding

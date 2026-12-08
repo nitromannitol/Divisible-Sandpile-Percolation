@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.RandomizedRightFiltrationValue
-import Sandpile.External.Stopping.CubeClockConstraint
+module
+
+public import Sandpile.External.Stopping.RandomizedRightFiltrationValue
+public import Sandpile.External.Stopping.CubeClockConstraint
+
+@[expose] public section
 
 /-!
 # Right-continuation randomized cube stopping

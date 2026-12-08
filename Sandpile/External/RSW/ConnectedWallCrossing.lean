@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.RectangleCrossingIntersection
-import Sandpile.External.RSW.WallGluing
+module
+
+public import Sandpile.External.RSW.RectangleCrossingIntersection
+public import Sandpile.External.RSW.WallGluing
+
+@[expose] public section
 
 /-!
 # Quasi-crossings from a doubly connected path

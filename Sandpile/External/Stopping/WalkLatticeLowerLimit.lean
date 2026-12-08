@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkLatticeLowerValue
-import Sandpile.External.Stopping.CompactRewardTranslation
+module
+
+public import Sandpile.External.Stopping.WalkLatticeLowerValue
+public import Sandpile.External.Stopping.CompactRewardTranslation
+
+@[expose] public section
 
 /-!
 # Lower lattice stopping-value limit

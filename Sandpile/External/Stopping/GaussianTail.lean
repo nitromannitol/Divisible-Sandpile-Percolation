@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkModulusGaussian
+module
+
+public import Sandpile.External.Stopping.WalkModulusGaussian
+
+@[expose] public section
 
 /-!
 # Gaussian tails and finite-grid counts

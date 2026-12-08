@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.HorizontalStripSubpath
-import Sandpile.External.RSW.RectangleCrossingIntersection
+module
+
+public import Sandpile.External.RSW.HorizontalStripSubpath
+public import Sandpile.External.RSW.RectangleCrossingIntersection
+
+@[expose] public section
 
 /-!
 # Crossings of an embedded rectangle

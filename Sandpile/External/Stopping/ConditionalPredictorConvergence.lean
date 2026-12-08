@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.FinitePredictorStopping
+module
+
+public import Sandpile.External.Stopping.FinitePredictorStopping
+
+@[expose] public section
 
 /-!
 # Convergence of conditional predictors

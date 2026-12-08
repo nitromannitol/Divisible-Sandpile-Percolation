@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.ShiftedAdjacentArm
-import Sandpile.External.RSW.DualArmReduction
+module
+
+public import Sandpile.External.RSW.ShiftedAdjacentArm
+public import Sandpile.External.RSW.DualArmReduction
+
+@[expose] public section
 
 /-!
 # Planar RSW from shifted arm estimates

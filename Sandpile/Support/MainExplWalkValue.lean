@@ -1,5 +1,9 @@
-import Sandpile.Support.StoppedOdometer
-import Sandpile.Support.ExplStability
+module
+
+public import Sandpile.Support.StoppedOdometer
+public import Sandpile.Support.ExplStability
+
+@[expose] public section
 
 /-!
 # Attainable values of the unkilled walk at a bounded horizon
@@ -67,6 +71,5 @@ theorem stoppingSup_congr_of_le (n : ℕ) (x : Site d) (F G : ℕ → (ℕ → S
       exact ⟨τ, hτ, hτn,
         integral_congr_ae (Filter.Eventually.of_forall fun X => (h (τ X) (hτn X) X).symm)⟩
   simp only [stoppingSup, hset]
-
 
 end Sandpile

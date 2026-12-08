@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.AEStoppingValue
+module
+
+public import Sandpile.External.Stopping.AEStoppingValue
+
+@[expose] public section
 
 /-!
 # Stopping values of indistinguishable processes

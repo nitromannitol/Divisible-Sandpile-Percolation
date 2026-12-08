@@ -1,7 +1,11 @@
-import Mathlib
-import Sandpile.MembraneConsequences
-import SandpileAudit.FourSobolev.SolutionBasic
-import SandpileAudit.Support.FourSobolevBridge
+module
+
+public import Mathlib
+public import Sandpile.MembraneConsequences
+public import SandpileAudit.FourSobolev.SolutionBasic
+public import SandpileAudit.Support.FourSobolevBridge
+
+@[expose] public section
 
 /-!
 # Solution: FourSobolevUnconditional

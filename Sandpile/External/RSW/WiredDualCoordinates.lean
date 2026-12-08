@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.WiredArmDualCrossing
-import Sandpile.External.RSW.DualTranslation
-import Sandpile.External.RSW.DualSwap
+module
+
+public import Sandpile.External.RSW.WiredArmDualCrossing
+public import Sandpile.External.RSW.DualTranslation
+public import Sandpile.External.RSW.DualSwap
+
+@[expose] public section
 
 /-!
 # Coordinates of the wired dual crossing

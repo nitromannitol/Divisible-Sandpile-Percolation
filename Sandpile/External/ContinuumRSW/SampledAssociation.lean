@@ -1,5 +1,9 @@
-import Sandpile.External.ContinuumRSW.FullAssociation
-import Sandpile.Support.PlanarLaw
+module
+
+public import Sandpile.External.ContinuumRSW.FullAssociation
+public import Sandpile.Support.PlanarLaw
+
+@[expose] public section
 
 /-!
 # Association of sampled threshold fields

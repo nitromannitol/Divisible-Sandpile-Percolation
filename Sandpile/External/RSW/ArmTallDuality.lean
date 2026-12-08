@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.DualRotatedProbability
+module
+
+public import Sandpile.External.RSW.DualRotatedProbability
+
+@[expose] public section
 
 /-!
 # Duality for the tall crossing

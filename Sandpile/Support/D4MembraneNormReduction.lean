@@ -1,5 +1,9 @@
-import Sandpile.Support.D4MembraneRieszTightness
-import Sandpile.Support.D4Cutoff
+module
+
+public import Sandpile.Support.D4MembraneRieszTightness
+public import Sandpile.Support.D4Cutoff
+
+@[expose] public section
 
 /-!
 # Reduction of membrane norm bounds to local covariance estimates

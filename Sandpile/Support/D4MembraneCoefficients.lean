@@ -1,6 +1,10 @@
-import Sandpile.Support.D4DefectOmega
-import Sandpile.Support.FiniteCoord
-import Sandpile.External.MembraneScalingFour
+module
+
+public import Sandpile.Support.D4DefectOmega
+public import Sandpile.Support.FiniteCoord
+public import Sandpile.External.MembraneScalingFour
+
+@[expose] public section
 
 /-!
 # Coefficients of the four-dimensional membrane pairing

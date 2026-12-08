@@ -1,7 +1,11 @@
-import Sandpile.External.LocalCLT
-import Sandpile.External.MaxDisplacementProved
-import LatticeProb.Graph.WalkAverage
-import Sandpile.External.Stopping.GridStopping
+module
+
+public import Sandpile.External.LocalCLT
+public import Sandpile.External.MaxDisplacementProved
+public import LatticeProb.Graph.WalkAverage
+public import Sandpile.External.Stopping.GridStopping
+
+@[expose] public section
 
 /-!
 # Linear interpolation of the lattice walk

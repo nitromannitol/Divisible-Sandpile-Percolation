@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.BottomWalkGluing
+module
+
+public import Sandpile.External.RSW.BottomWalkGluing
+
+@[expose] public section
 
 /-!
 # Chains of bottom walks

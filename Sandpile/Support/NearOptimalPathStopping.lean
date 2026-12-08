@@ -1,6 +1,10 @@
-import Sandpile.Support.PathStoppingApproximation
-import Sandpile.Support.BrownianPolynomialReward
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Sandpile.Support.PathStoppingApproximation
+public import Sandpile.Support.BrownianPolynomialReward
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # Near-optimal path stopping rules

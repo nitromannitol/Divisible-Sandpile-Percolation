@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CompactRewardCutoff
-import Sandpile.Support.KillBox
+module
+
+public import Sandpile.External.Stopping.CompactRewardCutoff
+public import Sandpile.Support.KillBox
+
+@[expose] public section
 
 /-!
 # Localization of killed stopping rewards

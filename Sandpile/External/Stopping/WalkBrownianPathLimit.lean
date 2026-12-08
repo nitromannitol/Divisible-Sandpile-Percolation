@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkInterpolatedFiniteTimes
-import Sandpile.External.Stopping.WalkPathConvergence
+module
+
+public import Sandpile.External.Stopping.WalkInterpolatedFiniteTimes
+public import Sandpile.External.Stopping.WalkPathConvergence
+
+@[expose] public section
 
 /-!
 # Functional limit of interpolated walks

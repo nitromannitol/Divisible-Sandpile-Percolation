@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkFiniteTimes
+module
+
+public import Sandpile.External.Stopping.WalkFiniteTimes
+
+@[expose] public section
 
 /-!
 # Finite-dimensional limits with changing starts

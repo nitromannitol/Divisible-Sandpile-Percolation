@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.RefinedWalkBounds
-import Sandpile.External.RSW.RefinedDualConnector
-import Sandpile.External.RSW.InsetBoundaryIntersection
-import Sandpile.External.RSW.WiredKSTBoundaryCut
+module
+
+public import Sandpile.External.RSW.RefinedWalkBounds
+public import Sandpile.External.RSW.RefinedDualConnector
+public import Sandpile.External.RSW.InsetBoundaryIntersection
+public import Sandpile.External.RSW.WiredKSTBoundaryCut
+
+@[expose] public section
 
 /-!
 # Refined wired dual paths and walls

@@ -1,6 +1,10 @@
-import Sandpile.Support.TranslatedBrownianValueContinuity
-import Sandpile.Support.BrownianValueLaw
-import Mathlib.Topology.Sequences
+module
+
+public import Sandpile.Support.TranslatedBrownianValueContinuity
+public import Sandpile.Support.BrownianValueLaw
+public import Mathlib.Topology.Sequences
+
+@[expose] public section
 
 /-!
 # Continuity of Brownian stopping values

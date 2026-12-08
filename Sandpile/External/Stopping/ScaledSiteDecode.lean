@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StepWalkStopping
+module
+
+public import Sandpile.External.Stopping.StepWalkStopping
+
+@[expose] public section
 
 /-!
 # Recovering lattice observations from a step walk

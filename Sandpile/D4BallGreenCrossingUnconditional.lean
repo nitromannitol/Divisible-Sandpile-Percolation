@@ -1,5 +1,9 @@
-import Sandpile.External.PlanarRSWProved
-import Sandpile.Frozen.D4BallGreenCrossing
+module
+
+public import Sandpile.External.PlanarRSWProved
+public import Sandpile.Frozen.D4BallGreenCrossing
+
+@[expose] public section
 
 /-!
 # The dimension-four ball-killed Green crossing estimate

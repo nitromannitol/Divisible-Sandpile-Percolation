@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.CenteredMonotonicity
+module
+
+public import Sandpile.External.RSW.CenteredMonotonicity
+
+@[expose] public section
 
 /-!
 # Restricting a spanning walk

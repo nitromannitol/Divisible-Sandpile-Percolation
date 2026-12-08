@@ -1,5 +1,9 @@
-import Sandpile.External.ContinuumRSW.FromPlanar
-import Sandpile.MainTheorems
+module
+
+public import Sandpile.External.ContinuumRSW.FromPlanar
+public import Sandpile.MainTheorems
+
+@[expose] public section
 
 /-!
 # Percolation consequences of planar RSW

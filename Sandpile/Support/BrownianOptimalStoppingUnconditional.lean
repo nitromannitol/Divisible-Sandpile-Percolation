@@ -1,5 +1,9 @@
-import Sandpile.Frozen.BrownianOptimalStopping
-import Sandpile.External.ContinuumOptimalStoppingProved
+module
+
+public import Sandpile.Frozen.BrownianOptimalStopping
+public import Sandpile.External.ContinuumOptimalStoppingProved
+
+@[expose] public section
 
 /-!
 # Brownian optimal-stopping representation without hypotheses

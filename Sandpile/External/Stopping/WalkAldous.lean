@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkIncrement
+module
+
+public import Sandpile.External.Stopping.WalkIncrement
+
+@[expose] public section
 
 /-!
 # Rescaled walk increments at stopping times

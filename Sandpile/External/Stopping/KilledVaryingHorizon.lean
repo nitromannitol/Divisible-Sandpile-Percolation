@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.VaryingFloorTime
-import Sandpile.External.Stopping.LatticeHorizonComparison
+module
+
+public import Sandpile.External.Stopping.VaryingFloorTime
+public import Sandpile.External.Stopping.LatticeHorizonComparison
+
+@[expose] public section
 
 /-!
 # Killed lattice values at converging horizons

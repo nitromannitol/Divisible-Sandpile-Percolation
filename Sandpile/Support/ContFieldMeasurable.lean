@@ -1,5 +1,9 @@
-import Sandpile.Support.ContBMSquare
-import Sandpile.Continuum.WhiteNoise
+module
+
+public import Sandpile.Support.ContBMSquare
+public import Sandpile.Continuum.WhiteNoise
+
+@[expose] public section
 
 /-!
 # Almost-everywhere measurability of the Gaussian heat potential
@@ -22,8 +26,6 @@ theorem aemeasurable_gaussianPotential {ΩW : Type*} [MeasurableSpace ΩW]
     {t : ℝ} (ht : 0 ≤ t) (x : Space d) :
     AEMeasurable (fun ω => gaussianPotential d ν2 W t x ω) PW := by
   exact ((hW.meas _ (memLp_greenTimeBM hd hd3 ht x)).const_mul (Real.sqrt ν2)).aemeasurable
-
-
 
 /-- A modification of the Gaussian heat potential is a.e. measurable in the sample
 point at every `(t,x)`. -/

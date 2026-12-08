@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.WiredConnection
-import Sandpile.External.RSW.ArmBridge
-import Sandpile.External.RSW.BondWalk
-import Sandpile.External.RSW.FirstRectangleExit
+module
+
+public import Sandpile.External.RSW.WiredConnection
+public import Sandpile.External.RSW.ArmBridge
+public import Sandpile.External.RSW.BondWalk
+public import Sandpile.External.RSW.FirstRectangleExit
+
+@[expose] public section
 
 /-!
 # Arms from wired boundary crossings

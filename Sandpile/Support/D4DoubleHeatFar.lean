@@ -1,4 +1,8 @@
-import Sandpile.Support.DoubleHeatKernel
+module
+
+public import Sandpile.Support.DoubleHeatKernel
+
+@[expose] public section
 
 /-!
 # The doubled heat kernel at large displacement

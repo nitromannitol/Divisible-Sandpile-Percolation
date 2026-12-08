@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkFiniteTimesStart
-import Sandpile.External.Stopping.WalkContinuity
+module
+
+public import Sandpile.External.Stopping.WalkFiniteTimesStart
+public import Sandpile.External.Stopping.WalkContinuity
+
+@[expose] public section
 
 /-!
 # Finite-dimensional limits of lattice walk positions

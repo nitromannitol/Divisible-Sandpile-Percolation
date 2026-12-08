@@ -1,5 +1,9 @@
-import Sandpile.Continuum.Stopping
-import Sandpile.External.Stopping.WalkAldous
+module
+
+public import Sandpile.Continuum.Stopping
+public import Sandpile.External.Stopping.WalkAldous
+
+@[expose] public section
 
 /-!
 # Rounding stopping times to the walk grid

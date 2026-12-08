@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.BridgeBound
+module
+
+public import Sandpile.External.RSW.BridgeBound
+
+@[expose] public section
 
 /-!
 # Straight open paths

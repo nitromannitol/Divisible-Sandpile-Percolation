@@ -1,6 +1,10 @@
-import Sandpile.External.BrownianExitStep
-import Sandpile.Frozen.BrownianBallLocalization
-import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBoundLimit
+module
+
+public import Sandpile.External.BrownianExitStep
+public import Sandpile.Frozen.BrownianBallLocalization
+public import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBoundLimit
+
+@[expose] public section
 
 /-!
 # The strong Markov step at a ball's exit time, proved

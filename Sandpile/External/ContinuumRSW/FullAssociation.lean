@@ -1,4 +1,8 @@
-import Sandpile.External.ContinuumRSW.UpperAssociation
+module
+
+public import Sandpile.External.ContinuumRSW.UpperAssociation
+
+@[expose] public section
 
 /-!
 # Association from finite-dimensional association

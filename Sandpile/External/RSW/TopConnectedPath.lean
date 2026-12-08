@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.CentralCorridorExit
-import Sandpile.External.RSW.KSTPathInclusion
-import Sandpile.External.RSW.BondWalk
-import Sandpile.External.RSW.TranslatedArm
+module
+
+public import Sandpile.External.RSW.CentralCorridorExit
+public import Sandpile.External.RSW.KSTPathInclusion
+public import Sandpile.External.RSW.BondWalk
+public import Sandpile.External.RSW.TranslatedArm
+
+@[expose] public section
 
 /-!
 # Connecting an inner path to the top

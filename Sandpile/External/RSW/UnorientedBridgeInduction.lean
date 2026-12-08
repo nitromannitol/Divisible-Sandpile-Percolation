@@ -1,10 +1,14 @@
-import Sandpile.External.RSW.ScaleInduction
-import Sandpile.External.RSW.GoodBaseScale
-import Sandpile.External.RSW.UnorientedCorridorCascade
-import Sandpile.External.RSW.BridgePathIntersection
-import Sandpile.External.RSW.BaseScaleArithmetic
-import Sandpile.External.RSW.NearScaleBound
-import Sandpile.External.RSW.DualBridgeLong
+module
+
+public import Sandpile.External.RSW.ScaleInduction
+public import Sandpile.External.RSW.GoodBaseScale
+public import Sandpile.External.RSW.UnorientedCorridorCascade
+public import Sandpile.External.RSW.BridgePathIntersection
+public import Sandpile.External.RSW.BaseScaleArithmetic
+public import Sandpile.External.RSW.NearScaleBound
+public import Sandpile.External.RSW.DualBridgeLong
+
+@[expose] public section
 
 /-!
 # Bridge induction from unoriented geometric estimates

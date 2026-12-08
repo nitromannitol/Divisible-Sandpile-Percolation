@@ -1,4 +1,8 @@
-import Sandpile.Support.D4BlockGood
+module
+
+public import Sandpile.Support.D4BlockGood
+
+@[expose] public section
 
 /-!
 # Monotonicity of crossing values and the good-block event
@@ -11,7 +15,6 @@ field into crossings of the block field.
 
 noncomputable section
 namespace Sandpile
-
 
 /-- Monotonicity of `crossingValue` in the field and the level: if every site with `F`-value at
 least `ℓ` has `G`-value at least `ℓ'`, then a crossing of `F` at level `ℓ` is a crossing of `G`
@@ -52,8 +55,6 @@ lemma blockGood_mono (r : ℕ) (F G : Site 2 → ℝ) (ℓ ℓ' : ℝ) (z : Site
       (fun u hu => h (blockShift r z (u : Site 2)) hu) h3
   · exact verticalCrossingValue_mono_of_level (2 * r) (4 * r) _ _ ℓ ℓ'
       (fun u hu => h (blockShift r z (u : Site 2)) hu) h4
-
-
 
 /-- Step 3 of the dimension-four proof at the level of the block event: a good
 block for the ball field at the level `-b₀ log(2r)/4` is a good block for the

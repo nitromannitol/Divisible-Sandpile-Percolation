@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Mollification of a `C¹` function with Lipschitz gradient
@@ -77,7 +81,6 @@ theorem mvbeMollifyKernel_exists (μ : Measure E) [μ.IsAddHaarMeasure] {r : ℝ
   simpa using (mem_ball_zero_iff.mp this).le
 
 end Kernel
-
 
 section Mollify
 
@@ -274,7 +277,6 @@ theorem mvbeMollify_fderiv_eq_zero (hφ : MvbeMollifyKernel μ φ r) {f : E → 
         Filter.eventually_of_mem (isOpen_ball.mem_nhds hmem) hc
       simp [hev.fderiv_eq]
   simp [this]
-
 
 /-- **Mollification of a `C¹` function with Lipschitz gradient** (measure-explicit form).
 See `mvbeMollify_exists` for the statement without a measure. -/

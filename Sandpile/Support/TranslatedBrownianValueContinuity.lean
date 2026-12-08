@@ -1,7 +1,11 @@
-import Sandpile.Support.ClippedStoppingContinuity
-import Sandpile.Support.ShiftedBrownianRewardBound
-import Sandpile.Support.ClippedStoppingValue
-import Sandpile.Support.D23CubeValueRegularity
+module
+
+public import Sandpile.Support.ClippedStoppingContinuity
+public import Sandpile.Support.ShiftedBrownianRewardBound
+public import Sandpile.Support.ClippedStoppingValue
+public import Sandpile.Support.D23CubeValueRegularity
+
+@[expose] public section
 
 /-!
 # Continuity of translated Brownian stopping values

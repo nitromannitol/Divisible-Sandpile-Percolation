@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.CubeConstraintWeakLimit
-import Sandpile.External.Stopping.AEBrownianCubeExit
-import Sandpile.External.Stopping.CubeClockConstraint
+module
+
+public import Sandpile.External.Stopping.CubeConstraintWeakLimit
+public import Sandpile.External.Stopping.AEBrownianCubeExit
+public import Sandpile.External.Stopping.CubeClockConstraint
+
+@[expose] public section
 
 /-!
 # Cube constraints for randomized stopping rules

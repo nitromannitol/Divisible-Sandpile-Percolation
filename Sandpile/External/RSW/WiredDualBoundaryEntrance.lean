@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredDualBoundaryCut
-import Sandpile.External.RSW.CenteredBridgeDecomposition
+module
+
+public import Sandpile.External.RSW.WiredDualBoundaryCut
+public import Sandpile.External.RSW.CenteredBridgeDecomposition
+
+@[expose] public section
 
 /-!
 # Entrances from the wired dual boundary

@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ArcIntersection
+module
+
+public import Sandpile.External.RSW.ArcIntersection
+
+@[expose] public section
 
 /-!
 # Boundary intersection for an inset path

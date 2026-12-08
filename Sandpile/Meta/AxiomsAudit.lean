@@ -1,12 +1,16 @@
-import Sandpile.External.Dgt4LinearizationFromSurvivalL2
-import Sandpile.MainTheorems
-import Sandpile.PercolationCorollaries
-import Sandpile.PercolationBoundaryCorollaries
-import Sandpile.Support.Dgt4LinearizationL2
-import Sandpile.Support.LatticePairingSobolevMeasurable
-import Sandpile.Continuum.DomainSobolev.MembraneCovariance
-import Sandpile.Support.DiffusiveDomainLimit
-import Sandpile.Support.LinearizationDomainLimit
+module
+
+public import Sandpile.External.Dgt4LinearizationFromSurvivalL2
+public import Sandpile.MainTheorems
+public import Sandpile.PercolationCorollaries
+public import Sandpile.PercolationBoundaryCorollaries
+public import Sandpile.Support.Dgt4LinearizationL2
+public import Sandpile.Support.LatticePairingSobolevMeasurable
+public import Sandpile.Continuum.DomainSobolev.MembraneCovariance
+public import Sandpile.Support.DiffusiveDomainLimit
+public import Sandpile.Support.LinearizationDomainLimit
+
+@[expose] public section
 
 /-!
 # Axioms audit

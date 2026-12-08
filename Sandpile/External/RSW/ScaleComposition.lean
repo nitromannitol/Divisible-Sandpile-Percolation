@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.CascadeFunctionBound
+module
+
+public import Sandpile.External.RSW.CascadeFunctionBound
+
+@[expose] public section
 
 /-!
 # Composition of crossing comparisons

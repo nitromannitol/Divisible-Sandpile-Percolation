@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.BrownianFiniteExit
+module
+
+public import Sandpile.External.Stopping.BrownianFiniteExit
+
+@[expose] public section
 
 /-!
 # Regularity of Brownian cube exits

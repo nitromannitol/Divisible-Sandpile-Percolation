@@ -1,4 +1,8 @@
-import LatticeProb.Prob.TotalVariationAndPhaseConvergence.NegSobolevTightness
+module
+
+public import LatticeProb.Prob.TotalVariationAndPhaseConvergence.NegSobolevTightness
+
+@[expose] public section
 
 /-!
 # Negative Sobolev energy from a Riesz covariance bound

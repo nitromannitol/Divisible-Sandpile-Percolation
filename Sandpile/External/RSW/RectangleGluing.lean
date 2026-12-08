@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualRotatedCrossing
-import Sandpile.External.RSW.DualSwap
+module
+
+public import Sandpile.External.RSW.DualRotatedCrossing
+public import Sandpile.External.RSW.DualSwap
+
+@[expose] public section
 
 /-!
 # Gluing bond crossings

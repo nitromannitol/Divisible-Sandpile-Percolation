@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.AEKilledStoppingValue
+module
+
+public import Sandpile.External.Stopping.AEKilledStoppingValue
+
+@[expose] public section
 
 /-!
 # Cube-killed values with almost-sure stopping events

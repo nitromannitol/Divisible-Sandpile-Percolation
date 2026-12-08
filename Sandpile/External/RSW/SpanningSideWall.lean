@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.HorizontalCrossingWall
-import Sandpile.External.RSW.EmbeddedHorizontalPath
+module
+
+public import Sandpile.External.RSW.HorizontalCrossingWall
+public import Sandpile.External.RSW.EmbeddedHorizontalPath
+
+@[expose] public section
 
 /-!
 # Side walls from spanning open walks

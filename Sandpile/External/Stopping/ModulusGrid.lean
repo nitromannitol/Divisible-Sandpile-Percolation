@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkInterval
+module
+
+public import Sandpile.External.Stopping.WalkInterval
+
+@[expose] public section
 
 /-!
 # A grid cover for path oscillations

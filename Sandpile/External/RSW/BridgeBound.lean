@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.ArmBridge
-import Sandpile.External.RSW.AspectGluing
+module
+
+public import Sandpile.External.RSW.ArmBridge
+public import Sandpile.External.RSW.AspectGluing
+
+@[expose] public section
 
 /-!
 # A rectangle crossing yields a bridge

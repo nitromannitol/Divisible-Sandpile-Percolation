@@ -1,4 +1,8 @@
-import Sandpile.Support.ContWeightedLimit
+module
+
+public import Sandpile.Support.ContWeightedLimit
+
+@[expose] public section
 
 /-!
 # The Riemann-Sum Form of the Coefficient Sum of Squares
@@ -262,7 +266,6 @@ theorem abs_scaled_time_block_le (hd : 1 ≤ d) {R : ℝ} (hR : 0 < R) (L : ℝ)
     _ = (A.card : ℝ) * ((Q * Q) * (C * ∫ z, |φ z|)) * (R ^ ((d : ℝ) - 4) * R⁻¹ ^ d) := by
         ring
     _ = (A.card : ℝ) * ((Q * Q) * (C * ∫ z, |φ z|)) * R ^ (-4 : ℝ) := by rw [hexp]
-
 
 /-- **The double cell sum against a lattice kernel is a double integral.**  Both
 space sums of the previous display are Riemann sums for the mesh `R^{-1}ℤ^d`,

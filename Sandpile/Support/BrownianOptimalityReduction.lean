@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianValueProcessBound
-import Sandpile.Support.FirstContactMinimality
-import Sandpile.Support.ContactStoppedMartingale
+module
+
+public import Sandpile.Support.BrownianValueProcessBound
+public import Sandpile.Support.FirstContactMinimality
+public import Sandpile.Support.ContactStoppedMartingale
+
+@[expose] public section
 
 /-!
 # Optimality and minimality from value-process estimates

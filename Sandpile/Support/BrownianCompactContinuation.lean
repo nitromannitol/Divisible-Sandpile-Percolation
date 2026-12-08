@@ -1,8 +1,12 @@
-import Sandpile.Support.MeasurableNearOptimalRules
-import Sandpile.Support.BrownianContinuationAtStopping
-import Sandpile.Support.BrownianSelectedRestart
-import Sandpile.Support.BrownianRestartIntegrability
-import Sandpile.Support.BrownianValueProcessBound
+module
+
+public import Sandpile.Support.MeasurableNearOptimalRules
+public import Sandpile.Support.BrownianContinuationAtStopping
+public import Sandpile.Support.BrownianSelectedRestart
+public import Sandpile.Support.BrownianRestartIntegrability
+public import Sandpile.Support.BrownianValueProcessBound
+
+@[expose] public section
 
 /-!
 # Near-optimal continuation on a compact event

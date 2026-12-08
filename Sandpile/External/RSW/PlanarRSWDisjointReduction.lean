@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.AdjacentDisjointWalls
-import Sandpile.External.RSW.DisjointCorridorWalls
-import Sandpile.External.RSW.ArmDualBridge
+module
+
+public import Sandpile.External.RSW.AdjacentDisjointWalls
+public import Sandpile.External.RSW.DisjointCorridorWalls
+public import Sandpile.External.RSW.ArmDualBridge
+
+@[expose] public section
 
 /-!
 # Reduction of planar RSW to disjoint walls

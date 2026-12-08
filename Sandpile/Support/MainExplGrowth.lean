@@ -1,4 +1,8 @@
-import Sandpile.Support.MainExplKolmogorovTail
+module
+
+public import Sandpile.Support.MainExplKolmogorovTail
+
+@[expose] public section
 
 /-!
 # Deterministic growth bounds from almost sure growth
@@ -263,6 +267,5 @@ theorem exists_deterministic_growth_ae {Ω : Type*} [MeasurableSpace Ω]
       simp only [hZ', h1, ite_eq_right, not_false_iff]
     rw [← h4]
     exact not_lt.mp h3
-
 
 end Sandpile.Support

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.LastEntryFirstExit
-import Sandpile.Support.WalkRay
+module
+
+public import Sandpile.External.RSW.LastEntryFirstExit
+public import Sandpile.Support.WalkRay
+
+@[expose] public section
 
 /-!
 # Horizontal strip subpaths

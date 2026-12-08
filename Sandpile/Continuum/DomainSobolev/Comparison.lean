@@ -1,13 +1,17 @@
-import LatticeProb.Analysis.Sobolev.SobolevYoungConvolution
-import Sandpile.Continuum.DomainSobolev.Derivatives
-import Sandpile.Continuum.DomainSobolev.FractionalFourier
-import Sandpile.Continuum.DomainSobolev.HardyDomain
-import Sandpile.Continuum.DomainSobolev.Domain
-import Mathlib.Analysis.Real.Cardinality
-import Mathlib.Algebra.Order.Floor.Ring
-import Mathlib.Tactic.Linarith
-import Sandpile.Continuum.DomainSobolev.Fourier
-import Mathlib.Analysis.Fourier.LpSpace
+module
+
+public import LatticeProb.Analysis.Sobolev.SobolevYoungConvolution
+public import Sandpile.Continuum.DomainSobolev.Derivatives
+public import Sandpile.Continuum.DomainSobolev.FractionalFourier
+public import Sandpile.Continuum.DomainSobolev.HardyDomain
+public import Sandpile.Continuum.DomainSobolev.Domain
+public import Mathlib.Analysis.Real.Cardinality
+public import Mathlib.Algebra.Order.Floor.Ring
+public import Mathlib.Tactic.Linarith
+public import Sandpile.Continuum.DomainSobolev.Fourier
+public import Mathlib.Analysis.Fourier.LpSpace
+
+@[expose] public section
 
 /-! # Global test norms and the domain quotient norm -/
 
@@ -95,7 +99,6 @@ theorem sobolevWeight_le_coordinate_symbols (m : ℕ) (θ : ℝ) (hθ : 0 < θ)
         exact add_le_add (le_add_of_nonneg_right hc) (le_add_of_nonneg_left ha)
       simpa only [mul_assoc] using
         mul_le_mul_of_nonneg_left h (Real.rpow_nonneg (by norm_num : (0 : ℝ) ≤ 2) ((m : ℝ) + θ))
-
 
 end LatticeProb.Sobolev
 
@@ -189,7 +192,6 @@ theorem lintegral_sobolevWeight_le_coordinate_derivatives {d : ℕ}
       have hn : ‖u‖ = ‖f.toLp 2‖ := (Lp.fourierTransformₗᵢ (Space d) ℂ).norm_map _
       rw [← ofReal_norm, ← ofReal_norm, hn]
       rfl
-
 
 end Sandpile.Continuum
 

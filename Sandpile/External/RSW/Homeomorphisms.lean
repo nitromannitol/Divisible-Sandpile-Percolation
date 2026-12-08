@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.Endpoint
+module
+
+public import Sandpile.External.RSW.Endpoint
+
+@[expose] public section
 
 /-!
 # Increasing homeomorphisms for the RSW comparison

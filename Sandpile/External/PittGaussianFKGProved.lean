@@ -1,6 +1,10 @@
-import Sandpile.External.PittGaussianFKG
-import LatticeProb.Prob.GaussianComparisonInequalities.GaussAssociationFun
-import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
+module
+
+public import Sandpile.External.PittGaussianFKG
+public import LatticeProb.Prob.GaussianComparisonInequalities.GaussAssociationFun
+public import Mathlib.Probability.Distributions.Gaussian.IsGaussianProcess.Basic
+
+@[expose] public section
 
 /-!
 # Pitt's Gaussian FKG theorem is proved

@@ -1,5 +1,9 @@
-import Sandpile.Support.D4MembraneCoefficients
-import Sandpile.Support.D4PotentialL2
+module
+
+public import Sandpile.Support.D4MembraneCoefficients
+public import Sandpile.Support.D4PotentialL2
+
+@[expose] public section
 
 /-!
 # Square-summable membrane coefficients

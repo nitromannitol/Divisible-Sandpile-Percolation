@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.BondCrossingMeasurable
+module
+
+public import Sandpile.External.RSW.BondCrossingMeasurable
+
+@[expose] public section
 
 /-!
 # The bond law induced by a field

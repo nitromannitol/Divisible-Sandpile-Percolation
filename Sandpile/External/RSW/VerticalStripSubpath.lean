@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.FirstRectangleExit
-import Sandpile.External.RSW.LastEntryFirstExit
-import Sandpile.External.RSW.QuasiCrossing
+module
+
+public import Sandpile.External.RSW.FirstRectangleExit
+public import Sandpile.External.RSW.LastEntryFirstExit
+public import Sandpile.External.RSW.QuasiCrossing
+
+@[expose] public section
 
 /-!
 # Vertical strip subpaths

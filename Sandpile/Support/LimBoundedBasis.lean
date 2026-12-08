@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # An essentially bounded Hilbert basis for `L²`
@@ -27,7 +31,6 @@ theorem Sandpile.Support.gramSchmidtNormed_mem_submodule {E : Type*} [NormedAddC
     exact hf i
   exact hle (gramSchmidt_mem_span ℝ f (le_refl n))
 
-
 /-- Deleting the terms of a sequence `f` that equal zero does not change its span, since a
 zero term contributes nothing to any span it appears in. -/
 theorem Sandpile.Support.span_range_nonzero {E : Type*} [AddCommGroup E] [Module ℝ E] (f : ℕ → E) :
@@ -43,7 +46,6 @@ theorem Sandpile.Support.span_range_nonzero {E : Type*} [AddCommGroup E] [Module
     · rw [hi]
       exact Submodule.zero_mem _
     · exact Submodule.subset_span ⟨⟨i, hi⟩, rfl⟩
-
 
 /-- **A dense submodule of a separable real Hilbert space contains a Hilbert basis.** Applying
 Gram-Schmidt to a dense sequence in `S` and discarding the zero vectors produces an orthonormal
@@ -71,7 +73,6 @@ theorem Sandpile.Support.exists_hilbertBasis_mem_dense_submodule {E : Type*}
   simpa only [HilbertBasis.coe_mk] using
     Sandpile.Support.gramSchmidtNormed_mem_submodule S f (fun n => (v n).property) i.val
 
-
 /-- The submodule of `Lp ℝ 2 μ` consisting of the classes that are also essentially
 bounded, i.e. lie in `MemLp · ∞ μ`. -/
 noncomputable def Sandpile.Support.boundedL2Submodule {X : Type*} [MeasurableSpace X]
@@ -90,7 +91,6 @@ theorem Sandpile.Support.dense_boundedL2Submodule {X : Type*} [MeasurableSpace X
   let sf : Lp.simpleFunc ℝ 2 μ := ⟨f, hf⟩
   exact MemLp.ae_eq (Lp.simpleFunc.toSimpleFunc_eq_toFun sf)
     ((Lp.simpleFunc.toSimpleFunc sf).memLp_top μ)
-
 
 /-- **`L² μ` has an essentially bounded Hilbert basis, indexed by a subset of `ℕ`.** Combines
 `exists_hilbertBasis_mem_dense_submodule` with the density of `boundedL2Submodule μ` established

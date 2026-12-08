@@ -1,5 +1,9 @@
-import Sandpile.Support.BrownianStoppedValueBound
-import Sandpile.Support.BrownianSuperharmonicRestart
+module
+
+public import Sandpile.Support.BrownianStoppedValueBound
+public import Sandpile.Support.BrownianSuperharmonicRestart
+
+@[expose] public section
 
 /-!
 # Stopped comparisons for the Brownian value process

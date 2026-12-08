@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.KSTSubpathRestriction
-import Sandpile.External.RSW.WallToBridge
+module
+
+public import Sandpile.External.RSW.KSTSubpathRestriction
+public import Sandpile.External.RSW.WallToBridge
+
+@[expose] public section
 
 /-!
 # Restricting exceptional paths

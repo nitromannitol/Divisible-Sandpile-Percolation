@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.QuantileStoppingVersion
-import Sandpile.External.Stopping.RandomizedKilledValue
-import Sandpile.External.Stopping.RightFiltrationValue
+module
+
+public import Sandpile.External.Stopping.QuantileStoppingVersion
+public import Sandpile.External.Stopping.RandomizedKilledValue
+public import Sandpile.External.Stopping.RightFiltrationValue
+
+@[expose] public section
 
 /-!
 # Randomized stopping times in right-continuation filtrations

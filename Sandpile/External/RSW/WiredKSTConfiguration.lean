@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.WiredKSTPath
+module
+
+public import Sandpile.External.RSW.WiredKSTPath
+
+@[expose] public section
 
 /-!
 # Wired bond configurations for scale paths

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkLatticeLowerLimit
-import Sandpile.External.Stopping.KilledGridReward
+module
+
+public import Sandpile.External.Stopping.WalkLatticeLowerLimit
+public import Sandpile.External.Stopping.KilledGridReward
+
+@[expose] public section
 
 /-!
 # Lower limit with grid-horizon rewards

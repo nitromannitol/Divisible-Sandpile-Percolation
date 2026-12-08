@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # polarisation and the Stein expectation
@@ -59,7 +63,6 @@ theorem mvbe_T3_smul_right (T : ContinuousMultilinearMap ℝ (fun _ : Fin 3 => E
     ext i; fin_cases i <;> simp
   simpa [e] using h
 
-
 section Expand
 
 variable (T : ContinuousMultilinearMap ℝ (fun _ : Fin 3 => E) ℝ)
@@ -104,7 +107,6 @@ theorem mvbe_T3_cubic (a b c : E) (s₁ s₂ s₃ : ℝ) :
   rw [mvbe_T3_expand T s12 s23]
   simp only [mvbe_T3_smul_left, mvbe_T3_smul_mid, mvbe_T3_smul_right]
   ring
-
 
 include s12 s23 in
 /-- The polarisation identity `48 T(a,b,c) = ∑_{ε ∈ {±1}³} ε₁ε₂ε₃ T̂(ε₁a+ε₂b+ε₃c)`. -/
@@ -188,7 +190,6 @@ theorem mvbe_polarization (T : ContinuousMultilinearMap ℝ (fun _ : Fin 3 => E)
         ring
   linarith
 
-
 /-- Invariance under all permutations of the three arguments gives the two transposition
 hypotheses used in `mvbe_polarization`. -/
 theorem mvbe_swaps_of_perm (T : ContinuousMultilinearMap ℝ (fun _ : Fin 3 => E) ℝ)
@@ -245,7 +246,6 @@ theorem mvbe_polarization_norm (T : ContinuousMultilinearMap ℝ (fun _ : Fin 3 
   calc ‖m 0‖ * ‖m 1‖ * ‖m 2‖ * |T ![‖m 0‖⁻¹ • m 0, ‖m 1‖⁻¹ • m 1, ‖m 2‖⁻¹ • m 2]|
       ≤ ‖m 0‖ * ‖m 1‖ * ‖m 2‖ * (9 / 2 * M) := by gcongr
     _ = 9 / 2 * M * (‖m 0‖ * ‖m 1‖ * ‖m 2‖) := by ring
-
 
 section IteratedFDeriv
 
@@ -312,7 +312,6 @@ end IteratedFDeriv
 
 end Polarisation
 
-
 section Taylor
 
 variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] {g : E → ℝ}
@@ -333,7 +332,6 @@ theorem mvbe_hasDerivAt_line {n : ℕ} (hg : ContDiff ℝ ((n + 1 : ℕ) : WithT
   have h3 : HasDerivAt (fun s : ℝ => a + s • b) b s := by
     simpa using ((hasDerivAt_id s).smul_const b).const_add a
   exact h2.comp_hasDerivAt s h3
-
 
 /-- Continuity of `y ↦ D^k g y m` for a `C^k` function. -/
 theorem mvbe_continuous_iter {k : ℕ} (hg : ContDiff ℝ (k : WithTop ℕ∞) g) (m : Fin k → E) :
@@ -357,7 +355,6 @@ theorem mvbe_taylor_second (hg : ContDiff ℝ 3 g) (a b u : E) :
   · intro θ _
     exact mvbe_hasDerivAt_line hg' a b ![u, u] θ
   · exact (mvbe_continuous_line hg3 a b ![b, u, u]).intervalIntegrable _ _
-
 
 theorem mvbe_taylor_first (hg : ContDiff ℝ 3 g) (a b : E) :
     fderiv ℝ g (a + b) b - fderiv ℝ g a b - iteratedFDeriv ℝ 2 g a ![b, b] =
@@ -386,7 +383,6 @@ theorem mvbe_taylor_first (hg : ContDiff ℝ 3 g) (a b : E) :
     ring
   · exact (continuous_const.sub continuous_id).mul (mvbe_continuous_line hg3 a b ![b, b, b])
       |>.intervalIntegrable _ _
-
 
 /-- The integrand of the third-order term of Raic's Lemma 2.4 along the segment `[a, a+b]`:
 `D³g(a + θ b)[b, u, u] − (1 − θ) D³g(a + θ b)[b, b, b]`. -/
@@ -424,7 +420,6 @@ theorem mvbe_taylor_stein (hg : ContDiff ℝ 3 g) (a b u : E) :
 
 end Taylor
 
-
 section Freeze
 
 variable {E : Type*} [NormedAddCommGroup E] [NormedSpace ℝ E] [MeasurableSpace E] [BorelSpace E]
@@ -452,7 +447,6 @@ theorem mvbe_indep_without (i : Fin n) :
     simp [mvbeWithout, Finset.sum_apply]
   rw [e] at h2
   exact h2
-
 
 /-- **Freezing lemma.**  Because `W_i` and `X_i = ω i` are independent under `Measure.pi ν`,
 integrating a function `F (W_i, X_i)` is the same as integrating `x ↦ F (W_i, x)` against the
@@ -488,7 +482,6 @@ theorem mvbe_integral_freeze (i : Fin n) (F : E → E → ℝ)
 
 end Freeze
 
-
 theorem mvbe_sq_le (t : ℝ) (ht : 0 ≤ t) : t ^ 2 ≤ 1 + t ^ 3 := by
   rcases le_total t 1 with h | h
   · nlinarith [sq_nonneg t, pow_nonneg ht 3]
@@ -520,7 +513,6 @@ theorem mvbe_bilin_diag (b : OrthonormalBasis ι ℝ E) (B : E →L[ℝ] E →L[
   rw [Finset.sum_comm]
   refine Finset.sum_congr rfl fun k _ => Finset.sum_congr rfl fun l _ => ?_
   ring
-
 
 theorem mvbe_integrable_inner_mul {μ : Measure E} [IsFiniteMeasure μ]
     (hmom : Integrable (fun x => ‖x‖ ^ 3) μ) (u v : E) :
@@ -565,7 +557,6 @@ theorem mvbe_trace_cov {n : ℕ} (ν : Fin n → Measure E) [∀ i, IsProbabilit
   simp [horth]
 
 end Trace
-
 
 section SteinHelpers
 

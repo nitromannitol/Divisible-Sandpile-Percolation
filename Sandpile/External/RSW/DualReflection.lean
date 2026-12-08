@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualSwap
-import Sandpile.External.RSW.DualTranslation
+module
+
+public import Sandpile.External.RSW.DualSwap
+public import Sandpile.External.RSW.DualTranslation
+
+@[expose] public section
 
 /-!
 # Reflections and the dual lattice

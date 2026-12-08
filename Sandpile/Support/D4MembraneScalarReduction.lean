@@ -1,5 +1,9 @@
-import Sandpile.Support.D4MembraneCoefficientL2
-import Sandpile.Support.SquareSummableMassCLT
+module
+
+public import Sandpile.Support.D4MembraneCoefficientL2
+public import Sandpile.Support.SquareSummableMassCLT
+
+@[expose] public section
 
 /-!
 # Scalar convergence reduced to potential-kernel coefficients

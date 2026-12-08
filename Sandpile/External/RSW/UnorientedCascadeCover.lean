@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.QuasiCascadeCover
+module
+
+public import Sandpile.External.RSW.QuasiCascadeCover
+
+@[expose] public section
 
 /-!
 # Unoriented subpaths in quasi-crossings

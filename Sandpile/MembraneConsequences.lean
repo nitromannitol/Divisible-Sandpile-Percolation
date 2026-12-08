@@ -1,6 +1,10 @@
-import Sandpile.Frozen.FourSobolev
-import Sandpile.External.ContinuumBesovTightnessProved
-import Sandpile.External.MembraneScalingFourProved
+module
+
+public import Sandpile.Frozen.FourSobolev
+public import Sandpile.External.ContinuumBesovTightnessProved
+public import Sandpile.External.MembraneScalingFourProved
+
+@[expose] public section
 
 /-!
 # Consequences of four-dimensional membrane scaling

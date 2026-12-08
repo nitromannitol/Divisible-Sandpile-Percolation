@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CenteredGeometry
-import Sandpile.External.RSW.DualRotatedCrossing
+module
+
+public import Sandpile.External.RSW.CenteredGeometry
+public import Sandpile.External.RSW.DualRotatedCrossing
+
+@[expose] public section
 
 /-!
 # Restricting centered bond crossings

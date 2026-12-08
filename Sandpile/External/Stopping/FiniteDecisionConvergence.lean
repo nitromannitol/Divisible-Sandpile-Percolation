@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.FiniteEventStopping
+module
+
+public import Sandpile.External.Stopping.FiniteEventStopping
+
+@[expose] public section
 
 /-!
 # Convergence of finite stopping decisions

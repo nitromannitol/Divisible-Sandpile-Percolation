@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkStoppingFiltration
+module
+
+public import Sandpile.External.Stopping.WalkStoppingFiltration
+
+@[expose] public section
 
 /-!
 # History of a truncated discrete stopping time

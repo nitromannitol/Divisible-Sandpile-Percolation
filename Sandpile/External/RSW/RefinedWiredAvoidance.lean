@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.RefinedStripEdges
-import Sandpile.External.RSW.WiredKSTConfiguration
+module
+
+public import Sandpile.External.RSW.RefinedStripEdges
+public import Sandpile.External.RSW.WiredKSTConfiguration
+
+@[expose] public section
 
 /-!
 # Refined avoidance for a wired strip

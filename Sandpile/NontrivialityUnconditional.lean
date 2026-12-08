@@ -1,10 +1,14 @@
-import Sandpile.Frozen.Nontriviality
-import Sandpile.External.LSSDominationProved
-import Sandpile.External.ExteriorBoundaryConnectedProved
-import Sandpile.External.ContinuumRSWProved
-import Sandpile.External.PittGaussianFKGProved
-import Sandpile.External.BallOccupationDensityProved
-import Sandpile.External.CubeStoppingStabilityProved
+module
+
+public import Sandpile.Frozen.Nontriviality
+public import Sandpile.External.LSSDominationProved
+public import Sandpile.External.ExteriorBoundaryConnectedProved
+public import Sandpile.External.ContinuumRSWProved
+public import Sandpile.External.PittGaussianFKGProved
+public import Sandpile.External.BallOccupationDensityProved
+public import Sandpile.External.CubeStoppingStabilityProved
+
+@[expose] public section
 
 /-!
 # Percolation below criticality

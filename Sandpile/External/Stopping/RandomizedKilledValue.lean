@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.RandomizedStoppingValue
-import Sandpile.External.Stopping.RightFiltrationKilledValue
+module
+
+public import Sandpile.External.Stopping.RandomizedStoppingValue
+public import Sandpile.External.Stopping.RightFiltrationKilledValue
+
+@[expose] public section
 
 /-!
 # Independent randomization of killed stopping rules

@@ -1,4 +1,8 @@
-import Sandpile.Support.PathStoppingFunctional
+module
+
+public import Sandpile.Support.PathStoppingFunctional
+
+@[expose] public section
 
 /-!
 # Approximating stopping rules on path space

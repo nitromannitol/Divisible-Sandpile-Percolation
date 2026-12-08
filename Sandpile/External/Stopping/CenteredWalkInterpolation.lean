@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.LatticeCubeClockLimit
-import Sandpile.External.Stopping.WalkContinuity
+module
+
+public import Sandpile.External.Stopping.LatticeCubeClockLimit
+public import Sandpile.External.Stopping.WalkContinuity
+
+@[expose] public section
 
 /-!
 # Centered diffusive walk interpolation

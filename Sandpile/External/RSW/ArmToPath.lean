@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.ArmBridge
-import Sandpile.External.RSW.BondWalk
+module
+
+public import Sandpile.External.RSW.ArmBridge
+public import Sandpile.External.RSW.BondWalk
+
+@[expose] public section
 
 /-!
 # Arm paths

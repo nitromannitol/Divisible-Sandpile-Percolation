@@ -1,7 +1,11 @@
-import Mathlib.MeasureTheory.Integral.Layercake
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
-import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+module
+
+public import Mathlib.MeasureTheory.Integral.Layercake
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+public import Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+
+@[expose] public section
 
 /-!
 # Square-integrability from an exponential tail
@@ -62,7 +66,6 @@ theorem lintegral_initial_linear (L : ℝ) (hL : 0 ≤ L) :
   congr 1
   rw [← intervalIntegral.integral_of_le hL, intervalIntegral.integral_const_mul, integral_id]
   ring
-
 
 /-- Given an exponential tail bound `μ{|F| > r} ≤ C·exp(-c r)` valid for all `r ≥ L`, `F` is
 square-integrable and `∫ F² ≤ L² + M` for a single constant `M` (built from the tail integral of

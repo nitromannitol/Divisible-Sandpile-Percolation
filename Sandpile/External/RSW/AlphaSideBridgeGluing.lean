@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CenteredBridgeDecomposition
-import Sandpile.External.RSW.SmallOverlapGluing
+module
+
+public import Sandpile.External.RSW.CenteredBridgeDecomposition
+public import Sandpile.External.RSW.SmallOverlapGluing
+
+@[expose] public section
 
 /-!
 # Long crossings from narrow bridge crossings

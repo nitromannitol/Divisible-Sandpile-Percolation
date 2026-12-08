@@ -1,5 +1,9 @@
-import Sandpile.Support.D4MembraneScalarReduction
-import Sandpile.Support.ContVarianceLimit
+module
+
+public import Sandpile.Support.D4MembraneScalarReduction
+public import Sandpile.Support.ContVarianceLimit
+
+@[expose] public section
 
 /-!
 # Finite-time variance of four-dimensional membrane pairings

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.FutureIncrementPath
-import Sandpile.External.Stopping.IndependentAlmostSureLimits
+module
+
+public import Sandpile.External.Stopping.FutureIncrementPath
+public import Sandpile.External.Stopping.IndependentAlmostSureLimits
+
+@[expose] public section
 
 /-!
 # Closing a gap between past and future

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StepRewardIntegrable
+module
+
+public import Sandpile.External.Stopping.StepRewardIntegrable
+
+@[expose] public section
 
 /-!
 # Joint measurability of the diffusive step walk

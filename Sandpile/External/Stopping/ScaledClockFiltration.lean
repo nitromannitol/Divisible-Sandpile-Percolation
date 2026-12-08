@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ParameterizedClockIndependence
+module
+
+public import Sandpile.External.Stopping.ParameterizedClockIndependence
+
+@[expose] public section
 
 /-!
 # Deterministic scaling of stopping filtrations

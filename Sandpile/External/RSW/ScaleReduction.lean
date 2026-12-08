@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.AspectReduction
-import Sandpile.External.RSW.ScaleInterpolation
+module
+
+public import Sandpile.External.RSW.AspectReduction
+public import Sandpile.External.RSW.ScaleInterpolation
+
+@[expose] public section
 
 /-!
 # Reduction to aspect-eight comparisons on powers of four

@@ -1,5 +1,9 @@
-import Sandpile.Support.D4FourierZeroMode
-import Mathlib.Analysis.SpecialFunctions.Pow.Integral
+module
+
+public import Sandpile.Support.D4FourierZeroMode
+public import Mathlib.Analysis.SpecialFunctions.Pow.Integral
+
+@[expose] public section
 
 /-!
 # Integrability of the four-dimensional membrane Fourier energy

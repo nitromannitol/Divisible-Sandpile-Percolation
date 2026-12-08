@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.ArmBridge
-import Sandpile.External.RSW.BondWalk
-import Sandpile.External.RSW.BridgeBound
-import Sandpile.External.RSW.CenteredMonotonicity
+module
+
+public import Sandpile.External.RSW.ArmBridge
+public import Sandpile.External.RSW.BondWalk
+public import Sandpile.External.RSW.BridgeBound
+public import Sandpile.External.RSW.CenteredMonotonicity
+
+@[expose] public section
 
 /-!
 # Closing a quasi-crossing

@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.LatticeCubeBoundary
-import Sandpile.External.Stopping.CubeStoppedPathLimit
-import LatticeProb.Walk.GraphClocks.GraphClockConvergence
+module
+
+public import Sandpile.External.Stopping.LatticeCubeBoundary
+public import Sandpile.External.Stopping.CubeStoppedPathLimit
+public import LatticeProb.Walk.GraphClocks.GraphClockConvergence
+
+@[expose] public section
 
 /-!
 # Lattice cube clocks and stopped paths

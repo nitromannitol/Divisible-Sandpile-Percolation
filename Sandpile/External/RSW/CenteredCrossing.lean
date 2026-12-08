@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.BondSymmetry
+module
+
+public import Sandpile.External.RSW.BondSymmetry
+
+@[expose] public section
 
 /-!
 # Centered rectangle crossings

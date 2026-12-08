@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.DualRotatedCrossing
+module
+
+public import Sandpile.External.RSW.DualRotatedCrossing
+
+@[expose] public section
 
 /-!
 # Straight horizontal lattice walks

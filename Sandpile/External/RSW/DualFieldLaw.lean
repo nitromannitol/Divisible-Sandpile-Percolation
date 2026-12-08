@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualReflectionLaw
-import Sandpile.External.RSW.BondSymmetry
+module
+
+public import Sandpile.External.RSW.DualReflectionLaw
+public import Sandpile.External.RSW.BondSymmetry
+
+@[expose] public section
 
 /-!
 # The dual edge law of a planar field

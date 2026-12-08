@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.HorizonRewardComparison
-import Sandpile.External.Stopping.CubeValueHorizonLower
+module
+
+public import Sandpile.External.Stopping.HorizonRewardComparison
+public import Sandpile.External.Stopping.CubeValueHorizonLower
+
+@[expose] public section
 
 /-!
 # Continuity of Brownian stopping values in the horizon

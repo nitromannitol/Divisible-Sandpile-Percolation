@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.RefinedWiredAvoidance
+module
+
+public import Sandpile.External.RSW.RefinedWiredAvoidance
+
+@[expose] public section
 
 /-!
 # Avoidance for an untrimmed wired dual path

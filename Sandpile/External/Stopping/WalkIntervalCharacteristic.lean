@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkTimeBlockCLT
-import Sandpile.External.Stopping.GaussianBlockCharacteristic
+module
+
+public import Sandpile.External.Stopping.WalkTimeBlockCLT
+public import Sandpile.External.Stopping.GaussianBlockCharacteristic
+
+@[expose] public section
 
 /-!
 # Characteristic limits for walk interval increments

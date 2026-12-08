@@ -1,6 +1,10 @@
-import LatticeProb.Prob.MomentInequalities.LpSmooth
-import LatticeProb.Prob.MomentInequalities.WeightedConc
-import Sandpile.Support.Norms
+module
+
+public import LatticeProb.Prob.MomentInequalities.LpSmooth
+public import LatticeProb.Prob.MomentInequalities.WeightedConc
+public import Sandpile.Support.Norms
+
+@[expose] public section
 
 /-!
 # The weighted exponential concentration lemma, frozen

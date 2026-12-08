@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkGridFiniteTimes
-import Sandpile.External.Stopping.WalkFloorInterpolation
+module
+
+public import Sandpile.External.Stopping.WalkGridFiniteTimes
+public import Sandpile.External.Stopping.WalkFloorInterpolation
+
+@[expose] public section
 
 /-!
 # Finite-dimensional limits of interpolated walks

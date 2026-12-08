@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.UnkilledStepValue
-import Sandpile.External.Stopping.KilledStoppingValueLowerLimit
+module
+
+public import Sandpile.External.Stopping.UnkilledStepValue
+public import Sandpile.External.Stopping.KilledStoppingValueLowerLimit
+
+@[expose] public section
 
 /-!
 # Clock-constrained step-walk payoffs

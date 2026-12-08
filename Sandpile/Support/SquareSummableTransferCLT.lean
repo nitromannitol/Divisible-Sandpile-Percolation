@@ -1,5 +1,9 @@
-import Sandpile.Support.SquareSummableCLT
-import Sandpile.Support.SquareSummableDefect
+module
+
+public import Sandpile.Support.SquareSummableCLT
+public import Sandpile.Support.SquareSummableDefect
+
+@[expose] public section
 
 /-!
 # Central limit theorem under square-summable perturbations

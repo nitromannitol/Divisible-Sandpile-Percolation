@@ -1,6 +1,10 @@
-import Sandpile.Support.D4DefectOmega
-import Sandpile.Support.ContDominated
-import LatticeProb.Analysis.Sobolev.NegEnergy
+module
+
+public import Sandpile.Support.D4DefectOmega
+public import Sandpile.Support.ContDominated
+public import LatticeProb.Analysis.Sobolev.NegEnergy
+
+@[expose] public section
 
 /-!
 # Fourier energy control of an `ω`-paired lattice field

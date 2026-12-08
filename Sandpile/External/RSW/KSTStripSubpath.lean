@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.VerticalStripSubpath
-import Sandpile.External.RSW.QuasiCascadeCover
+module
+
+public import Sandpile.External.RSW.VerticalStripSubpath
+public import Sandpile.External.RSW.QuasiCascadeCover
+
+@[expose] public section
 
 /-!
 # KST subpaths in a strip

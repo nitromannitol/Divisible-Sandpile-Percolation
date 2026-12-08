@@ -1,5 +1,9 @@
-import Sandpile.Support.LimValue
-import Sandpile.Support.LimBallContinuity
+module
+
+public import Sandpile.Support.LimValue
+public import Sandpile.Support.LimBallContinuity
+
+@[expose] public section
 
 /-!
 # The ball-stopped field and its approximation of the localized value
@@ -105,7 +109,6 @@ def Sandpile.Support.BallStoppedApproximation (d : ℕ) : Prop :=
         (∃ j, u ∈ rectSet (a j) (b j)) →
         |ballStoppedField d Z PB B (s i : ℝ) T u ω - ballField d W (s i : ℝ) u ω| ≤ c}ᶜ
       ≤ ENNReal.ofReal δ
-
 
 /-- **The transfer lemma of the approximation argument.** If a field `V` is
 almost surely dominated by `D * G i u` for every index `i` and point `u` in a

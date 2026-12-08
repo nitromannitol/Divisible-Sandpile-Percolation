@@ -1,7 +1,11 @@
-import Sandpile.External.ContinuumRSW.SampledAssociation
-import Sandpile.Support.CrossFieldSym
-import Sandpile.Support.CrossGrid
-import Sandpile.Support.KernelPlanarLaw
+module
+
+public import Sandpile.External.ContinuumRSW.SampledAssociation
+public import Sandpile.Support.CrossFieldSym
+public import Sandpile.Support.CrossGrid
+public import Sandpile.Support.KernelPlanarLaw
+
+@[expose] public section
 
 /-!
 # Symmetry of sampled threshold laws

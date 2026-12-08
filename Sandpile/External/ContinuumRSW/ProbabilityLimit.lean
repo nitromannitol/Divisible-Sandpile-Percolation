@@ -1,4 +1,8 @@
-import Sandpile.External.ContinuumRSW.SampledCrossing
+module
+
+public import Sandpile.External.ContinuumRSW.SampledCrossing
+
+@[expose] public section
 
 /-!
 # Limits of crossing comparisons

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Whitening: from the frozen multivariate Berry-Esseen shape to an identity-covariance bound

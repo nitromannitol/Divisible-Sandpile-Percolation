@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.QuasiCrossing
-import Sandpile.External.RSW.CenteredGeometry
+module
+
+public import Sandpile.External.RSW.QuasiCrossing
+public import Sandpile.External.RSW.CenteredGeometry
+
+@[expose] public section
 
 /-!
 # Embedding KST paths in larger rectangles

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.AEStoppingRepresentative
-import Sandpile.Support.StopMeasurable
+module
+
+public import Sandpile.External.Stopping.AEStoppingRepresentative
+public import Sandpile.Support.StopMeasurable
+
+@[expose] public section
 
 /-!
 # Optimal stopping with almost-sure stopping events

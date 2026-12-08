@@ -1,5 +1,9 @@
-import Sandpile.Support.D4LogKernel
-import Sandpile.Support.ContDominated
+module
+
+public import Sandpile.Support.D4LogKernel
+public import Sandpile.Support.ContDominated
+
+@[expose] public section
 
 /-!
 # Averaging logarithmic mesh bounds

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.StripWallOrder
-import Sandpile.External.RSW.StripPathObstruction
+module
+
+public import Sandpile.External.RSW.StripWallOrder
+public import Sandpile.External.RSW.StripPathObstruction
+
+@[expose] public section
 
 /-!
 # Strip subpaths avoiding two walls

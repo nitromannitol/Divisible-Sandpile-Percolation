@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Gaussian Stein identities for orthant layers
@@ -37,7 +41,6 @@ theorem perim_hasDerivAt_phi (z : ℝ) :
   refine h2.congr_deriv ?_
   beta_reduce
   ring
-
 
 /-- Pointwise domination of a polynomially weighted Gaussian density. -/
 theorem perim_pow_phi_le (k : ℕ) (z : ℝ) :
@@ -233,7 +236,6 @@ theorem perim_stein_half_line {h : ℝ} {H H' : ℝ → ℝ}
   rw [e2, e3] at hibp
   linarith
 
-
 /-- **Gaussian form of (L1).**  The same identity with integrals against `gaussianReal 0 1`. -/
 theorem perim_stein_gauss {h : ℝ} {H H' : ℝ → ℝ}
     (hd : ∀ z, h < z → HasDerivAt H (H' z) z) (hH'm : Measurable H')
@@ -270,7 +272,6 @@ theorem perim_integral_split {n : ℕ} (j : Fin (n + 1)) {f : (Fin (n + 1) → �
   refine integral_congr_ae (Eventually.of_forall fun y => ?_)
   refine integral_congr_ae (Eventually.of_forall fun z => ?_)
   simp [MeasurableEquiv.piFinSuccAbove_symm_apply, Fin.insertNthEquiv]
-
 
 /-! ### Polynomial growth on the Gaussian product -/
 
@@ -343,7 +344,6 @@ theorem perimW_measurable (q : ℕ) : Measurable (perimW (m := m) q) := by
   fun_prop
 
 end Weights
-
 
 section Poly
 
@@ -429,7 +429,6 @@ theorem PerimPoly.integrable {q : ℕ} {F : (Fin m → ℝ) → ℝ} (hF : Perim
   exact hC x
 
 end Poly
-
 
 /-! ### The functionals `p_j`, `N²`, `k`, `g_j`, `V` -/
 
@@ -561,7 +560,6 @@ theorem perimK_poly (h : Fin m → ℝ) : PerimPoly 0 (perimK h) := by
 
 end Defs
 
-
 /-! ### Coordinatewise integration by parts on the product space -/
 
 /-- **Coordinate Stein identity.**  Integration by parts in the coordinate `j` against the
@@ -634,7 +632,6 @@ theorem perim_coord_stein {m : ℕ} (h : Fin m → ℝ) (j : Fin m) {F F' : (Fin
       (fun z _ => hbound F' C₂ (le_max_right _ _) hC₂ z)
     simpa [hx₀] using key
 
-
 /-! ### Effect of changing one coordinate -/
 
 section Update
@@ -704,7 +701,6 @@ theorem perimVm_poly (h : Fin m → ℝ) (j : Fin m) : PerimPoly 2 (perimVm h j)
   exact PerimPoly.sum _ fun i _ => perimG_poly h i
 
 end Update
-
 
 /-! ### (G1): `E[Ξ(N²) V] = 2 E[N² Ξ'(N²)]` -/
 

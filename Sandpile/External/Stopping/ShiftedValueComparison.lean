@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.JointRewardModulus
-import Sandpile.External.Stopping.HorizonRewardComparison
+module
+
+public import Sandpile.External.Stopping.JointRewardModulus
+public import Sandpile.External.Stopping.HorizonRewardComparison
+
+@[expose] public section
 
 /-!
 # Comparisons of shifted stopping values

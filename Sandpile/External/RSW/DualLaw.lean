@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualCrossing
-import Sandpile.External.RSW.Association
+module
+
+public import Sandpile.External.RSW.DualCrossing
+public import Sandpile.External.RSW.Association
+
+@[expose] public section
 
 /-!
 # The dual bond configuration

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CubeWalkJointLawLimit
+module
+
+public import Sandpile.External.Stopping.CubeWalkJointLawLimit
+
+@[expose] public section
 
 /-!
 # Cube constraints for parameterized clock laws

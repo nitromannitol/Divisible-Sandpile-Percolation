@@ -1,6 +1,10 @@
-import Sandpile.Support.StopMeasurable
-import Sandpile.Support.KillLip
-import Sandpile.Support.LimBallBounds
+module
+
+public import Sandpile.Support.StopMeasurable
+public import Sandpile.Support.KillLip
+public import Sandpile.Support.LimBallBounds
+
+@[expose] public section
 
 /-!
 # Lipschitz reward comparisons for Brownian stopping values
@@ -20,7 +24,6 @@ with the constraint predicate `C`.
 open MeasureTheory ProbabilityTheory
 open scoped NNReal ENNReal
 open Sandpile.Continuum
-
 
 /-- If `f` and `g` are two payoff functions on a common nonempty index set `A`, each bounded
 (by `M` and `N` respectively) and pointwise close (`|f i - g i| ≤ E`), then their suprema over
@@ -54,7 +57,6 @@ theorem Sandpile.Continuum.abs_sSup_attainable_sub_le {ι : Type*} (A : ι → P
     have h₁ := (abs_sub_le_iff.1 (hfg i hi)).2
     have h₂ := le_csSup hfb (show f i ∈ {a : ℝ | ∃ i, A i ∧ a = f i} from ⟨i, hi, rfl⟩)
     linarith
-
 
 /-- The general reward-comparison lemma behind the Lipschitz bounds of this file: for rewards
 `h`, `g` continuous on the time strip and bounded (by `M`, `N`) and close (within `E`) almost
@@ -117,7 +119,6 @@ theorem Sandpile.Continuum.abs_constrained_brownianDiscount_sub_le
   simpa only [A, and_assoc] using Sandpile.Continuum.abs_sSup_attainable_sub_le A hne
     (fun τ => ∫ ω, -h (T - τ ω) (B (τ ω) ω) ∂P)
     (fun τ => ∫ ω, -g (T - τ ω) (B (τ ω) ω) ∂P) M N E hfb hgb hfg
-
 
 namespace Sandpile.Continuum
 

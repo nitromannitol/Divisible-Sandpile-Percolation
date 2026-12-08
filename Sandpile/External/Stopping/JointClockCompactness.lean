@@ -1,4 +1,8 @@
-import Mathlib.MeasureTheory.Measure.Prokhorov
+module
+
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+
+@[expose] public section
 
 /-!
 # Compactness of joint path and clock laws

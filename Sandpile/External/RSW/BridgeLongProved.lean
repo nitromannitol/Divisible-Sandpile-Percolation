@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.BottomBridgeGluing
-import Sandpile.External.RSW.BridgeLongReduction
-import Sandpile.External.RSW.TwoBridgeInputs
-import Sandpile.External.RSW.BaseScaleArithmetic
+module
+
+public import Sandpile.External.RSW.BottomBridgeGluing
+public import Sandpile.External.RSW.BridgeLongReduction
+public import Sandpile.External.RSW.TwoBridgeInputs
+public import Sandpile.External.RSW.BaseScaleArithmetic
+
+@[expose] public section
 
 /-!
 # Bridge-to-long-crossing estimate

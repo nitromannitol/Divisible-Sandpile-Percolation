@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.KSTStripConfinement
-import Sandpile.External.RSW.VerticalStripSubpath
+module
+
+public import Sandpile.External.RSW.KSTStripConfinement
+public import Sandpile.External.RSW.VerticalStripSubpath
+
+@[expose] public section
 
 /-!
 # Strip crossings between unordered walls
@@ -76,7 +80,6 @@ theorem exists_strip_subpath_outside_wall_endpoints {Q : Finset (Site 2)}
   refine ⟨u, v, q, hsub, hqpath, hu, hv, hstrip, ?_⟩
   exact strip_subpath_outside_wall_endpoints p q first second hk hpath hsub hfirst hsecond
     hstrip hu hv hfirstDisjoint hsecondDisjoint hbad
-
 
 /-- An exceptional strip subpath stays on the same side of both walls at its endpoints. -/
 theorem strip_subpath_endpoints_outside_walls {M N : ℕ}

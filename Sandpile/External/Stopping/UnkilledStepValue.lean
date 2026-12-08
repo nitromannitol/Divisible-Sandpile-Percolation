@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.KilledStepHorizon
-import Sandpile.External.Stopping.StoppingValueLowerLimit
+module
+
+public import Sandpile.External.Stopping.KilledStepHorizon
+public import Sandpile.External.Stopping.StoppingValueLowerLimit
+
+@[expose] public section
 
 /-!
 # Unkilled step-walk stopping values

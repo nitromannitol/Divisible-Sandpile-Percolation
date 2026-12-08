@@ -1,7 +1,11 @@
-import LatticeProb.Prob.MomentInequalities.WeightedConc
-import Sandpile.Support.Norms
-import Sandpile.Support.FiniteCoord
-import LatticeProb.Prob.MomentInequalities.EfronSteinCountable
+module
+
+public import LatticeProb.Prob.MomentInequalities.WeightedConc
+public import Sandpile.Support.Norms
+public import Sandpile.Support.FiniteCoord
+public import LatticeProb.Prob.MomentInequalities.EfronSteinCountable
+
+@[expose] public section
 
 /-!
 # Weighted Concentration and Coordinate Splicing

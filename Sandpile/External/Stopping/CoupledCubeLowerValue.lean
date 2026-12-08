@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CoupledKilledStepLowerValue
-import Sandpile.External.Stopping.TruncatedDiffusiveExitLimit
+module
+
+public import Sandpile.External.Stopping.CoupledKilledStepLowerValue
+public import Sandpile.External.Stopping.TruncatedDiffusiveExitLimit
+
+@[expose] public section
 
 /-!
 # Lower cube-stopping bounds for coupled walks

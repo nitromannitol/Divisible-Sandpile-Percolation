@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.FloorTimeLimits
+module
+
+public import Sandpile.External.Stopping.FloorTimeLimits
+
+@[expose] public section
 
 /-!
 # Diffusive floor times for varying horizons

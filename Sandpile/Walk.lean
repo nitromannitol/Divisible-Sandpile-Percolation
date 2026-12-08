@@ -1,5 +1,9 @@
-import Sandpile.Basic
-import LatticeProb.Walk.GreenAndPotential.LatticeGreen
+module
+
+public import Sandpile.Basic
+public import LatticeProb.Walk.GreenAndPotential.LatticeGreen
+
+@[expose] public section
 
 /-!
 # Simple random walk, its kernels, and the optimal-stopping vocabulary

@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.BoundedRoundedReward
-import Sandpile.External.Stopping.DiffusiveWalkStopping
-import Sandpile.Support.KillRep
+module
+
+public import Sandpile.External.Stopping.BoundedRoundedReward
+public import Sandpile.External.Stopping.DiffusiveWalkStopping
+public import Sandpile.Support.KillRep
+
+@[expose] public section
 
 /-!
 # Killed stopping values for the diffusive step walk

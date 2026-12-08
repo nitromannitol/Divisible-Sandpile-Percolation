@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.RefinedLatticeWalk
+module
+
+public import Sandpile.External.RSW.RefinedLatticeWalk
+
+@[expose] public section
 
 /-!
 # Intersections of refined lattice walks

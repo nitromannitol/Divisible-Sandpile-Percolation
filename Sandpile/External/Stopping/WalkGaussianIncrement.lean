@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkInterpolatedIncrement
+module
+
+public import Sandpile.External.Stopping.WalkInterpolatedIncrement
+
+@[expose] public section
 
 /-!
 # Gaussian increments of the interpolated walk

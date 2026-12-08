@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CubeInterpolationConstraint
+module
+
+public import Sandpile.External.Stopping.CubeInterpolationConstraint
+
+@[expose] public section
 
 /-!
 # Cube constraints for weak limits of walk-clock laws

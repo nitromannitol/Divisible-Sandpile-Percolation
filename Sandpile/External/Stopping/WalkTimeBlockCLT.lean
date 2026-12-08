@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkScaledBlockCLT
-import Sandpile.External.Stopping.FloorTimeLimits
+module
+
+public import Sandpile.External.Stopping.WalkScaledBlockCLT
+public import Sandpile.External.Stopping.FloorTimeLimits
+
+@[expose] public section
 
 /-!
 # Joint limits of walk increments on time intervals

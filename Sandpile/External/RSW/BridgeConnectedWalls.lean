@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.ConnectedCorridorWalls
-import Sandpile.External.RSW.BoundaryExtension
+module
+
+public import Sandpile.External.RSW.ConnectedCorridorWalls
+public import Sandpile.External.RSW.BoundaryExtension
+
+@[expose] public section
 
 /-!
 # A bridge joining attached walls

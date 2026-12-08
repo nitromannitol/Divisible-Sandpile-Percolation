@@ -1,5 +1,9 @@
-import Sandpile.External.BerryEsseen
-import Sandpile.External.MVBE.MvbeWhitening
+module
+
+public import Sandpile.External.BerryEsseen
+public import Sandpile.External.MVBE.MvbeWhitening
+
+@[expose] public section
 
 /-!
 # The standardized Berry–Esseen statement

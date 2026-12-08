@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ShiftedPlanarRSWReduction
+module
+
+public import Sandpile.External.RSW.ShiftedPlanarRSWReduction
+
+@[expose] public section
 
 /-!
 # Dual bridge obstruction for arms

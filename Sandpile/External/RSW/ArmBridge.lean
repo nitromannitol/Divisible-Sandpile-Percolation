@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.QuasiCrossing
+module
+
+public import Sandpile.External.RSW.QuasiCrossing
+
+@[expose] public section
 
 /-!
 # Arm and bridge events

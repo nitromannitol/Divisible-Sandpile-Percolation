@@ -1,5 +1,9 @@
-import Sandpile.Support.LSSDependence
-import Sandpile.Support.LSSPercolation
+module
+
+public import Sandpile.Support.LSSDependence
+public import Sandpile.Support.LSSPercolation
+
+@[expose] public section
 
 /-!
 # Percolation of dense finite-range dependent fields

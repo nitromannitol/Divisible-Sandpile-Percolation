@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.AlphaBottomBridgeGluing
-import Sandpile.External.RSW.AlphaSideBridgeGluing
-import Sandpile.External.RSW.Homeomorphisms
+module
+
+public import Sandpile.External.RSW.AlphaBottomBridgeGluing
+public import Sandpile.External.RSW.AlphaSideBridgeGluing
+public import Sandpile.External.RSW.Homeomorphisms
+
+@[expose] public section
 
 /-!
 # Long crossings from narrow bridges

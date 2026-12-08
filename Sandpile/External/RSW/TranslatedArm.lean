@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ArmToPath
+module
+
+public import Sandpile.External.RSW.ArmToPath
+
+@[expose] public section
 
 /-!
 # Translated arms inside a KST path rectangle

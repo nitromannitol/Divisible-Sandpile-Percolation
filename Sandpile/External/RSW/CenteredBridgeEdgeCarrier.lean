@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CenteredBridgeDecomposition
-import Sandpile.External.RSW.EdgeCarrier
+module
+
+public import Sandpile.External.RSW.CenteredBridgeDecomposition
+public import Sandpile.External.RSW.EdgeCarrier
+
+@[expose] public section
 
 /-!
 # Centered bridges on lattice edges

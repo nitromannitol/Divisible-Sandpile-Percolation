@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.ArmBridge
-import Sandpile.External.RSW.EdgeCarrier
-import Sandpile.External.RSW.QuasiCascadeCover
+module
+
+public import Sandpile.External.RSW.ArmBridge
+public import Sandpile.External.RSW.EdgeCarrier
+public import Sandpile.External.RSW.QuasiCascadeCover
+
+@[expose] public section
 
 /-!
 # KST events on lattice edges

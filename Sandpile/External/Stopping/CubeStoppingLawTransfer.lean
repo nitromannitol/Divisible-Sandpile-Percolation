@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.StoppingLawTransfer
-import Sandpile.External.Stopping.CubeClockConstraint
+module
+
+public import Sandpile.External.Stopping.StoppingLawTransfer
+public import Sandpile.External.Stopping.CubeClockConstraint
+
+@[expose] public section
 
 /-!
 # Cube-clipped stopping rewards and path laws

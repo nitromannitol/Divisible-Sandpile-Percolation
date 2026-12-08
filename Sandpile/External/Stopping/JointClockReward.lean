@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkClockStoppingLimit
-import Sandpile.External.Stopping.RandomizedRightFiltrationValue
+module
+
+public import Sandpile.External.Stopping.WalkClockStoppingLimit
+public import Sandpile.External.Stopping.RandomizedRightFiltrationValue
+
+@[expose] public section
 
 /-!
 # Rewards of represented path-clock laws

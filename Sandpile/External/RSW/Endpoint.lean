@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.CascadeBound
+module
+
+public import Sandpile.External.RSW.CascadeBound
+
+@[expose] public section
 
 /-!
 # Positivity in the quasi-crossing induction

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.RefinedWalkIntersection
-import Sandpile.External.RSW.DualLaw
+module
+
+public import Sandpile.External.RSW.RefinedWalkIntersection
+public import Sandpile.External.RSW.DualLaw
+
+@[expose] public section
 
 /-!
 # Refined midpoints and dual edges

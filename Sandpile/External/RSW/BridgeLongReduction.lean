@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.SmallOverlapGluing
-import Sandpile.External.RSW.CornerBridge
-import Sandpile.External.RSW.Homeomorphisms
+module
+
+public import Sandpile.External.RSW.SmallOverlapGluing
+public import Sandpile.External.RSW.CornerBridge
+public import Sandpile.External.RSW.Homeomorphisms
+
+@[expose] public section
 
 /-!
 # Reducing long crossings to bottom-bridge gluing

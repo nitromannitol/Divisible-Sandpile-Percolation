@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredKSTCrossingPath
-import Sandpile.External.RSW.LastEntryFirstExit
+module
+
+public import Sandpile.External.RSW.WiredKSTCrossingPath
+public import Sandpile.External.RSW.LastEntryFirstExit
+
+@[expose] public section
 
 /-!
 # Cutting a wired dual crossing at its boundary

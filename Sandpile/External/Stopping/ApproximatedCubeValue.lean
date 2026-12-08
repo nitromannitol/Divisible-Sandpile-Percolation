@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.ApproximatedClockValue
-import Sandpile.External.Stopping.AECubeClockConstraint
+module
+
+public import Sandpile.External.Stopping.ApproximatedClockValue
+public import Sandpile.External.Stopping.AECubeClockConstraint
+
+@[expose] public section
 
 /-!
 # Cube stopping values and approximating clocks

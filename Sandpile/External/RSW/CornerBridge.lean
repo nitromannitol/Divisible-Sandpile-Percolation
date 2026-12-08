@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CornerIntersection
-import Sandpile.External.RSW.BridgePieceSymmetry
+module
+
+public import Sandpile.External.RSW.CornerIntersection
+public import Sandpile.External.RSW.BridgePieceSymmetry
+
+@[expose] public section
 
 /-!
 # Joining corner connections

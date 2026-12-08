@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.BaseScaleReduction
+module
+
+public import Sandpile.External.RSW.BaseScaleReduction
+
+@[expose] public section
 
 /-!
 # Integer offsets at geometric scales

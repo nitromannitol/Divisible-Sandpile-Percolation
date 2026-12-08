@@ -1,4 +1,8 @@
-import Sandpile.Support.Dgt4ABandShape
+module
+
+public import Sandpile.Support.Dgt4ABandShape
+
+@[expose] public section
 
 /-!
 # The `k`th Band Component
@@ -90,7 +94,6 @@ lemma bandComponentCDF_eq_one_of_ge (hθ : 0 < θ) (hm : 0 < m) (hl1 : l1 < 1) (
     rw [le_div_iff₀ hw, bandWidth]
     nlinarith
   rw [bandComponentCDF, bandShape_eq_one_of_one_le hθ hm this]
-
 
 /-- The band CDF is nonnegative, inherited from `bandShape_nonneg`. -/
 lemma bandComponentCDF_nonneg (hθ : 0 ≤ θ) (s : ℝ) : 0 ≤ bandComponentCDF l1 a θ m s :=

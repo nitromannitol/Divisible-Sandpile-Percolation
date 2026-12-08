@@ -1,5 +1,9 @@
-import Sandpile.Support.D4MembraneScalarSpectralReduction
-import Sandpile.Support.D4HeatSpectralIdentity
+module
+
+public import Sandpile.Support.D4MembraneScalarSpectralReduction
+public import Sandpile.Support.D4HeatSpectralIdentity
+
+@[expose] public section
 
 /-!
 # Scalar four-dimensional membrane scaling

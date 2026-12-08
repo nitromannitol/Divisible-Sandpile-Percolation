@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.RefinedLatticeWalk
+module
+
+public import Sandpile.External.RSW.RefinedLatticeWalk
+
+@[expose] public section
 
 /-!
 # Bounds for refined lattice walks

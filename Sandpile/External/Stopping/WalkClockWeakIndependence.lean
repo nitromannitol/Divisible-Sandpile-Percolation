@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkSeparatedClockIndependence
-import Sandpile.External.Stopping.IndependentObservationsLimit
-import Sandpile.External.Stopping.FutureIndependentLimits
+module
+
+public import Sandpile.External.Stopping.WalkSeparatedClockIndependence
+public import Sandpile.External.Stopping.IndependentObservationsLimit
+public import Sandpile.External.Stopping.FutureIndependentLimits
+
+@[expose] public section
 
 /-!
 # Weak limits of walk clocks

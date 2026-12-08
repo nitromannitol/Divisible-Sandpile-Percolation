@@ -1,7 +1,11 @@
-import Sandpile.Support.D4DoubleHeatCentered
-import Sandpile.Support.D4MeshDistance
-import Sandpile.Support.D4LogKernel
-import Sandpile.Support.TightKernel
+module
+
+public import Sandpile.Support.D4DoubleHeatCentered
+public import Sandpile.Support.D4MeshDistance
+public import Sandpile.Support.D4LogKernel
+public import Sandpile.Support.TightKernel
+
+@[expose] public section
 
 /-!
 # Logarithmic control of the doubled heat kernel on a mesh

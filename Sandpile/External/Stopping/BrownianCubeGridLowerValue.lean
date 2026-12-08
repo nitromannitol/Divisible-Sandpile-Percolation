@@ -1,7 +1,11 @@
-import Sandpile.External.Stopping.WalkCubeGridLowerValue
-import Sandpile.External.Stopping.KilledWalkCouplingWithPaths
-import Sandpile.External.Stopping.CubeClockPathLaw
-import Sandpile.External.Stopping.CompletedCubeStartContinuity
+module
+
+public import Sandpile.External.Stopping.WalkCubeGridLowerValue
+public import Sandpile.External.Stopping.KilledWalkCouplingWithPaths
+public import Sandpile.External.Stopping.CubeClockPathLaw
+public import Sandpile.External.Stopping.CompletedCubeStartContinuity
+
+@[expose] public section
 
 /-!
 # Brownian lower bounds for cube-killed grid values

@@ -1,7 +1,11 @@
-import Sandpile.Support.ExplHeatDom
-import Sandpile.Support.ExplBrownianDensity
-import Sandpile.Support.ExplBrownianSemigroup
-import Sandpile.Support.ExplOptionalUniform
+module
+
+public import Sandpile.Support.ExplHeatDom
+public import Sandpile.Support.ExplBrownianDensity
+public import Sandpile.Support.ExplBrownianSemigroup
+public import Sandpile.Support.ExplOptionalUniform
+
+@[expose] public section
 
 /-!
 # Backward heat increments along Brownian motion
@@ -141,6 +145,5 @@ theorem gaussianPotential_stopped_increment_integral {ΩW ΩB : Type*}
       filter_upwards [hB.start] with b hb
       simp [M, hb]
     _ = Z (t + δ) x ω - Z t x ω := by simp
-
 
 end Sandpile.Support

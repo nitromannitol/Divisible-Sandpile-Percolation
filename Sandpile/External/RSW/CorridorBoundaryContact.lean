@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.CorridorWallSeparation
-import Sandpile.External.RSW.HorizontalWalk
-import Sandpile.External.RSW.QuasiCrossing
-import Sandpile.External.RSW.VerticalStripSubpath
+module
+
+public import Sandpile.External.RSW.CorridorWallSeparation
+public import Sandpile.External.RSW.HorizontalWalk
+public import Sandpile.External.RSW.QuasiCrossing
+public import Sandpile.External.RSW.VerticalStripSubpath
+
+@[expose] public section
 
 /-!
 # Boundary contacts between corridor walls

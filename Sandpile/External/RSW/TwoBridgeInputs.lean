@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.BridgeInputsReduction
-import Sandpile.External.RSW.NormalizedDualLaw
+module
+
+public import Sandpile.External.RSW.BridgeInputsReduction
+public import Sandpile.External.RSW.NormalizedDualLaw
+
+@[expose] public section
 
 /-!
 # Reduction to two bridge estimates

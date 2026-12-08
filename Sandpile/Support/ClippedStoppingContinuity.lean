@@ -1,6 +1,10 @@
-import Sandpile.Support.ClippedRewardEnvelope
-import Sandpile.Support.StoppingValueStability
-import Sandpile.Support.StopMeasurable
+module
+
+public import Sandpile.Support.ClippedRewardEnvelope
+public import Sandpile.Support.StoppingValueStability
+public import Sandpile.Support.StopMeasurable
+
+@[expose] public section
 
 /-!
 # Continuity of clipped stopping values

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.MatrixMeasure
-import Mathlib.Probability.Distributions.Bernoulli
+module
+
+public import Sandpile.External.RSW.MatrixMeasure
+public import Mathlib.Probability.Distributions.Bernoulli
+
+@[expose] public section
 
 /-!
 # Crossing inequalities for finite random matrices

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CompletedCubeStartContinuity
-import Sandpile.External.Stopping.ValueHorizonContinuity
+module
+
+public import Sandpile.External.Stopping.CompletedCubeStartContinuity
+public import Sandpile.External.Stopping.ValueHorizonContinuity
+
+@[expose] public section
 
 /-!
 # Joint continuity of completed cube stopping values

@@ -1,5 +1,9 @@
-import Sandpile.Support.D4BlockCrossing
-import Sandpile.Support.RectangleTranspose
+module
+
+public import Sandpile.Support.D4BlockCrossing
+public import Sandpile.Support.RectangleTranspose
+
+@[expose] public section
 
 /-!
 # The deterministic good-block event in dimension four
@@ -14,7 +18,6 @@ reflection of the coordinate plane in the diagonal through the block corner.
 
 noncomputable section
 namespace Sandpile
-
 
 /-- Reflection of the coordinate plane in the diagonal through `x`. -/
 def swapPlaneAbout (x : Site 4) (y : Site 4) : Site 4 :=
@@ -40,7 +43,6 @@ lemma swapPlaneAbout_planeTranslate (x : Site 4) (v : Site 2) :
   · show planeTranslate x v 3 = planeTranslate x ![v 1, v 0] 3
     rw [planeTranslate_apply_three, planeTranslate_apply_three]
 
-
 /-- The bottom-top crossing clause of the good-block event for the square of
 side `2r`, from the absence of a `∗`-connected top-bottom crossing of the low
 set of the diagonally reflected field. -/
@@ -64,7 +66,6 @@ lemma le_verticalCrossingValue_square_of_not_star (r : ℕ) (Fld : Site 4 → �
   rw [verticalCrossingValue, hfun]
   exact hkey
 
-
 /-- The bottom-top crossing clause of the good-block event for the tall
 rectangle of aspect two. -/
 lemma le_verticalCrossingValue_tall_of_not_star (r : ℕ) (Fld : Site 4 → ℝ) (level : ℝ)
@@ -86,7 +87,6 @@ lemma le_verticalCrossingValue_tall_of_not_star (r : ℕ) (Fld : Site 4 → ℝ)
     rfl
   rw [verticalCrossingValue, hfun]
   exact hkey
-
 
 /-- The good-block event of the coarse site `z` for the field `u ↦ Fld(Πu)`,
 from the absence of the four blocking `∗`-crossings of the low set. -/

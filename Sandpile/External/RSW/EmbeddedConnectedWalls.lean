@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.EmbeddedCrossingIntersection
-import Sandpile.External.RSW.ConnectedCorridorWalls
+module
+
+public import Sandpile.External.RSW.EmbeddedCrossingIntersection
+public import Sandpile.External.RSW.ConnectedCorridorWalls
+
+@[expose] public section
 
 /-!
 # Intersecting vertical walls in a rectangle

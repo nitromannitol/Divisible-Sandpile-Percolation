@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.Association
-import Sandpile.External.RSW.Homeomorphisms
-import Sandpile.Support.RectangleMonotonicity
+module
+
+public import Sandpile.External.RSW.Association
+public import Sandpile.External.RSW.Homeomorphisms
+public import Sandpile.Support.RectangleMonotonicity
+
+@[expose] public section
 
 /-!
 # Uniform crossing bounds on bounded scales

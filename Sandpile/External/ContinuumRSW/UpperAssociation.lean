@@ -1,6 +1,10 @@
-import Sandpile.External.ContinuumRSW.CompactUpper
-import Sandpile.Support.CrossFKG
-import Mathlib.MeasureTheory.Measure.RegularityCompacts
+module
+
+public import Sandpile.External.ContinuumRSW.CompactUpper
+public import Sandpile.Support.CrossFKG
+public import Mathlib.MeasureTheory.Measure.RegularityCompacts
+
+@[expose] public section
 
 /-!
 # Association of compact upper events

@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.BoundaryExtension
+module
+
+public import Sandpile.External.RSW.BoundaryExtension
+
+@[expose] public section
 
 /-!
 # Boundary arcs with ordered endpoints

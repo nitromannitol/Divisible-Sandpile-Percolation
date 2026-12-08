@@ -1,5 +1,9 @@
-import Sandpile.Support.StoppingDyadicBounded
-import Sandpile.Support.StoppedProcessConvergence
+module
+
+public import Sandpile.Support.StoppingDyadicBounded
+public import Sandpile.Support.StoppedProcessConvergence
+
+@[expose] public section
 
 /-!
 # Extending stopped expectation bounds

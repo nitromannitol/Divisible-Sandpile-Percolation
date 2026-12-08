@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualLaw
-import Sandpile.External.RSW.BondCrossingMeasurable
+module
+
+public import Sandpile.External.RSW.DualLaw
+public import Sandpile.External.RSW.BondCrossingMeasurable
+
+@[expose] public section
 
 /-!
 # Dual crossing probabilities

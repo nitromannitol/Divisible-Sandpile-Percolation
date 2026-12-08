@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StepWalkFiltration
+module
+
+public import Sandpile.External.Stopping.StepWalkFiltration
+
+@[expose] public section
 
 /-!
 # Small increments of the diffusive step walk

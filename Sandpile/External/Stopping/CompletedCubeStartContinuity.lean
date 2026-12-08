@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.CompletedCubeValueIntrinsic
-import Sandpile.External.Stopping.AECubeStoppingValue
-import Sandpile.Support.D23CubeValueRegularity
+module
+
+public import Sandpile.External.Stopping.CompletedCubeValueIntrinsic
+public import Sandpile.External.Stopping.AECubeStoppingValue
+public import Sandpile.Support.D23CubeValueRegularity
+
+@[expose] public section
 
 /-!
 # Continuity of completed cube stopping values

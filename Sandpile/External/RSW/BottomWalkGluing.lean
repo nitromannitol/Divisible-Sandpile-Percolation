@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.BottomAlternation
-import Sandpile.External.RSW.BondWalk
-import Sandpile.External.RSW.CenteredGeometry
+module
+
+public import Sandpile.External.RSW.BottomAlternation
+public import Sandpile.External.RSW.BondWalk
+public import Sandpile.External.RSW.CenteredGeometry
+
+@[expose] public section
 
 /-!
 # Gluing bottom-to-bottom walks

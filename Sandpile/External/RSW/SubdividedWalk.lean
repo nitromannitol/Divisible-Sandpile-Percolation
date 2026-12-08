@@ -1,4 +1,8 @@
-import Mathlib.Combinatorics.SimpleGraph.Walk.Operations
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Operations
+
+@[expose] public section
 
 /-!
 # Subdividing graph walks

@@ -1,8 +1,12 @@
-import Sandpile.External.Stopping.KilledStoppingValueLowerLimit
-import Sandpile.External.Stopping.CoupledStepLowerValue
-import Sandpile.External.Stopping.NaturalStoppingComposition
-import Sandpile.External.Stopping.UnkilledStepValue
-import Sandpile.External.Stopping.CubeClockConstraint
+module
+
+public import Sandpile.External.Stopping.KilledStoppingValueLowerLimit
+public import Sandpile.External.Stopping.CoupledStepLowerValue
+public import Sandpile.External.Stopping.NaturalStoppingComposition
+public import Sandpile.External.Stopping.UnkilledStepValue
+public import Sandpile.External.Stopping.CubeClockConstraint
+
+@[expose] public section
 
 /-!
 # Lower killed-value bounds for coupled step walks

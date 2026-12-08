@@ -1,6 +1,10 @@
-import Sandpile.External.RellichKondrachovNegSobolevProved
-import Sandpile.Support.Dgt4LinearizationL2
-import Sandpile.Support.LatticePairingSobolevMeasurable
+module
+
+public import Sandpile.External.RellichKondrachovNegSobolevProved
+public import Sandpile.Support.Dgt4LinearizationL2
+public import Sandpile.Support.LatticePairingSobolevMeasurable
+
+@[expose] public section
 
 /-!
 # Square-integrable linearization from survival

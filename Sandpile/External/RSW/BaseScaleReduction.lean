@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.AspectReduction
-import Sandpile.External.RSW.FiniteScales
-import Sandpile.External.RSW.HomeomorphismProduct
-import Sandpile.External.RSW.ScaledInterpolation
+module
+
+public import Sandpile.External.RSW.AspectReduction
+public import Sandpile.External.RSW.FiniteScales
+public import Sandpile.External.RSW.HomeomorphismProduct
+public import Sandpile.External.RSW.ScaledInterpolation
+
+@[expose] public section
 
 /-!
 # Reduction to large geometric scales

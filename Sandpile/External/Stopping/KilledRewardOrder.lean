@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.LatticeHorizonComparison
+module
+
+public import Sandpile.External.Stopping.LatticeHorizonComparison
+
+@[expose] public section
 
 /-!
 # Order bounds for killed stopping values

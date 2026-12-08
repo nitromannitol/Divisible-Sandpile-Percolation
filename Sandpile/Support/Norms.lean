@@ -1,5 +1,9 @@
-import Sandpile.Law
-import LatticeProb.Prob.MomentInequalities.WeightedConc
+module
+
+public import Sandpile.Law
+public import LatticeProb.Prob.MomentInequalities.WeightedConc
+
+@[expose] public section
 
 /-!
 # Norms for the one-site resampling concentration lemma

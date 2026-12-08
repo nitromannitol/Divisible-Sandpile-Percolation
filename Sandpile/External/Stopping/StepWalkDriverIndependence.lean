@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkIndependentBlocks
-import Sandpile.External.Stopping.StepWalk
+module
+
+public import Sandpile.External.Stopping.WalkIndependentBlocks
+public import Sandpile.External.Stopping.StepWalk
+
+@[expose] public section
 
 /-!
 # Independent increments of the step walk

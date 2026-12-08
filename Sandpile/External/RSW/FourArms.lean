@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.TranslatedArm
-import Sandpile.External.RSW.BaseScaleArithmetic
+module
+
+public import Sandpile.External.RSW.TranslatedArm
+public import Sandpile.External.RSW.BaseScaleArithmetic
+
+@[expose] public section
 
 /-!
 # Four-arm events

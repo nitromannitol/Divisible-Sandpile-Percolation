@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkBrownianVaryingLower
-import Sandpile.External.Stopping.RewardCutoffConvergence
-import Sandpile.External.Stopping.KilledRewardOrder
+module
+
+public import Sandpile.External.Stopping.WalkBrownianVaryingLower
+public import Sandpile.External.Stopping.RewardCutoffConvergence
+public import Sandpile.External.Stopping.KilledRewardOrder
+
+@[expose] public section
 
 /-!
 # Brownian lower bound for bounded rewards

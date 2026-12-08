@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.TranslatedCubeConstraint
-import Sandpile.External.Stopping.CubeInterpolationConstraint
+module
+
+public import Sandpile.External.Stopping.TranslatedCubeConstraint
+public import Sandpile.External.Stopping.CubeInterpolationConstraint
+
+@[expose] public section
 
 /-!
 # Translated cube constraints for killed walks

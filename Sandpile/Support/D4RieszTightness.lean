@@ -1,6 +1,10 @@
-import Sandpile.Support.D4RieszEnergy
-import Sandpile.Support.D4OmegaField
-import Sandpile.Support.D4EnergyTightness
+module
+
+public import Sandpile.Support.D4RieszEnergy
+public import Sandpile.Support.D4OmegaField
+public import Sandpile.Support.D4EnergyTightness
+
+@[expose] public section
 
 /-!
 # Tightness from the centered embedding covariance

@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.WiredArmDual
-import Sandpile.External.RSW.SiteBondCrossing
-import Sandpile.Support.WalkRay
+module
+
+public import Sandpile.External.RSW.WiredArmDual
+public import Sandpile.External.RSW.SiteBondCrossing
+public import Sandpile.Support.WalkRay
+
+@[expose] public section
 
 /-!
 # Interior dual bonds of the wired arm configuration

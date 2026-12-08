@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkScalarCLT
-import LatticeProb.Prob.MomentInequalities.Blocks
+module
+
+public import Sandpile.External.Stopping.WalkScalarCLT
+public import LatticeProb.Prob.MomentInequalities.Blocks
+
+@[expose] public section
 
 /-!
 # Central limit theorem for walk increment blocks

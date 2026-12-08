@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.RightFiltrationReward
+module
+
+public import Sandpile.External.Stopping.RightFiltrationReward
+
+@[expose] public section
 
 /-!
 # Stopping values for right-continuation filtrations

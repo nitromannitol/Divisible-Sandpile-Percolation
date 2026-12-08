@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.AlphaBridgeLong
-import Sandpile.External.RSW.CenteredBridgeEdgeCarrier
-import Sandpile.External.RSW.EdgeCarrierExtension
-import Sandpile.External.RSW.DualReflectionLaw
+module
+
+public import Sandpile.External.RSW.AlphaBridgeLong
+public import Sandpile.External.RSW.CenteredBridgeEdgeCarrier
+public import Sandpile.External.RSW.EdgeCarrierExtension
+public import Sandpile.External.RSW.DualReflectionLaw
+
+@[expose] public section
 
 /-!
 # Long crossings for the dual bond law

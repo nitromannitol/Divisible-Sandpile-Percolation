@@ -1,5 +1,9 @@
-import Sandpile.External.ContinuumBesovTightness
-import LatticeProb.Prob.TotalVariationAndPhaseConvergence.NegSobolevTightness
+module
+
+public import Sandpile.External.ContinuumBesovTightness
+public import LatticeProb.Prob.TotalVariationAndPhaseConvergence.NegSobolevTightness
+
+@[expose] public section
 
 /-!
 # The Furlan-Mourrat Besov tightness criterion, proved

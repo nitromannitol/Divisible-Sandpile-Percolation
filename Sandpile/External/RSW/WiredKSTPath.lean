@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.WiredConnection
-import Sandpile.External.RSW.QuasiCrossing
-import Sandpile.External.RSW.BondWalk
-import Sandpile.External.RSW.FirstRectangleExit
+module
+
+public import Sandpile.External.RSW.WiredConnection
+public import Sandpile.External.RSW.QuasiCrossing
+public import Sandpile.External.RSW.BondWalk
+public import Sandpile.External.RSW.FirstRectangleExit
+
+@[expose] public section
 
 /-!
 # Scale paths from wired boundary crossings

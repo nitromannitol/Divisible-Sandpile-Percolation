@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.HorizonRewardModulus
+module
+
+public import Sandpile.External.Stopping.HorizonRewardModulus
+
+@[expose] public section
 
 /-!
 # Uniform reward control for nearby starts and horizons

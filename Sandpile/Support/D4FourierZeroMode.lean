@@ -1,5 +1,9 @@
-import LatticeProb.Analysis.Sobolev.HeatEnergy
-import LatticeProb.Analysis.Sobolev.FourierCharPhase
+module
+
+public import LatticeProb.Analysis.Sobolev.HeatEnergy
+public import LatticeProb.Analysis.Sobolev.FourierCharPhase
+
+@[expose] public section
 
 /-!
 # Fourier cancellation at zero frequency

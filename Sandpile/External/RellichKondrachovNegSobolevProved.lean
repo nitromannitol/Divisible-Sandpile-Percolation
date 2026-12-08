@@ -1,7 +1,11 @@
-import Sandpile.External.RellichKondrachovNegSobolev
-import Sandpile.External.ContinuumBesovTightnessProved
-import Sandpile.Frozen.DGT4LinearizationFromSurvival
-import LatticeProb.Analysis.Sobolev.RellichConvolvedCompact
+module
+
+public import Sandpile.External.RellichKondrachovNegSobolev
+public import Sandpile.External.ContinuumBesovTightnessProved
+public import Sandpile.Frozen.DGT4LinearizationFromSurvival
+public import LatticeProb.Analysis.Sobolev.RellichConvolvedCompact
+
+@[expose] public section
 
 /-!
 # The Rellich-Kondrachov embedding, proved

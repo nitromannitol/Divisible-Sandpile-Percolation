@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.AspectGluing
-import Sandpile.External.RSW.Homeomorphisms
-import Sandpile.External.RSW.BridgeBound
+module
+
+public import Sandpile.External.RSW.AspectGluing
+public import Sandpile.External.RSW.Homeomorphisms
+public import Sandpile.External.RSW.BridgeBound
+
+@[expose] public section
 
 /-!
 # Long crossings from bridges

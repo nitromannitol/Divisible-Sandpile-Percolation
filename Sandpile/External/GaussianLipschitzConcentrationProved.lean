@@ -1,5 +1,9 @@
-import Sandpile.External.GaussianLipschitzConcentration
-import Sandpile.Support.GaussianConcentrationInfinite
+module
+
+public import Sandpile.External.GaussianLipschitzConcentration
+public import Sandpile.Support.GaussianConcentrationInfinite
+
+@[expose] public section
 
 /-!
 # Gaussian concentration for a Lipschitz functional is proved

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ClockHorizonWeakLimit
+module
+
+public import Sandpile.External.Stopping.ClockHorizonWeakLimit
+
+@[expose] public section
 
 /-!
 # Normalized lattice stopping clocks

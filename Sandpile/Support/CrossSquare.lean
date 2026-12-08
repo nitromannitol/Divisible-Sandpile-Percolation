@@ -1,5 +1,9 @@
-import Sandpile.Support.CrossBlockField
-import Sandpile.Support.CrossPath
+module
+
+public import Sandpile.Support.CrossBlockField
+public import Sandpile.Support.CrossPath
+
+@[expose] public section
 
 /-!
 # Squares of the exploration and the cells they carry
@@ -147,7 +151,6 @@ theorem sqAdj_segPt {p p' : Space 2} (h : sqAdj (sqOf p) (sqOf p')) (t : ℝ)
     omega
   rw [abs_le]
   constructor <;> omega
-
 
 /-- The squares that can meet the rectangle with corners `a` and `b`. -/
 noncomputable def rectSq (a b : Fin 2 → ℝ) : Finset (Sandpile.Site 2) :=

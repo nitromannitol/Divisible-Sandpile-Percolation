@@ -1,4 +1,8 @@
-import Sandpile.Support.LinSurvivalGradient
+module
+
+public import Sandpile.Support.LinSurvivalGradient
+
+@[expose] public section
 
 /-!
 # Measurability and integrability of the visit-weighted survival time sum
@@ -37,7 +41,6 @@ theorem abs_timesum_le_card (σ : Site d → ℝ) (n : ℕ) (t : Finset ℕ) (z 
   refine le_trans (Finset.sum_le_sum fun i hi => abs_visit_survivalInd_le_one σ n i z X) ?_
   rw [Finset.sum_const, nsmul_eq_mul, mul_one]
 
-
 /-- The path integral of the visit-weighted survival time sum is bounded by the
 cardinality of the time set. -/
 theorem abs_integral_timesum_le_card [NeZero d] (σ : Site d → ℝ) (n : ℕ) (t : Finset ℕ) (z : Site d)
@@ -62,15 +65,12 @@ theorem integrable_integral_timesum [NeZero d] (μ : Measure (Site d → ℝ)) [
   · rw [Real.norm_eq_abs]
     exact abs_integral_timesum_le_card σ n t z x
 
-
-
 /-- Measurability of the path integral of the visit-weighted survival time sum. -/
 theorem measurable_integral_timesum [NeZero d] (μ : Measure (Site d → ℝ))
     [IsProbabilityMeasure μ] (n : ℕ) (t : Finset ℕ) (z : Site d) (x : Site d) :
     Measurable fun σ => ∫ X, ∑ i ∈ t, (if X i = z then (1 : ℝ) else 0) * survivalInd σ n i X
       ∂(walkLaw d x) :=
   (measurable_uncurry_timesum n t z).stronglyMeasurable.integral_prod_left.measurable
-
 
 /-- The path integral of the visit-weighted survival time sum is in `L²`. -/
 theorem memLp_integral_timesum [NeZero d] (μ : Measure (Site d → ℝ)) [IsProbabilityMeasure μ]
@@ -88,6 +88,5 @@ theorem memLp_const_mul_integral_timesum [NeZero d] (μ : Measure (Site d → �
     MemLp (fun σ => c * ∫ X, ∑ i ∈ t, (if X i = z then (1 : ℝ) else 0) * survivalInd σ n i X
       ∂(walkLaw d x)) 2 μ :=
   (memLp_integral_timesum μ n t z x).const_mul c
-
 
 end Sandpile

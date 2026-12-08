@@ -1,5 +1,9 @@
-import Sandpile.Support.LinReturn
-import LatticeProb.Prob.MomentInequalities.EfronSteinInequality
+module
+
+public import Sandpile.Support.LinReturn
+public import LatticeProb.Prob.MomentInequalities.EfronSteinInequality
+
+@[expose] public section
 
 /-!
 # Covariance of the survival indicators at two times
@@ -76,7 +80,6 @@ theorem integral_indNoRetEver [NeZero d] :
     (measurable_const.indicator measurableSet_noRetEver)
   rw [← h, ← integral_survInd (d := d) 0]
   exact integral_congr_ae (Filter.Eventually.of_forall fun X => (survInd_zero X).symm)
-
 
 section Indep
 variable {d : ℕ}

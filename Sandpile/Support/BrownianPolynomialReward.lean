@@ -1,5 +1,9 @@
-import Sandpile.Support.BrownianPathMoments
-import Sandpile.Support.BrownianAugmentedStopping
+module
+
+public import Sandpile.Support.BrownianPathMoments
+public import Sandpile.Support.BrownianAugmentedStopping
+
+@[expose] public section
 
 /-!
 # Polynomial Brownian stopping rewards

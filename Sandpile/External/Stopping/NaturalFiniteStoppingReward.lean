@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.ObservedFiniteStoppingReward
-import Sandpile.External.Stopping.RationalHistory
+module
+
+public import Sandpile.External.Stopping.ObservedFiniteStoppingReward
+public import Sandpile.External.Stopping.RationalHistory
+
+@[expose] public section
 
 /-!
 # Finite stopping rewards for convergent natural filtrations

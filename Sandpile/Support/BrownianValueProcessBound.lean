@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianValueGrowth
-import Sandpile.Support.BrownianValueProcess
-import Sandpile.Support.StopMeasurable
+module
+
+public import Sandpile.Support.BrownianValueGrowth
+public import Sandpile.Support.BrownianValueProcess
+public import Sandpile.Support.StopMeasurable
+
+@[expose] public section
 
 /-!
 # Integrable bounds for the Brownian value process

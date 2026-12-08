@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.VerticalOrderIntersection
-import Sandpile.External.RSW.StripWallIntersection
+module
+
+public import Sandpile.External.RSW.VerticalOrderIntersection
+public import Sandpile.External.RSW.StripWallIntersection
+
+@[expose] public section
 
 /-!
 # Endpoint order between strip walls

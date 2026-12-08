@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkClockCompactness
-import Mathlib.MeasureTheory.Measure.DiracProba
+module
+
+public import Sandpile.External.Stopping.WalkClockCompactness
+public import Mathlib.MeasureTheory.Measure.DiracProba
+
+@[expose] public section
 
 /-!
 # Jointly continuous rewards under weak convergence

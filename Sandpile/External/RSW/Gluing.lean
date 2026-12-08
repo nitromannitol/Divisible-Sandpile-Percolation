@@ -1,4 +1,8 @@
-import Sandpile.Support.BlockSubwalk
+module
+
+public import Sandpile.Support.BlockSubwalk
+
+@[expose] public section
 
 /-!
 # Gluing walks through a connecting walk

@@ -1,5 +1,9 @@
-import Sandpile.External.NormalComparison
-import LatticeProb.Prob.GaussianComparisonInequalities.NormalComparisonExists
+module
+
+public import Sandpile.External.NormalComparison
+public import LatticeProb.Prob.GaussianComparisonInequalities.NormalComparisonExists
+
+@[expose] public section
 
 /-!
 # The normal comparison inequality is proved

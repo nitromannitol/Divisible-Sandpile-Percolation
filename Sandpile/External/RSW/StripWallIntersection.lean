@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.ArcIntersection
-import Sandpile.External.RSW.VerticalStripSubpath
+module
+
+public import Sandpile.External.RSW.ArcIntersection
+public import Sandpile.External.RSW.VerticalStripSubpath
+
+@[expose] public section
 
 /-!
 # Strip paths and KST walls

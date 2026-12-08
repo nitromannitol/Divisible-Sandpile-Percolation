@@ -1,5 +1,9 @@
-import Sandpile.D4BallGreenCrossingUnconditional
-import Sandpile.D4CriticalLevelPercolationUnconditional
+module
+
+public import Sandpile.D4BallGreenCrossingUnconditional
+public import Sandpile.D4CriticalLevelPercolationUnconditional
+
+@[expose] public section
 
 /-!
 # Dimension-four percolation consequences

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ConvergentStoppingRewards
+module
+
+public import Sandpile.External.Stopping.ConvergentStoppingRewards
+
+@[expose] public section
 
 /-!
 # Finite stopping reward approximation

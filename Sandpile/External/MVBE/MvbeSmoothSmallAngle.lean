@@ -1,13 +1,17 @@
-import Mathlib
-import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
-import Sandpile.External.MVBE.MehlerSmoothingN
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeSmoothing
-import Sandpile.External.MVBE.MvbeMollify
-import Sandpile.External.MVBE.MvbeClassLayer
-import Sandpile.External.MVBE.MvbeKeyEstimate
-import Sandpile.External.MVBE.MvbeLargeAngle
-import Sandpile.External.MVBE.MvbeSmallAngle
+module
+
+public import Mathlib
+public import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
+public import Sandpile.External.MVBE.MehlerSmoothingN
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeSmoothing
+public import Sandpile.External.MVBE.MvbeMollify
+public import Sandpile.External.MVBE.MvbeClassLayer
+public import Sandpile.External.MVBE.MvbeKeyEstimate
+public import Sandpile.External.MVBE.MvbeLargeAngle
+public import Sandpile.External.MVBE.MvbeSmallAngle
+
+@[expose] public section
 
 /-!
 # Raic's Lemma 2.7, small-angle case for the actual smoothing functions
@@ -97,7 +101,6 @@ theorem mvbe_ball_disjoint_layer (C : MvbeRegularClass m κ) (hneg : MvbeNegOpen
 
 end Geometry
 
-
 section Helpers
 
 variable {m : ℕ} {κ : ℝ}
@@ -156,7 +159,6 @@ theorem mvbe_ss_layer_mass (C : MvbeRegularClass m κ) {A : Set (EuclideanSpace 
   field_simp
 
 end Helpers
-
 
 section Diff
 

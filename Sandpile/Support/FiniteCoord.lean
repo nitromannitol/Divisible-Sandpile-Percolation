@@ -1,6 +1,10 @@
-import Sandpile.Support.Lipschitz
-import Sandpile.Support.Stationary
-import LatticeProb.Prob.MomentInequalities.FiniteMarginal
+module
+
+public import Sandpile.Support.Lipschitz
+public import Sandpile.Support.Stationary
+public import LatticeProb.Prob.MomentInequalities.FiniteMarginal
+
+@[expose] public section
 
 /-!
 # The Finite-Coordinate Bridge

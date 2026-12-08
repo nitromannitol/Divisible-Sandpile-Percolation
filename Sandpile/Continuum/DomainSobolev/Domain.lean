@@ -1,8 +1,12 @@
-import Sandpile.Continuum.DomainSobolev.Fourier
-import Mathlib.Analysis.InnerProductSpace.ProdL2
-import Mathlib.MeasureTheory.Integral.Bochner.Set
-import Mathlib.Topology.Algebra.Group.Quotient
-import Mathlib.Topology.Bases
+module
+
+public import Sandpile.Continuum.DomainSobolev.Fourier
+public import Mathlib.Analysis.InnerProductSpace.ProdL2
+public import Mathlib.MeasureTheory.Integral.Bochner.Set
+public import Mathlib.Topology.Algebra.Group.Quotient
+public import Mathlib.Topology.Bases
+
+@[expose] public section
 
 /-! # Restriction quotients and completed test spaces -/
 

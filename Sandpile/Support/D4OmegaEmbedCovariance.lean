@@ -1,5 +1,9 @@
-import Sandpile.Support.D4CenteredCovariance
-import Sandpile.Support.D4OmegaEnergy
+module
+
+public import Sandpile.Support.D4CenteredCovariance
+public import Sandpile.Support.D4OmegaEnergy
+
+@[expose] public section
 
 /-!
 # Covariance of the centered membrane embedding

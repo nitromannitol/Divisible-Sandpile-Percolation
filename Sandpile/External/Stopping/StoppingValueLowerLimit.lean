@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.FiniteNaturalRewardDensity
+module
+
+public import Sandpile.External.Stopping.FiniteNaturalRewardDensity
+
+@[expose] public section
 
 /-!
 # Lower limit of stopping values under uniform path convergence

@@ -1,5 +1,9 @@
-import Sandpile.Support.SquareSummableTruncation
-import Sandpile.Support.ContSeqCLT
+module
+
+public import Sandpile.Support.SquareSummableTruncation
+public import Sandpile.Support.ContSeqCLT
+
+@[expose] public section
 
 /-!
 # Finite-row central limit theorem for square-summable coefficients

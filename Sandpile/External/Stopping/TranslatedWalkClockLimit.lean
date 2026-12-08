@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.TranslatedWalkConstraint
+module
+
+public import Sandpile.External.Stopping.TranslatedWalkConstraint
+
+@[expose] public section
 
 /-!
 # Translated cube constraints for weak walk-clock limits

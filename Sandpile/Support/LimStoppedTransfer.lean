@@ -1,4 +1,8 @@
-import Sandpile.Support.LimPathHit
+module
+
+public import Sandpile.Support.LimPathHit
+
+@[expose] public section
 
 /-!
 # Transferring the ball-stopped reward across motions
@@ -195,7 +199,6 @@ theorem gridStop_le_exitTimeTrunc_add (hc : ∀ ω, Continuous fun t => B t ω) 
 
 end
 
-
 section Payoff
 
 variable {d : ℕ}
@@ -253,7 +256,6 @@ theorem gridPayoff_eq {T : ℝ≥0} (hT : T ≠ 0) (s : ℝ) (n : ℕ) (F : ℝ�
     exact hj (gridTime_injOn T hT n hcon).symm
 
 end Payoff
-
 
 section Limit
 

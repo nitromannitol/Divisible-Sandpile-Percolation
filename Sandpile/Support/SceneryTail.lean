@@ -1,7 +1,11 @@
-import Sandpile.Support.FiniteCoord
-import LatticeProb.Prob.MomentInequalities.LaplaceTransform
-import LatticeProb.Prob.MomentInequalities.WeightedConc
-import Sandpile.Support.Norms
+module
+
+public import Sandpile.Support.FiniteCoord
+public import LatticeProb.Prob.MomentInequalities.LaplaceTransform
+public import LatticeProb.Prob.MomentInequalities.WeightedConc
+public import Sandpile.Support.Norms
+
+@[expose] public section
 
 /-!
 # Exponential Chebyshev bound for the Green average of the scenery

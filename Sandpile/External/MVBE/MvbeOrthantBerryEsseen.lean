@@ -1,11 +1,15 @@
-import Mathlib
-import Sandpile.External.MVBE.MvbeBootstrap
-import Sandpile.External.MVBE.MvbeWhitening
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeSmoothing
-import Sandpile.External.MVBE.MvbeImageClass
-import Sandpile.External.MVBE.MvbeImageNegOpen
-import Sandpile.External.MVBE.MvbeOrthantPerimeter
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.MvbeBootstrap
+public import Sandpile.External.MVBE.MvbeWhitening
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeSmoothing
+public import Sandpile.External.MVBE.MvbeImageClass
+public import Sandpile.External.MVBE.MvbeImageNegOpen
+public import Sandpile.External.MVBE.MvbeOrthantPerimeter
+
+@[expose] public section
 
 /-!
 # Final assembly: from Theorem R to the frozen multivariate Berry-Esseen shape

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.TimeChange
-import Sandpile.External.Stopping.WalkGaussianIncrement
+module
+
+public import Sandpile.External.Stopping.TimeChange
+public import Sandpile.External.Stopping.WalkGaussianIncrement
+
+@[expose] public section
 
 /-!
 # Gaussian interval bounds in diffusive time

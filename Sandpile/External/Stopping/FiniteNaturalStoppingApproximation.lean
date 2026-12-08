@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.NaturalFiniteStoppingReward
+module
+
+public import Sandpile.External.Stopping.NaturalFiniteStoppingReward
+
+@[expose] public section
 
 /-!
 # Approximation of finite natural stopping times

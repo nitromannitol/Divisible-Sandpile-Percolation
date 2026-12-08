@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeStoppingValueLaw
-import Sandpile.Support.D23CubeValueRegularity
+module
+
+public import Sandpile.External.Stopping.CubeStoppingValueLaw
+public import Sandpile.Support.D23CubeValueRegularity
+
+@[expose] public section
 
 /-!
 # Continuity of cube-killed stopping values in the start

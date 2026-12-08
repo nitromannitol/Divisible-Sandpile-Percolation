@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredDualTransfer
-import Sandpile.External.RSW.ArmDualObstruction
+module
+
+public import Sandpile.External.RSW.WiredDualTransfer
+public import Sandpile.External.RSW.ArmDualObstruction
+
+@[expose] public section
 
 /-!
 # Dual bridge obstruction for an absent arm

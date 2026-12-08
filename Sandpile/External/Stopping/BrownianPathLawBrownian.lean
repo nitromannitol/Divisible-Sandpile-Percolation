@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.BrownianPathLawTransfer
-import Sandpile.External.Stopping.StepWalkIndependence
+module
+
+public import Sandpile.External.Stopping.BrownianPathLawTransfer
+public import Sandpile.External.Stopping.StepWalkIndependence
+
+@[expose] public section
 
 /-!
 # Brownian motion on path space

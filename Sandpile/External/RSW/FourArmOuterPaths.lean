@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.TranslatedArmWalk
-import Sandpile.External.RSW.BaseScaleArithmetic
+module
+
+public import Sandpile.External.RSW.TranslatedArmWalk
+public import Sandpile.External.RSW.BaseScaleArithmetic
+
+@[expose] public section
 
 /-!
 # The outer paths of the four-arm event

@@ -1,5 +1,9 @@
-import Sandpile.Support.D4SpectralLimit
-import Sandpile.Support.D4DefectOmega
+module
+
+public import Sandpile.Support.D4SpectralLimit
+public import Sandpile.Support.D4DefectOmega
+
+@[expose] public section
 
 /-!
 # The four-dimensional `ω`-covariance

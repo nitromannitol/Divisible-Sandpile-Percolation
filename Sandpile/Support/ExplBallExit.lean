@@ -1,7 +1,11 @@
-import Sandpile.Continuum.Stopping
-import LatticeProb.Prob.BrownianExitEstimates.BrownianExit
-import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
-import LatticeProb.Prob.BrownianPathLaws.BrownianMarkov
+module
+
+public import Sandpile.Continuum.Stopping
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianExit
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
+public import LatticeProb.Prob.BrownianPathLaws.BrownianMarkov
+
+@[expose] public section
 
 /-!
 # The exit time of a ball and its tail
@@ -127,7 +131,6 @@ theorem isBrownianStopping_exitTimeTrunc {B : ℝ≥0 → Ω → Space d}
     fun t => ((measurable_pi_apply t).comp hp).stronglyMeasurable
   exact (Sandpile.Continuum.isBrownianStopping_iff_natFiltration B hm _).2
     (LatticeProb.isStoppingTime_exitTimeTrunc hm hcont u A Tn)
-
 
 /-- A time bounded by the exit time of the ball has not left the ball strictly before it
 stops, which is the clause defining the attainable set of `𝒰_{Z,A}`. -/

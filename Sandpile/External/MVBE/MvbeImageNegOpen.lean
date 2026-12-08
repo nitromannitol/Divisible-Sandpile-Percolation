@@ -1,7 +1,11 @@
-import Mathlib
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeSmoothing
-import Sandpile.External.MVBE.MvbeImageClass
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeSmoothing
+public import Sandpile.External.MVBE.MvbeImageClass
+
+@[expose] public section
 
 /-!
 # The image class preserves the openness of `{ρ < 0}`

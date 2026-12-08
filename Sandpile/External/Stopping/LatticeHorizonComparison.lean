@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.KilledGridReward
-import Sandpile.External.Stopping.UnkilledStepValue
+module
+
+public import Sandpile.External.Stopping.KilledGridReward
+public import Sandpile.External.Stopping.UnkilledStepValue
+
+@[expose] public section
 
 /-!
 # Lattice stopping values at different horizons

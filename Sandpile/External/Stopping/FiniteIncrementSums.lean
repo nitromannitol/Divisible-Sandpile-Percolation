@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkCumulativeIntervals
+module
+
+public import Sandpile.External.Stopping.WalkCumulativeIntervals
+
+@[expose] public section
 
 /-!
 # Finite sums of successive increments

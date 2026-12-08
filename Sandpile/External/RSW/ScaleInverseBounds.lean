@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.InductionClosing
+module
+
+public import Sandpile.External.RSW.InductionClosing
+
+@[expose] public section
 
 /-!
 # Bounds for the inverse scale comparison

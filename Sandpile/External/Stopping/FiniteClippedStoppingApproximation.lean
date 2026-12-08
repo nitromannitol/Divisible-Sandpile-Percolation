@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.FiniteNaturalStoppingApproximation
-import Sandpile.External.Stopping.ClippedStoppingRewardLimit
+module
+
+public import Sandpile.External.Stopping.FiniteNaturalStoppingApproximation
+public import Sandpile.External.Stopping.ClippedStoppingRewardLimit
+
+@[expose] public section
 
 /-!
 # Approximation of clipped finite stopping rewards

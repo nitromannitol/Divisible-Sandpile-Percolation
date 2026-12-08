@@ -1,4 +1,8 @@
-import Sandpile.Support.CrossFixedScale
+module
+
+public import Sandpile.Support.CrossFixedScale
+
+@[expose] public section
 
 /-!
 # Subquadratic count for the fixed-scale exploration
@@ -207,7 +211,6 @@ theorem expected_processed_le {α C : ℝ} (hα : 0 < α) (hC : 0 ≤ C) {R : �
         _ = 3 * (2 + 3 * C) * R ^ (2 - α / (1 + α)) := by rw [hkey]
     linarith
   linarith
-
 
 /-- The expected number of revealed sites is the sum of the site probabilities:
 the count of a random finite set is the sum of the indicators of its membership

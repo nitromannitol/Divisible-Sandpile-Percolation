@@ -1,5 +1,9 @@
-import Sandpile.Support.D4MembraneFiniteVariance
-import Sandpile.Support.D4DefectDiffusive
+module
+
+public import Sandpile.Support.D4MembraneFiniteVariance
+public import Sandpile.Support.D4DefectDiffusive
+
+@[expose] public section
 
 /-!
 # Infinite-time variance of four-dimensional membrane pairings

@@ -1,5 +1,9 @@
-import Sandpile.Support.Smoothed
-import Sandpile.Support.D4Linearization
+module
+
+public import Sandpile.Support.Smoothed
+public import Sandpile.Support.D4Linearization
+
+@[expose] public section
 
 /-!
 # The smoothed difference as a function of finitely many scenery coordinates
@@ -189,8 +193,6 @@ theorem abs_diffSmoothed_update_le (s : Finset (Site d)) (m n : ℕ) (x : Site d
   rw [abs_mul, abs_of_nonneg (smoothedCoeff_nonneg m n x (siteEnum s i))]
   have := smoothedCoeff_nonneg (d := d) m n x (siteEnum s i)
   nlinarith [abs_nonneg (ξ i - y), hodo]
-
-
 
 /-! ### The window coefficient at a general site -/
 

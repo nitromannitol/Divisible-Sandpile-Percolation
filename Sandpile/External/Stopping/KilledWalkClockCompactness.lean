@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkClockCompactness
-import Sandpile.External.Stopping.TranslatedWalkLimitHorizon
+module
+
+public import Sandpile.External.Stopping.WalkClockCompactness
+public import Sandpile.External.Stopping.TranslatedWalkLimitHorizon
+
+@[expose] public section
 
 /-!
 # Compactness of killed walk clocks

@@ -1,4 +1,8 @@
-import Mathlib.Combinatorics.SimpleGraph.Paths
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Paths
+
+@[expose] public section
 
 /-!
 # Trimming endpoints of a path

@@ -1,6 +1,10 @@
-import Sandpile.Support.CrossDilate
-import Sandpile.Support.CrossUnion
-import Sandpile.Support.CrossLaw
+module
+
+public import Sandpile.Support.CrossDilate
+public import Sandpile.Support.CrossUnion
+public import Sandpile.Support.CrossLaw
+
+@[expose] public section
 
 /-!
 # The chain vocabulary under a rational dilation
@@ -86,7 +90,6 @@ theorem vertexOK_smul {a b : Fin 2 → ℝ} {p : Sandpile.Continuum.Space 2} (c 
   · exact Or.inr (Or.inl (by rw [hpk, hk]))
   · exact Or.inr (Or.inr (by rw [hpk, hk]))
 
-
 /-- A rectangle dilates to the rectangle between the dilated corners. -/
 theorem rectSet_smul {c : ℝ} (hc : 0 < c) (a b : Fin 2 → ℝ) :
     rectSet (fun k => c * a k) (fun k => c * b k)
@@ -123,7 +126,6 @@ theorem chainFun_smulChain {a b : Fin 2 → ℝ} (c : ℚ) (ch : VertexChain a b
   by_cases h : j < ch.1 + 2
   · simp [h]
   · simp [h]
-
 
 /-- A chain that crosses the rectangle dilates to a chain that crosses the
 dilated rectangle. -/
@@ -167,7 +169,6 @@ theorem crossApprox_subset_smul {Ω : Type*} [MeasurableSpace Ω]
     pathEvent_smul X (ne_of_gt hc) l (ch.1.1 + 1) (chainFun ch.1)]
   exact hch
 
-
 /-- The chain events are covariant under a rational dilation: applying the
 inclusion in both directions gives equality of the two events, as subsets of the
 same probability space. -/
@@ -193,7 +194,6 @@ theorem crossApprox_smul {Ω : Type*} [MeasurableSpace Ω]
     rw [Rat.cast_inv, inv_mul_cancel_left₀ hcne]
   rw [hfield, hcorner a, hcorner b] at h
   exact h
-
 
 /-- Scaling the field by a positive constant divides the level. -/
 theorem pathEvent_const_smul {Ω : Type*} [MeasurableSpace Ω]
@@ -221,7 +221,6 @@ theorem crossApprox_const_smul {Ω : Type*} [MeasurableSpace Ω]
     crossApprox (fun u ω => σ * X u ω) a b i l = crossApprox X a b i (l / σ) := by
   unfold crossApprox
   exact Set.iUnion_congr fun ch => pathEvent_const_smul X l (ch.1.1 + 1) (chainFun ch.1) hσ
-
 
 /-- `eq:rescaled-crossing-estimate` (`sandpile.tex:2404-2413`) at the level of
 the chain events: for a rational scale `s`, the chain event of the rectangle for

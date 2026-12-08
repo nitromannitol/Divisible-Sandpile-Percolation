@@ -1,5 +1,9 @@
-import Sandpile.Continuum.Stopping
-import Sandpile.Support.ContinuousFirstContact
+module
+
+public import Sandpile.Continuum.Stopping
+public import Sandpile.Support.ContinuousFirstContact
+
+@[expose] public section
 
 /-!
 # Brownian first contact

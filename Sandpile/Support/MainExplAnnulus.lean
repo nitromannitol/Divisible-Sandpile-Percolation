@@ -1,6 +1,10 @@
-import Sandpile.Support.MainExplLattice
-import Sandpile.Support.ExplWalkCutoff
-import Sandpile.Support.ExplValueGap
+module
+
+public import Sandpile.Support.MainExplLattice
+public import Sandpile.Support.ExplWalkCutoff
+public import Sandpile.Support.ExplValueGap
+
+@[expose] public section
 
 /-!
 # The field half of the cutoff error: the bound on the dyadic annuli
@@ -65,7 +69,6 @@ theorem integrable_abs_rpow_of_exp (ν : Measure ℝ) [IsProbabilityMeasure ν]
   · refine Filter.Eventually.of_forall fun z => ?_
     rw [Real.norm_eq_abs, abs_of_nonneg (Real.rpow_nonneg (abs_nonneg z) p)]
     exact hdom z
-
 
 /-- **The dyadic-annulus bound for the interpolated rescaled field, with power one and one
 amplitude at every scale.**  Outside an event of the prescribed probability, and for every

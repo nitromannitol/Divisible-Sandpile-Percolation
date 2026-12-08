@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.Homeomorphisms
+module
+
+public import Sandpile.External.RSW.Homeomorphisms
+
+@[expose] public section
 
 /-!
 # Power bounds for scale comparisons

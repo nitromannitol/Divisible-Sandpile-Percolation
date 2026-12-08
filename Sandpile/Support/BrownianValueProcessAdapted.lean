@@ -1,5 +1,9 @@
-import Sandpile.Support.BrownianValueAdapted
-import Sandpile.Support.BrownianValueProcessBound
+module
+
+public import Sandpile.Support.BrownianValueAdapted
+public import Sandpile.Support.BrownianValueProcessBound
+
+@[expose] public section
 
 /-!
 # The adapted Brownian value process

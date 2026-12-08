@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.TopConnectedPath
-import Sandpile.External.RSW.FourArmPaths
-import Sandpile.External.RSW.FourArmOuterPaths
+module
+
+public import Sandpile.External.RSW.TopConnectedPath
+public import Sandpile.External.RSW.FourArmPaths
+public import Sandpile.External.RSW.FourArmOuterPaths
+
+@[expose] public section
 
 /-!
 # Connecting the four-arm configuration to the top

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualRotatedProbability
-import Sandpile.External.RSW.BridgeBound
+module
+
+public import Sandpile.External.RSW.DualRotatedProbability
+public import Sandpile.External.RSW.BridgeBound
+
+@[expose] public section
 
 /-!
 # Dual bridges and tall crossings

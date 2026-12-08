@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkBrownianVectorIntervals
+module
+
+public import Sandpile.External.Stopping.WalkBrownianVectorIntervals
+
+@[expose] public section
 
 /-!
 # Cumulative limits for walk increments

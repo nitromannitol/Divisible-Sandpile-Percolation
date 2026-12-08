@@ -1,6 +1,10 @@
-import Mathlib.Topology.Order.IntermediateValue
-import Mathlib.Topology.Order.Compact
-import Mathlib.Topology.Instances.Real.Lemmas
+module
+
+public import Mathlib.Topology.Order.IntermediateValue
+public import Mathlib.Topology.Order.Compact
+public import Mathlib.Topology.Instances.Real.Lemmas
+
+@[expose] public section
 
 /-!
 # First and last contact times for continuous real functions
@@ -57,6 +61,5 @@ theorem exists_last_contact {f : ℝ → ℝ} (hf : Continuous f)
   have hvu : v = u := le_antisymm (hvt.trans hu.1) hv.1
   rw [hvu] at hev
   exact hlt.ne hev
-
 
 end Sandpile.Support.CrossPathContact

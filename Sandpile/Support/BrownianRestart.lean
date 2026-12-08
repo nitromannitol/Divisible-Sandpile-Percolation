@@ -1,5 +1,9 @@
-import Sandpile.Continuum.Stopping
-import LatticeProb.Prob.BrownianPathLaws.BrownianStrongMarkov
+module
+
+public import Sandpile.Continuum.Stopping
+public import LatticeProb.Prob.BrownianPathLaws.BrownianStrongMarkov
+
+@[expose] public section
 
 /-!
 # Brownian restart at stopping times

@@ -1,4 +1,8 @@
-import LatticeProb.Prob.BrownianExcursions.StoppingDyadic
+module
+
+public import LatticeProb.Prob.BrownianExcursions.StoppingDyadic
+
+@[expose] public section
 
 /-!
 # Bounded dyadic approximations of stopping times

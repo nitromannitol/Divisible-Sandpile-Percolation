@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.GaussianTail
+module
+
+public import Sandpile.External.Stopping.GaussianTail
+
+@[expose] public section
 
 /-!
 # Uniform moduli for rescaled walks

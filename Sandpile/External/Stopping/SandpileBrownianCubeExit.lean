@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.BrownianCubeExit
-import Sandpile.External.Stopping.RegularExitTime
-import Sandpile.Continuum.Stopping
+module
+
+public import Sandpile.External.Stopping.BrownianCubeExit
+public import Sandpile.External.Stopping.RegularExitTime
+public import Sandpile.Continuum.Stopping
+
+@[expose] public section
 
 /-!
 # Sandpile Brownian motion exits cubes regularly

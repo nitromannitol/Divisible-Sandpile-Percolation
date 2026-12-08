@@ -1,5 +1,9 @@
-import Sandpile.Support.D4PotentialSmall
-import Sandpile.Support.ContWeightedLimit
+module
+
+public import Sandpile.Support.D4PotentialSmall
+public import Sandpile.Support.ContWeightedLimit
+
+@[expose] public section
 
 /-!
 # The paired defect at diffusive times

@@ -1,4 +1,8 @@
-import Sandpile.Support.BrownianContinuationRestart
+module
+
+public import Sandpile.Support.BrownianContinuationRestart
+
+@[expose] public section
 
 /-!
 # Restarting a selected Brownian continuation

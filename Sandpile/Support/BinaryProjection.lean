@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The binary conditional projection of a real law
@@ -91,7 +95,6 @@ theorem binaryProjection_ae_eq_condExp (ν : Measure ℝ) [IsProbabilityMeasure 
       exact Set.piecewise_eq_of_notMem S _ _ hz
     rw [he, integral_const, measure_smul_average]
   · simpa [h] using integral_binaryProjection ν hint hS
-
 
 /-- If `Set.Iic (-a)` has positive `ν`-mass, its conditional average `⨍ z in Set.Iic (-a), z ∂ν`
 is at most `-a`, since every point of the set is at most `-a`. -/

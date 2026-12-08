@@ -1,6 +1,10 @@
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
-import Mathlib.Probability.Process.Stopping
-import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
+module
+
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+public import Mathlib.Probability.Process.Stopping
+public import Mathlib.MeasureTheory.Function.StronglyMeasurable.AEStronglyMeasurable
+
+@[expose] public section
 
 /-!
 # Convergence of stopped process expectations

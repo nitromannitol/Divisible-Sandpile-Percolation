@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.FourArmBottomConnection
+module
+
+public import Sandpile.External.RSW.FourArmBottomConnection
+
+@[expose] public section
 
 /-!
 # Vertical walls from four arms

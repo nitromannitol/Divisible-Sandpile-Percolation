@@ -1,5 +1,9 @@
-import Sandpile.Support.UniformTail
-import LatticeProb.Walk.GreenAndPotential.WindowD4
+module
+
+public import Sandpile.Support.UniformTail
+public import LatticeProb.Walk.GreenAndPotential.WindowD4
+
+@[expose] public section
 
 /-!
 # The exponentially cut off harmonic sum is close to a logarithm
@@ -106,7 +110,6 @@ theorem exp_inverse_early_sum_le (q : ℝ) (m : ℕ) (hm : 1 ≤ m) (hmq : (m : 
     _ ≤ 4 / (m : ℝ) ^ 2 * (m : ℝ) ^ 2 := mul_le_mul_of_nonneg_left hsum (by positivity)
     _ = 4 := div_mul_cancel₀ _ (ne_of_gt (sq_pos_of_pos hmpos))
 
-
 /-- On the late range `m ≤ s < n` with `q ≤ m`, the damped sum `∑ e^{-2q/s}/s` differs from
 the bare harmonic sum `∑ 1/s` by at most the absolute constant `4`: each termwise gap
 `e^{-2q/s}/s - 1/s` is controlled by `2q/s²` using `1 - e^{-x} ≤ x`, and
@@ -144,7 +147,6 @@ theorem exp_inverse_late_sum_sub_le (q : ℝ) (hq : 0 ≤ q) (m n : ℕ)
       have he : (2 * q) * (2 / (m : ℝ)) = 4 * q / m := by ring
       rw [he, div_le_iff₀ hmpos]
       linarith
-
 
 /-- **The exponentially damped sum `∑_{1 ≤ s < t} e^{-2q/s}/s` is within `10` of
 `log(t/(1+q))`.** The sum is split at the index `m` closest to `q` (namely

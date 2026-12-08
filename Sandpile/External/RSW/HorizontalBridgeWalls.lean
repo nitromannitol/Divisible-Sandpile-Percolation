@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.BridgeConnectedWalls
-import Sandpile.External.RSW.DualSwap
+module
+
+public import Sandpile.External.RSW.BridgeConnectedWalls
+public import Sandpile.External.RSW.DualSwap
+
+@[expose] public section
 
 /-!
 # Horizontal crossings and bridged walls

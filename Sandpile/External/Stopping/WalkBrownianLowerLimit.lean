@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkGridLowerLimit
-import Sandpile.External.Stopping.CenteredWalkCoupling
-import Sandpile.External.Stopping.BrownianValueIntrinsic
+module
+
+public import Sandpile.External.Stopping.WalkGridLowerLimit
+public import Sandpile.External.Stopping.CenteredWalkCoupling
+public import Sandpile.External.Stopping.BrownianValueIntrinsic
+
+@[expose] public section
 
 /-!
 # Brownian lower bound for lattice stopping values

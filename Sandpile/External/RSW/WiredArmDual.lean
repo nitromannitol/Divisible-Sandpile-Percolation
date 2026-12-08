@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredArmConfiguration
-import Sandpile.External.RSW.DualLaw
+module
+
+public import Sandpile.External.RSW.WiredArmConfiguration
+public import Sandpile.External.RSW.DualLaw
+
+@[expose] public section
 
 /-!
 # Dual bonds of a wired arm configuration

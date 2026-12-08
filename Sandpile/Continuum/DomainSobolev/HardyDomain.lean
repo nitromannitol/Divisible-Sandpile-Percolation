@@ -1,8 +1,12 @@
-import Sandpile.Continuum.DomainSobolev.HardyInterval
-import Sandpile.Continuum.DomainSobolev.GraphCharts
-import LatticeProb.Analysis.Sobolev.DualityAssembly
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
-import Sandpile.Continuum.DomainSobolev.FractionalExterior
+module
+
+public import Sandpile.Continuum.DomainSobolev.HardyInterval
+public import Sandpile.Continuum.DomainSobolev.GraphCharts
+public import LatticeProb.Analysis.Sobolev.DualityAssembly
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+public import Sandpile.Continuum.DomainSobolev.FractionalExterior
+
+@[expose] public section
 
 /-! # Fractional Hardy estimates on bounded domains -/
 

@@ -1,8 +1,12 @@
-import Mathlib
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeSmoothing
-import Sandpile.External.MVBE.MvbeKeyLemma
-import Sandpile.External.MVBE.MvbeSmoothSmallAngle
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeSmoothing
+public import Sandpile.External.MVBE.MvbeKeyLemma
+public import Sandpile.External.MVBE.MvbeSmoothSmallAngle
+
+@[expose] public section
 
 /-!
 # Raič's Lemma 2.7, unconditional form

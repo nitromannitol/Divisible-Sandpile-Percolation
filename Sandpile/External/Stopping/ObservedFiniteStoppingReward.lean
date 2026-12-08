@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.ObservationEventPredictors
-import Sandpile.External.Stopping.ConvergentStoppingRewards
+module
+
+public import Sandpile.External.Stopping.ObservationEventPredictors
+public import Sandpile.External.Stopping.ConvergentStoppingRewards
+
+@[expose] public section
 
 /-!
 # Finite stopping rewards from convergent observations

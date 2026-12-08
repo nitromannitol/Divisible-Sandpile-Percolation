@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.AdaptedThresholdClock
-import Mathlib.Probability.Kernel.Representation
-import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+module
+
+public import Sandpile.External.Stopping.AdaptedThresholdClock
+public import Mathlib.Probability.Kernel.Representation
+public import Mathlib.Probability.Kernel.Composition.MeasureCompProd
+
+@[expose] public section
 
 /-!
 # Adapted quantiles of probability kernels

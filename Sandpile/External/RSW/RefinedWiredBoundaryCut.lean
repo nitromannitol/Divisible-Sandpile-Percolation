@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.RefinedWiredBoundaryAvoidance
-import Sandpile.External.RSW.RefinedRectangleAvoidance
-import Sandpile.External.RSW.WiredKSTBoundaryCut
+module
+
+public import Sandpile.External.RSW.RefinedWiredBoundaryAvoidance
+public import Sandpile.External.RSW.RefinedRectangleAvoidance
+public import Sandpile.External.RSW.WiredKSTBoundaryCut
+
+@[expose] public section
 
 /-!
 # Refined wired boundary cuts

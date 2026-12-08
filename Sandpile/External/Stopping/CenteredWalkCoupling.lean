@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.CenteredWalkLaw
-import LatticeProb.Topology.PolishContinuousMap
-import LatticeProb.Prob.WeakConvergenceAndTightness.SkorokhodRepresentation
+module
+
+public import Sandpile.External.Stopping.CenteredWalkLaw
+public import LatticeProb.Topology.PolishContinuousMap
+public import LatticeProb.Prob.WeakConvergenceAndTightness.SkorokhodRepresentation
+
+@[expose] public section
 
 /-!
 # Coupling centered lattice walks with Brownian motion

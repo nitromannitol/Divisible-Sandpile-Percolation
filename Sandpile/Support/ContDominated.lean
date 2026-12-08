@@ -1,6 +1,10 @@
-import Sandpile.Support.ContLcltPoint
-import Sandpile.Support.ContRiemann
-import Sandpile.External.HeatKernelBounds
+module
+
+public import Sandpile.Support.ContLcltPoint
+public import Sandpile.Support.ContRiemann
+public import Sandpile.External.HeatKernelBounds
+
+@[expose] public section
 
 /-!
 # Dominated Convergence for the Scaled Double Time Sum
@@ -168,7 +172,6 @@ theorem abs_integral_timeKernel_mul_le {R : ℝ} (T : ℝ) (g : ℝ → ℝ) (x 
         exact mul_le_mul_of_nonneg_right (hB _) (abs_nonneg _)
     _ = B * ∫ z, |φ z| := MeasureTheory.integral_const_mul _ _
 
-
 /-- **The double space integral of the scaled double time sum converges.**  The
 integrand converges at every pair of points of the support of the test function,
 by the local central limit theorem, and it is bounded there uniformly in the
@@ -297,8 +300,6 @@ theorem abs_time_term_le (hd : 1 ≤ d) {R δ Q Cbd : ℝ} (hR : 0 < R)
         refine mul_le_mul ?_ hp2 hk0 (by positivity)
         exact mul_le_mul h1 h2 (abs_nonneg _) hQ0
 
-
-
 /-- The algebraic identity that collapses the scale factor `R^(d-4)` against the
 two occurrences of `R` produced by the number of terms `(R²T)²` and the kernel
 bound `(2δR²)^{-d/2}`, leaving `T² * (Cbd * (2δ)^{-d/2})` with no dependence
@@ -332,8 +333,6 @@ theorem rpow_scale_identity (d : ℕ) {R δ : ℝ} (hR : 0 < R) (hδ : 0 < δ) (
       = (R ^ ((d : ℝ) - 4) * R ^ (4:ℝ) * R ^ (-(d : ℝ))) *
           (T ^ 2 * (Cbd * (2 * δ) ^ (-(d : ℝ) / 2))) := by ring
     _ = T ^ 2 * (Cbd * (2 * δ) ^ (-(d : ℝ) / 2)) := by rw [hcollapse, one_mul]
-
-
 
 /-- A double finite sum over `range N × range N` of terms bounded by `M` in
 absolute value is at most `N * N * M`, by two applications of the triangle

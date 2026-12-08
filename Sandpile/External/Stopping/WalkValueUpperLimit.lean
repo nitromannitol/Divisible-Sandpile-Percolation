@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkStoppingRewardSubsequence
+module
+
+public import Sandpile.External.Stopping.WalkStoppingRewardSubsequence
+
+@[expose] public section
 
 /-!
 # Upper limits of lattice stopping values

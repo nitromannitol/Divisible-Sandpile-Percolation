@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.StepWalkIndependence
-import Sandpile.Support.KillBox
+module
+
+public import Sandpile.External.Stopping.StepWalkIndependence
+public import Sandpile.Support.KillBox
+
+@[expose] public section
 
 /-!
 # Independence including the initial position

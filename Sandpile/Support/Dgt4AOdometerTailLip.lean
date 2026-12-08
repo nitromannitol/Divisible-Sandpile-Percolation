@@ -1,9 +1,13 @@
-import Sandpile.Support.Dgt4ATailKernel
-import Sandpile.Support.Dgt4ATailKernelEq
-import Sandpile.Support.Dgt4AIterateSub
-import Sandpile.Support.Dgt4AIterateAbs
-import Sandpile.Support.TightWeightedMembrane
-import Sandpile.Support.Lipschitz
+module
+
+public import Sandpile.Support.Dgt4ATailKernel
+public import Sandpile.Support.Dgt4ATailKernelEq
+public import Sandpile.Support.Dgt4AIterateSub
+public import Sandpile.Support.Dgt4AIterateAbs
+public import Sandpile.Support.TightWeightedMembrane
+public import Sandpile.Support.Lipschitz
+
+@[expose] public section
 
 /-!
 # The `j`-step Lipschitz bound for the odometer alone
@@ -44,6 +48,5 @@ theorem abs_avgIterate_odometerOf_update_le (hd : 5 ≤ d) (ζ : Site d → ℝ)
     (|ζ z - v|) j hpt).trans ?_
   rw [Sandpile.avg_iterate_green_eq_tailKernel (by omega : 3 ≤ d) j z,
     Sandpile.tsum_heatKernel_add_eq_tailKernel j z]
-
 
 end Sandpile

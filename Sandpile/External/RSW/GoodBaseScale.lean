@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.BaseBridgeAlgebra
-import Sandpile.External.RSW.DualEdgeProbability
+module
+
+public import Sandpile.External.RSW.BaseBridgeAlgebra
+public import Sandpile.External.RSW.DualEdgeProbability
+
+@[expose] public section
 
 /-!
 # A good initial scale for the bridge induction

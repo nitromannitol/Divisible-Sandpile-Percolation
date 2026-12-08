@@ -1,5 +1,9 @@
-import LatticeProb.Prob.MomentInequalities.EfronStein
-import LatticeProb.Prob.BernsteinMomentBounds.Bernstein
+module
+
+public import LatticeProb.Prob.MomentInequalities.EfronStein
+public import LatticeProb.Prob.BernsteinMomentBounds.Bernstein
+
+@[expose] public section
 
 /-! # Bernstein Concentration for Bounded Lipschitz Functions
 
@@ -379,6 +383,5 @@ theorem measure_le_mean_sub (ν : Measure ℝ) [IsProbabilityMeasure ν]
   have hne : μ {ξ : Fin M → ℝ | F ξ ≤ EF - r} ≠ ⊤ := measure_ne_top μ _
   rw [← ENNReal.ofReal_toReal hne]
   exact ENNReal.ofReal_le_ofReal hfin
-
 
 end Sandpile

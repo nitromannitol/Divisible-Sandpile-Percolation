@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CorridorBoundaryContact
-import Sandpile.External.RSW.UnorderedStripWalls
+module
+
+public import Sandpile.External.RSW.CorridorBoundaryContact
+public import Sandpile.External.RSW.UnorderedStripWalls
+
+@[expose] public section
 
 /-!
 # Corridor contacts outside an exceptional strip crossing

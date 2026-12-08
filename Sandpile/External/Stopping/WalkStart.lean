@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkContinuity
+module
+
+public import Sandpile.External.Stopping.WalkContinuity
+
+@[expose] public section
 
 /-!
 # Starting points of diffusively rescaled walks

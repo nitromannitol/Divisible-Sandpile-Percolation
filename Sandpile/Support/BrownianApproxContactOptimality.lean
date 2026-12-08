@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianValueStoppedComparison
-import Sandpile.Support.VanishingGapEvents
-import Sandpile.Support.StoppedMinSmallEvent
+module
+
+public import Sandpile.Support.BrownianValueStoppedComparison
+public import Sandpile.Support.VanishingGapEvents
+public import Sandpile.Support.StoppedMinSmallEvent
+
+@[expose] public section
 
 /-!
 # Approximate Brownian contact optimality

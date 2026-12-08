@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualLaw
-import Sandpile.External.RSW.EdgeSymmetry
+module
+
+public import Sandpile.External.RSW.DualLaw
+public import Sandpile.External.RSW.EdgeSymmetry
+
+@[expose] public section
 
 /-!
 # Coordinate interchange for the dual law

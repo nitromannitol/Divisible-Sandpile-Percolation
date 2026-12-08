@@ -1,14 +1,18 @@
-import Mathlib
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeClassLayer
-import Sandpile.External.MVBE.MvbeSteinExpectation
-import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
-import Sandpile.External.MVBE.MehlerInterpolation
-import Sandpile.External.MVBE.MvbeSmoothing
-import Sandpile.External.MVBE.MvbeImageClass
-import Sandpile.External.MVBE.MvbeImageNegOpen
-import Sandpile.External.MVBE.MehlerSmoothingN
-import Sandpile.External.MVBE.MvbeKeyLemmaProved
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeClassLayer
+public import Sandpile.External.MVBE.MvbeSteinExpectation
+public import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
+public import Sandpile.External.MVBE.MehlerInterpolation
+public import Sandpile.External.MVBE.MvbeSmoothing
+public import Sandpile.External.MVBE.MvbeImageClass
+public import Sandpile.External.MVBE.MvbeImageNegOpen
+public import Sandpile.External.MVBE.MehlerSmoothingN
+public import Sandpile.External.MVBE.MvbeKeyLemmaProved
+
+@[expose] public section
 
 open MeasureTheory ProbabilityTheory
 open scoped ENNReal
@@ -78,7 +82,6 @@ noncomputable def mvbeDiag3 {d : ℕ} (g : EuclideanSpace ℝ (Fin d) → ℝ)
     |∫ y, iteratedFDeriv ℝ 3 g y ![u.1, u.1, u.1] ∂μ|
 
 end Defs
-
 
 /-! ## The interfaces -/
 
@@ -184,7 +187,6 @@ def MvbeThmR : Prop :=
 
 end Props
 
-
 /-! ## Smoothing and image class estimates -/
 
 section Concrete
@@ -237,7 +239,6 @@ theorem mvbe_imageClassFacts : MvbeImageClassFacts := by
 
 end Concrete
 
-
 /-! ## Pieces of the bootstrapping argument -/
 
 section Pieces
@@ -271,7 +272,6 @@ theorem mvbe_sq_moment_le (S : MvbeSummands d) (i : Fin S.n) (hβ : S.beta < 1 /
     _ ≤ 1 / 4 := by linarith
 
 end Pieces
-
 
 section W2Mehler
 
@@ -449,7 +449,6 @@ theorem mvbe_mehlerIS_eq_mvbeStein {g : EuclideanSpace ℝ (Fin d) → ℝ} (hg 
     mvbe_w2_vec2 (EuclideanSpace.single k (1 : ℝ))]
 
 end Main
-
 
 end W2Mehler
 
@@ -943,7 +942,6 @@ theorem mvbe_cond_dev [NeZero d] (C : MvbeRegularClass d κ) (hC : MvbeNegOpen C
 
 end W1Final
 
-
 end W1Cond
 
 section W3Interp
@@ -1331,7 +1329,6 @@ end Main
 
 end
 
-
 end W3Interp
 
 section InterpFacts
@@ -1410,7 +1407,6 @@ theorem mvbe_law_Psi (S : MvbeSummands d) (i : Fin S.n)
     rfl
   rw [e, ← Measure.map_map MeasurableEquiv.prodAssoc.measurable (hΦ.prodMap measurable_id),
     ← h1, mvbe_law_pair, h2]
-
 
 theorem mvbe_D3_continuous {g : EuclideanSpace ℝ (Fin d) → ℝ} (hg : ContDiff ℝ 3 g) :
     Continuous (iteratedFDeriv ℝ 3 g) := hg.continuous_iteratedFDeriv (by norm_num)
@@ -1520,7 +1516,6 @@ theorem mvbe_cond_stein_i (S : MvbeSummands d) {g : EuclideanSpace ℝ (Fin d) �
         mvbe_tens_apply hg hb3, mvbe_tens_apply hg hb3]
 
 end CondStein
-
 
 end S3a
 
@@ -1632,7 +1627,6 @@ theorem mvbe_stein_bound (S : MvbeSummands d) {g : EuclideanSpace ℝ (Fin d) �
 
 end FixedA
 
-
 end S3b
 
 section S3c
@@ -1681,7 +1675,6 @@ theorem mvbeThetaHat_measurable {f : EuclideanSpace ℝ (Fin d) → ℝ} (hf : C
         (((Polynomial.hermite 3).continuous_aeval (A := ℝ)).comp
           ((continuous_snd.inner continuous_const).div_const _))
     exact (hc.measurable.stronglyMeasurable.integral_prod_right').measurable
-
 
 /-- The explicit (Hermite) version of `u ↦ E ⟨∇³ U_a f (W_i + θ x), u^{⊗3}⟩`. -/
 noncomputable def mvbeFt (S : MvbeSummands d) (i : Fin S.n)
@@ -1738,7 +1731,6 @@ theorem mvbe_Ntilde (S : MvbeSummands d) (i : Fin S.n)
 
 end Meas
 
-
 end S3c
 
 section S3d
@@ -1779,7 +1771,6 @@ theorem mvbe_weight_integrable (S : MvbeSummands d) (i : Fin S.n) :
   refine (hp1.add hp2).congr (ae_of_all _ fun q => ?_)
   simp only [mul_one, one_mul, Pi.add_apply]
   ring
-
 
 theorem mvbe_weight_lintegral_le (S : MvbeSummands d) (i : Fin S.n) :
     ∫⁻ q : EuclideanSpace ℝ (Fin d) × (EuclideanSpace ℝ (Fin d) × ℝ),
@@ -1862,7 +1853,6 @@ theorem mvbe_weight_lintegral_le (S : MvbeSummands d) (i : Fin S.n) :
   linarith
 
 end Weight
-
 
 end S3d
 
@@ -2018,7 +2008,6 @@ theorem mvbe_slepian_stein (hinterp : MvbeMehlerInterp) (S : MvbeSummands d)
     (Finset.sum_nonneg fun i _ => integral_nonneg fun x => by positivity))).1 hbound
 
 end Main
-
 
 end S3e
 
@@ -2182,7 +2171,6 @@ theorem mvbe_sandwich (C : MvbeRegularClass d κ) (S : MvbeSummands d)
 
 end Sandwich
 
-
 theorem mvbe_algebra {ca cb q K β βb γs γb γ0 : ℝ} (hca : 0 < ca) (hcb : 0 < cb) (hq : 1 ≤ q)
     (hK : 0 ≤ K) (hββ : β ≤ βb) (hβb : 0 < βb) (hγs : 0 ≤ γs) (hγsb : γs ≤ γb)
     (hγ0 : 0 < γ0) (hγ0b : γ0 ≤ γb) :
@@ -2213,7 +2201,6 @@ theorem mvbe_algebra {ca cb q K β βb γs γb γ0 : ℝ} (hca : 0 < ca) (hcb : 
     nlinarith
   have h4 : 0 ≤ cb * q * γs * βb := by positivity
   nlinarith [h1, h2, h3, h4]
-
 
 section MainStep
 
@@ -2471,7 +2458,6 @@ theorem mvbe_thmR_of_keyLemma_interp (hkey : MvbeKeyLemma) (hinterp : MvbeMehler
     _ ≤ max (8 + 108 * ca + 1756 * cb) (1 + (8 + 108 * ca + 1756 * cb) * (γs * √(1 + κ))) := this
     _ = _ := by ring_nf
 
-
 /-- **Raic's Theorem 1.3, form (1.4), from the key estimate (Lemma 2.7) alone.**  Lemma 2.1, the
 image-class Lemma 2.3, the Stein expectation (Lemma 2.4), the Mehler calculus and the Slepian
 interpolation are all proved in this development. -/
@@ -2486,8 +2472,6 @@ theorem mvbe_thmR_of_facts (hkey : MvbeKeyLemma) (_himg : MvbeImageClassFacts)
   mvbe_thmR_of_keyLemma hkey
 
 end Final
-
-
 
 section KeyDischarge
 

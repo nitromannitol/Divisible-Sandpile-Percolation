@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkCubeLowerValue
-import Sandpile.External.Stopping.CubeClockStepPayoffs
+module
+
+public import Sandpile.External.Stopping.WalkCubeLowerValue
+public import Sandpile.External.Stopping.CubeClockStepPayoffs
+
+@[expose] public section
 
 /-!
 # Lower cube bounds for killed step-walk payoffs

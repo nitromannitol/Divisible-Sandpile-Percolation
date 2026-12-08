@@ -1,15 +1,19 @@
-import Sandpile.Continuum.DomainSobolev.MembraneCovariance
-import Sandpile.Continuum.DomainSobolev.Lattice
-import Sandpile.Support.Dgt4ALinNegSobolev
-import Sandpile.Support.ExplFluctuation
-import Sandpile.Continuum.DomainSobolev.DualCompactness
-import Sandpile.Continuum.Membrane
-import Sandpile.Continuum.DomainSobolev.Comparison
-import Sandpile.Continuum.DomainSobolev.GraphCharts
-import Sandpile.Frozen.DGT4DiffusiveMembrane
-import Sandpile.External.GaussianLipschitzConcentrationProved
-import Sandpile.External.NormalComparisonProved
-import Sandpile.External.ContinuumBesovTightnessProved
+module
+
+public import Sandpile.Continuum.DomainSobolev.MembraneCovariance
+public import Sandpile.Continuum.DomainSobolev.Lattice
+public import Sandpile.Support.Dgt4ALinNegSobolev
+public import Sandpile.Support.ExplFluctuation
+public import Sandpile.Continuum.DomainSobolev.DualCompactness
+public import Sandpile.Continuum.Membrane
+public import Sandpile.Continuum.DomainSobolev.Comparison
+public import Sandpile.Continuum.DomainSobolev.GraphCharts
+public import Sandpile.Frozen.DGT4DiffusiveMembrane
+public import Sandpile.External.GaussianLipschitzConcentrationProved
+public import Sandpile.External.NormalComparisonProved
+public import Sandpile.External.ContinuumBesovTightnessProved
+
+@[expose] public section
 
 /-! # The diffusive odometer law on bounded smooth domains -/
 

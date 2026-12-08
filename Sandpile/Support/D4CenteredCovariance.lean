@@ -1,5 +1,9 @@
-import Sandpile.Support.D4KernelCentering
-import Sandpile.Support.D4MembraneCovariance
+module
+
+public import Sandpile.Support.D4KernelCentering
+public import Sandpile.Support.D4MembraneCovariance
+
+@[expose] public section
 
 /-!
 # Covariance after averaging a random field

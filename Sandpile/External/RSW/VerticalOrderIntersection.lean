@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.OrderedArcIntersection
+module
+
+public import Sandpile.External.RSW.OrderedArcIntersection
+
+@[expose] public section
 
 /-!
 # Order of vertical lattice crossings

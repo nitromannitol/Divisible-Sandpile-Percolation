@@ -1,4 +1,8 @@
-import Sandpile.Support.ContinuousFirstContact
+module
+
+public import Sandpile.Support.ContinuousFirstContact
+
+@[expose] public section
 
 /-!
 # Approximate contact of a continuous adapted process

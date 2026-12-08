@@ -1,7 +1,11 @@
-import Sandpile.Support.MeanAMgf
-import Sandpile.Support.MeanAScale
-import Sandpile.Support.ContMeanAsymptotic
-import Sandpile.Support.MeanAInterp
+module
+
+public import Sandpile.Support.MeanAMgf
+public import Sandpile.Support.MeanAScale
+public import Sandpile.Support.ContMeanAsymptotic
+public import Sandpile.Support.MeanAInterp
+
+@[expose] public section
 
 /-!
 # Uniform mean and variance bounds for the rescaled odometer
@@ -273,6 +277,5 @@ theorem exists_uniform_exp_moment_rescaled_mass (d : ℕ) (hd : 1 ≤ d) (hd3 : 
           ∂(Sandpile.centeredMassLaw d ν)
         ≤ Real.exp (θ * K) * A := by
           exact mul_le_mul hexple hB hnn (Real.exp_nonneg _)
-
 
 end Sandpile.Support

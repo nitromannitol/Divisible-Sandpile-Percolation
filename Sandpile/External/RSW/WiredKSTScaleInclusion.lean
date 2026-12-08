@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredKSTClipped
-import Sandpile.External.RSW.BaseScaleArithmetic
+module
+
+public import Sandpile.External.RSW.WiredKSTClipped
+public import Sandpile.External.RSW.BaseScaleArithmetic
+
+@[expose] public section
 
 /-!
 # Scale inclusion for wired duality

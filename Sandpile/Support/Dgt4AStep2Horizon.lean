@@ -1,4 +1,8 @@
-import Sandpile.Support.Dgt4AStep2First
+module
+
+public import Sandpile.Support.Dgt4AStep2First
+
+@[expose] public section
 
 /-!
 The horizon of Step 2 of case (a) (`sandpile.tex:5092`): `k_n=\lceil(\log(n+2))^{6/(d-4)}\rceil`.
@@ -47,7 +51,6 @@ theorem tendsto_log_div_rpow_half :
           norm_num
       _ = 4 * (n : ℝ) ^ (-(1 / 4 : ℝ)) * (n : ℝ) ^ (1 / 2 : ℝ) := by ring
 
-
 /-- There is a constant `C>0` such that eventually `⌈(\log(n+2))^p⌉ ≤ C\,n^{1/2}`, for any
 exponent `p>0`: the same `\log x\leq x^{\varepsilon}/\varepsilon` bound as
 `tendsto_log_div_rpow_half`, applied with `\varepsilon=1/(2p)`. -/
@@ -85,7 +88,6 @@ theorem exists_ceil_log_rpow_le (p : ℝ) (hp : 0 < p) :
   have hone : (1 : ℝ) ≤ (n : ℝ) ^ (1 / 2 : ℝ) := Real.one_le_rpow hn1 (by norm_num)
   have hpp : (0 : ℝ) ≤ (2 * p) ^ p := Real.rpow_nonneg (by positivity) p
   nlinarith [hceil, hstep, h3, hone, hpp, Real.rpow_nonneg hnpos.le (1 / 2 : ℝ)]
-
 
 /-- **`2\lceil(\log(n+2))^p\rceil\leq n` eventually**, for any `p>0`: since
 `exists_ceil_log_rpow_le` bounds the ceiling by `C\,n^{1/2}`, doubling it stays below `n` once
@@ -145,7 +147,6 @@ theorem tendsto_ceil_log_rpow_mul_log_div (p : ℝ) (hp : 0 < p) :
         ≤ (C * (n : ℝ) ^ (1 / 2 : ℝ)) * Real.log n := mul_le_mul_of_nonneg_right hn hlog
       _ = C * Real.log n * (n : ℝ) ^ (1 / 2 : ℝ) := by ring
 
-
 variable {d : ℕ}
 
 /-- The horizon of Step 2 (`sandpile.tex:5087`): `k_n=\lceil(\log(n+2))^{6/(d-4)}\rceil`. -/
@@ -170,7 +171,6 @@ theorem tendsto_meanOdometer_mul_avgIterate_abs_centeredValue_horizon
     positivity
   exact tendsto_meanOdometer_mul_avgIterate_abs_centeredValue hGH hd v hv (dgt4Horizon d)
     (eventually_two_mul_ceil_log_rpow_le _ hp) (tendsto_ceil_log_rpow_mul_log_div _ hp)
-
 
 /-- `\log(n+2)>1` for `n\geq1`: `n+2\geq3>e`. -/
 theorem one_lt_log_add_two {n : ℕ} (hn : 1 ≤ n) : 1 < Real.log ((n : ℝ) + 2) := by
@@ -239,6 +239,5 @@ theorem tendsto_log_mul_horizon_rpow_neg (hd : 5 ≤ d) :
       _ ≤ Real.log ((n : ℝ) + 2) * (Real.log ((n : ℝ) + 2)) ^ (-(3 / 2 : ℝ)) :=
           mul_le_mul_of_nonneg_right hlogle hmid
       _ = (Real.log ((n : ℝ) + 2)) ^ (-(1 / 2 : ℝ)) := hsplit
-
 
 end Sandpile

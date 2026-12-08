@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.RefinedRectangleAvoidance
-import Sandpile.External.RSW.WiredKSTClipped
+module
+
+public import Sandpile.External.RSW.RefinedRectangleAvoidance
+public import Sandpile.External.RSW.WiredKSTClipped
+
+@[expose] public section
 
 /-!
 # A refined dual bridge avoiding a path

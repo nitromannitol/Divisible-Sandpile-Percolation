@@ -1,7 +1,11 @@
-import Sandpile.Support.Dgt4ADeviationScenery
-import Sandpile.Support.FiniteCoord
-import Sandpile.Support.Stationary
-import Sandpile.Support.Kernel
+module
+
+public import Sandpile.Support.Dgt4ADeviationScenery
+public import Sandpile.Support.FiniteCoord
+public import Sandpile.Support.Stationary
+public import Sandpile.Support.Kernel
+
+@[expose] public section
 
 /-!
 # `D_n` depends on the scenery only through a finite box
@@ -37,6 +41,5 @@ theorem sceneryDeviation_congr_box (n : ℕ) (ζ η : Site d → ℝ)
     exact Finset.sum_congr rfl fun i _ => congrArg₂ (· + ·)
       (hnbr _ (Sandpile.boxDist_add_unit 0 i)) (hnbr _ (Sandpile.boxDist_sub_unit 0 i))
   rw [Sandpile.sceneryDeviation, Sandpile.sceneryDeviation, h0, hu, havg]
-
 
 end Sandpile

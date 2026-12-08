@@ -1,5 +1,9 @@
-import Sandpile.External.CubeStoppingStability
-import Sandpile.External.Stopping.CubeUniformUpperCompleted
+module
+
+public import Sandpile.External.CubeStoppingStability
+public import Sandpile.External.Stopping.CubeUniformUpperCompleted
+
+@[expose] public section
 
 /-!
 # Cube stability from completion of stopping events

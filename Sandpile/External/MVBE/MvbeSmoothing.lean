@@ -1,5 +1,9 @@
-import Mathlib
-import Sandpile.External.MVBE.MvbeRegularClass
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.MvbeRegularClass
+
+@[expose] public section
 
 /-!
 # Bentkus smoothing for a regular class (Raic, Lemma 2.1)
@@ -102,7 +106,6 @@ theorem mvbeG_hasDerivAt (x : ℝ) : HasDerivAt mvbeG (mvbeGd x) x := by
   refine h.congr_deriv ?_
   unfold mvbeGd
   ring
-
 
 theorem mvbeG_nonneg (x : ℝ) : 0 ≤ mvbeG x := by
   rcases mvbeG_cases x with h | ⟨h0, h1⟩ | ⟨h0, h1⟩ | h
@@ -397,7 +400,6 @@ theorem mvbe_fderiv_eq_zero_of_density {m : ℕ} {G : Type*} [NormedAddCommGroup
   rcases hq0 with h0 | h0
   · exact hPpos.ne' h0
   · exact hNtop h0
-
 
 /-- If `F` vanishes on a measurable set `S`, then `fderiv F` vanishes at almost every point of
 `S` (Lebesgue's density theorem). -/
@@ -1129,7 +1131,6 @@ theorem raic_lemma_2_1 (hneg : MvbeNegOpen C) (hA : A ∈ C.cls) (hε : 0 < ε) 
     fun _ h0 h1 => C.smoothInner_levelSet_mem hA hε h0 h1⟩
 
 end MvbeRegularClass
-
 
 /-- The class of rounded orthants satisfies the extra hypothesis (its `ρ_A` are continuous), so
 `raic_lemma_2_1` applies to it with `κ = 1`. -/

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkInterpolatedIncrement
+module
+
+public import Sandpile.External.Stopping.WalkInterpolatedIncrement
+
+@[expose] public section
 
 /-!
 # Deterministic time changes of stopping times

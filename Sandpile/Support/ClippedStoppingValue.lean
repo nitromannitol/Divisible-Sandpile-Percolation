@@ -1,5 +1,9 @@
-import Sandpile.Continuum.Stopping
-import Sandpile.External.ContinuumOptimalStopping
+module
+
+public import Sandpile.Continuum.Stopping
+public import Sandpile.External.ContinuumOptimalStopping
+
+@[expose] public section
 
 /-!
 # Clipped stopping times

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.TranslatedCubeJointLawReward
+module
+
+public import Sandpile.External.Stopping.TranslatedCubeJointLawReward
+
+@[expose] public section
 
 /-!
 # Cube rewards with almost-sure horizon bounds
@@ -62,6 +66,5 @@ theorem integral_joint_clock_reward_le_translated_brownian_cube_of_ae_le {d : �
       _ = _ := hmap
   exact integral_joint_clock_reward_le_translated_brownian_cube ρ a clock hclock T hB G hGc M hG
     (fun p => min (τ p) T) hclip (fun p => min_le_right _ _) hmap' hkill
-
 
 end Sandpile.External.Stopping

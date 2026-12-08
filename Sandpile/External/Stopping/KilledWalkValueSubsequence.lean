@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.KilledWalkStoppingRewardSubsequence
+module
+
+public import Sandpile.External.Stopping.KilledWalkStoppingRewardSubsequence
+
+@[expose] public section
 
 /-!
 # Subsequential upper bounds for killed walk values

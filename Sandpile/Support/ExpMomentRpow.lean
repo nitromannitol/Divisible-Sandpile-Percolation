@@ -1,4 +1,8 @@
-import LatticeProb.Prob.MomentInequalities.SubGaussian
+module
+
+public import LatticeProb.Prob.MomentInequalities.SubGaussian
+
+@[expose] public section
 
 /-! # Power Moments from an Exponential Moment
 

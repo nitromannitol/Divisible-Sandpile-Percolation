@@ -1,5 +1,9 @@
-import Sandpile.Support.CrossBallMemLp
-import Sandpile.External.GaussianLawCovariance
+module
+
+public import Sandpile.Support.CrossBallMemLp
+public import Sandpile.External.GaussianLawCovariance
+
+@[expose] public section
 
 /-!
 # The plane symmetries acting on the ball field
@@ -229,7 +233,6 @@ theorem cov_ballKernel_comp {d : ℕ} (s : ℝ)
     = ballKernel d s u y * ballKernel d s v y
   unfold ballKernel
   rw [hu y, hv y]
-
 
 /-- The covariance of the ball field is invariant under the plane symmetries of
 `sandpile.tex:2103`: the lift of the symmetry to `ℝ^d` is an isometry that

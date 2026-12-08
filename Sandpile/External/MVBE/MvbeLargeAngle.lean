@@ -1,9 +1,13 @@
-import Mathlib
-import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
-import Sandpile.External.MVBE.MehlerSmoothingN
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeClassLayer
-import Sandpile.External.MVBE.MvbeKeyEstimate
+module
+
+public import Mathlib
+public import LatticeProb.Prob.GaussianConcentrationAndLogSobolev.MehlerSmoothing
+public import Sandpile.External.MVBE.MehlerSmoothingN
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeClassLayer
+public import Sandpile.External.MVBE.MvbeKeyEstimate
+
+@[expose] public section
 
 /-!
 # Raic's Lemma 2.7, the large-angle case (paper (2.18)-(2.20))

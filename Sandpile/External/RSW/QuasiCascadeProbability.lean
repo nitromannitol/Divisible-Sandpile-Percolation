@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.QuasiCascadeCover
-import Sandpile.External.RSW.DualLaw
-import Sandpile.External.RSW.ArmBridge
+module
+
+public import Sandpile.External.RSW.QuasiCascadeCover
+public import Sandpile.External.RSW.DualLaw
+public import Sandpile.External.RSW.ArmBridge
+
+@[expose] public section
 
 /-!
 # The probability step of the quasi-crossing cascade

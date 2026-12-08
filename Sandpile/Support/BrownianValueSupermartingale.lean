@@ -1,5 +1,9 @@
-import Sandpile.Support.BrownianValueStoppedComparison
-import Mathlib.Probability.Martingale.Basic
+module
+
+public import Sandpile.Support.BrownianValueStoppedComparison
+public import Mathlib.Probability.Martingale.Basic
+
+@[expose] public section
 
 /-!
 # The Brownian value supermartingale

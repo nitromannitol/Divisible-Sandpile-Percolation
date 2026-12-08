@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.IndependentWeakLimits
-import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+module
+
+public import Sandpile.External.Stopping.IndependentWeakLimits
+public import Mathlib.MeasureTheory.Function.ConvergenceInDistribution
+
+@[expose] public section
 
 /-!
 # Independence under almost sure convergence

@@ -1,6 +1,10 @@
-import Sandpile.Law
-import Sandpile.Support.Odometer
-import Sandpile.Support.Stationary
+module
+
+public import Sandpile.Law
+public import Sandpile.Support.Odometer
+public import Sandpile.Support.Stationary
+
+@[expose] public section
 
 /-!
 # Mass field / scenery bridge
@@ -87,7 +91,6 @@ theorem meanOdometer_eq (d : ℕ) (ν : Measure ℝ) [IsProbabilityMeasure ν] (
           exact (measurable_odometerOf t 0).aestronglyMeasurable)
   rw [map_scenery_centeredMassLaw d ν hd] at h2
   rw [h1, ← h2]
-
 
 open MeasureTheory ProbabilityTheory
 

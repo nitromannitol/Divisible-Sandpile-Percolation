@@ -1,10 +1,14 @@
-import LatticeProb.Analysis.Sobolev.DualityAssembly
-import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import LatticeProb.Analysis.Sobolev.TestFn
-import LatticeProb.Analysis.Sobolev.TestFnSub
-import Mathlib.MeasureTheory.Function.Holder
-import Mathlib.MeasureTheory.Measure.SeparableMeasure
-import Mathlib.Analysis.InnerProductSpace.Subspace
+module
+
+public import LatticeProb.Analysis.Sobolev.DualityAssembly
+public import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
+public import LatticeProb.Analysis.Sobolev.TestFn
+public import LatticeProb.Analysis.Sobolev.TestFnSub
+public import Mathlib.MeasureTheory.Function.Holder
+public import Mathlib.MeasureTheory.Measure.SeparableMeasure
+public import Mathlib.Analysis.InnerProductSpace.Subspace
+
+@[expose] public section
 
 /-! # Weighted Fourier Sobolev spaces -/
 
@@ -210,7 +214,6 @@ theorem weightedFourierTestMap_norm_sq {d : ℕ} (D : Set (Space d)) (s : ℝ)
     (φ : testFnSubmodule D) :
     ‖weightedFourierTestMap D s φ‖ ^ 2 = (sobolevNormSq d s φ.1).toReal :=
   (weightedFourierVector_spec s φ).2
-
 
 end Sandpile.Continuum
 

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Gaussian layer bounds
@@ -87,7 +91,6 @@ theorem mvbe_perim_lintegral_comp_mul_deriv_le {u ψ : ℝ → ℝ} (hu : Monoto
     _ = ENNReal.ofReal (∫ t in (-(n : ℝ))..n, deriv H t) := by
         rw [intervalIntegral.integral_of_le hn, integral_Icc_eq_integral_Ioc]
     _ ≤ ENNReal.ofReal (∫ v, ψ v) := ENNReal.ofReal_le_ofReal (hle.trans hGle)
-
 
 /-- A continuous trapezoid dominating the indicator of `(a, b]`, with integral at most
 `b - a + 2ε`. -/
@@ -211,7 +214,6 @@ theorem mvbe_perim_gaussian_layer_deriv_le {u : ℝ → ℝ} (hu : Monotone u) (
     exact ENNReal.tendsto_ofReal h
   exact ge_of_tendsto hlim (eventually_nhdsWithin_of_forall fun ε hε => key ε hε)
 
-
 /-- Resampling one coordinate of the standard Gaussian product measure with an independent
 `N(0,1)` variable leaves it invariant. -/
 theorem mvbe_perim_pi_map_update {m : ℕ} (j : Fin m) :
@@ -247,7 +249,6 @@ theorem mvbe_perim_pi_map_update {m : ℕ} (j : Fin m) :
   rw [Finset.prod_update_of_mem (Finset.mem_univ j), one_mul,
     Finset.prod_eq_mul_prod_sdiff_singleton_of_mem (Finset.mem_univ j)]
   ring
-
 
 /-- Fubini along one coordinate for the standard Gaussian product measure. -/
 theorem mvbe_perim_lintegral_pi_update {m : ℕ} (j : Fin m) {g : (Fin m → ℝ) → ENNReal}

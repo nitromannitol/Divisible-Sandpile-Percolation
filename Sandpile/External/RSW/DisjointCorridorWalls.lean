@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.ConnectedCorridorWalls
-import Sandpile.External.RSW.CorridorContact
+module
+
+public import Sandpile.External.RSW.ConnectedCorridorWalls
+public import Sandpile.External.RSW.CorridorContact
+
+@[expose] public section
 
 /-!
 # Disjoint corridor walls

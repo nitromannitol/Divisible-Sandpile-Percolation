@@ -1,7 +1,11 @@
-import Sandpile.External.Stopping.WalkApproximateLower
-import Sandpile.External.Stopping.ScaledFloorStart
-import Sandpile.External.Stopping.CompactUniformReduction
-import Sandpile.External.Stopping.ValueJointContinuity
+module
+
+public import Sandpile.External.Stopping.WalkApproximateLower
+public import Sandpile.External.Stopping.ScaledFloorStart
+public import Sandpile.External.Stopping.CompactUniformReduction
+public import Sandpile.External.Stopping.ValueJointContinuity
+
+@[expose] public section
 
 /-!
 # Uniform Brownian lower bounds
@@ -98,7 +102,6 @@ theorem exists_uniform_brownian_le_grid_value
           (Lclt.scaledSite R (X k))) ≤ ε :=
     (le_max_right 0 _).trans ((le_abs_self _).trans he)
   linarith
-
 
 /-- The uniform lower bound in the real-horizon parameterization. -/
 theorem exists_uniform_brownian_le_grid_value_real

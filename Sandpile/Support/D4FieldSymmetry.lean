@@ -1,6 +1,10 @@
-import Sandpile.Support.BallCrossingDefinitions
-import Sandpile.Support.KernelPermutation
-import Sandpile.Law
+module
+
+public import Sandpile.Support.BallCrossingDefinitions
+public import Sandpile.Support.KernelPermutation
+public import Sandpile.Law
+
+@[expose] public section
 
 /-!
 # Coordinate-Permutation Symmetry of the Ball Field
@@ -31,7 +35,6 @@ lemma ballCube_preimage_permute (e : Fin 4 ≃ Fin 4) (r : ℝ) :
   · intro h i
     exact h (e i)
 
-
 /-- The ball Green field of a coordinate-permuted scenery `fun y => ζ (permuteSite e y)`
 at `z` equals the ball Green field of `ζ` at the permuted site `permuteSite e z`, proved
 by rewriting the killed Green kernel via `killedGreen_permute` and reindexing the `tsum`
@@ -56,8 +59,6 @@ lemma ballGreenField_permute (e : Fin 4 ≃ Fin 4) (r : ℕ) (ζ : Site 4 → �
   rw [tsum_congr hstep]
   exact (permuteSite e).toEquiv.tsum_eq
     (fun v : Site 4 => killedGreen (ballCube 0 (r : ℝ)) 0 v * ζ (permuteSite e z + v))
-
-
 
 /-- The i.i.d. law `LatticeProb.iidLaw 4 ν` is invariant under pushforward along the
 coordinate relabelling `fun η x => η (permuteSite e x)`, since `permuteSite e` is a

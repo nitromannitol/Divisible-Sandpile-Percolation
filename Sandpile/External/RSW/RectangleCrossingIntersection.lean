@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.ArcIntersection
-import Sandpile.External.RSW.CenteredGeometry
-import Mathlib.Combinatorics.SimpleGraph.Walk.Decomp
+module
+
+public import Sandpile.External.RSW.ArcIntersection
+public import Sandpile.External.RSW.CenteredGeometry
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Decomp
+
+@[expose] public section
 
 /-!
 # Intersection of lattice rectangle crossings

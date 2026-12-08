@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.PlanarRSWAdjacentReduction
-import Sandpile.External.RSW.AdjacentSixEventProved
+module
+
+public import Sandpile.External.RSW.PlanarRSWAdjacentReduction
+public import Sandpile.External.RSW.AdjacentSixEventProved
+
+@[expose] public section
 
 /-!
 # Planar RSW for positively associated site percolation

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StepWalkCadlag
+module
+
+public import Sandpile.External.Stopping.StepWalkCadlag
+
+@[expose] public section
 
 /-!
 # Filtrations under deterministic time scaling

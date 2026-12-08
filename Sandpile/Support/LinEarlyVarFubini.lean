@@ -1,4 +1,8 @@
-import Sandpile.Support.LinSurvivalMeas
+module
+
+public import Sandpile.Support.LinSurvivalMeas
+
+@[expose] public section
 
 /-! # Early Variance Fubini
 
@@ -82,7 +86,6 @@ theorem integral_mean_eq_mean_integral {α β : Type*} [MeasurableSpace α] [Mea
     · exact (hF.comp (by fun_prop)).aestronglyMeasurable
     · filter_upwards with p
       rw [Real.norm_eq_abs]; exact hFb p.1 p.2
-
 
 /-- **The Fubini step of the early variance expansion.**  For jointly measurable,
 uniformly bounded `F, G`, the covariance of the `ν`- and `ν₂`-integrals of `F` and
@@ -185,6 +188,5 @@ theorem covariance_integral_integral {α β : Type*} [MeasurableSpace α] [Measu
   unfold covariance
   simp_rw [hFc, hGc, hprod]
   rw [hswap]
-
 
 end Sandpile

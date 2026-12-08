@@ -1,6 +1,10 @@
-import Sandpile.Support.D4MembraneAssembly
-import Sandpile.Support.D4MembraneRieszCovariance
-import Sandpile.External.PairedLocalCLTFourProved
+module
+
+public import Sandpile.Support.D4MembraneAssembly
+public import Sandpile.Support.D4MembraneRieszCovariance
+public import Sandpile.External.PairedLocalCLTFourProved
+
+@[expose] public section
 
 /-!
 # Four-dimensional membrane scaling

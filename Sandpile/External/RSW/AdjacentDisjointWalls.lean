@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.AdjacentJoinedWalls
+module
+
+public import Sandpile.External.RSW.AdjacentJoinedWalls
+
+@[expose] public section
 
 /-!
 # Adjacent-scale disjoint walls

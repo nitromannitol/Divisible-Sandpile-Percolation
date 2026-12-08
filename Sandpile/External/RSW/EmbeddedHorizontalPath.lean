@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.HorizontalStripSubpath
-import Sandpile.External.RSW.BondWalk
-import Sandpile.External.RSW.RefinedRectangleAvoidance
+module
+
+public import Sandpile.External.RSW.HorizontalStripSubpath
+public import Sandpile.External.RSW.BondWalk
+public import Sandpile.External.RSW.RefinedRectangleAvoidance
+
+@[expose] public section
 
 /-!
 # Horizontal paths in an embedded rectangle

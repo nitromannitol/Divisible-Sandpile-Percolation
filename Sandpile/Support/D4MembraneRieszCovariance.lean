@@ -1,5 +1,9 @@
-import Sandpile.Support.D4MembraneLogCovariance
-import Sandpile.Support.D4DefectOmega
+module
+
+public import Sandpile.Support.D4MembraneLogCovariance
+public import Sandpile.Support.D4DefectOmega
+
+@[expose] public section
 
 /-!
 # Local Riesz covariance bound for the centered membrane

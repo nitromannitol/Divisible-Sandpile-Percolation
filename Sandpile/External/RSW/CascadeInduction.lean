@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ScaleCompositionProved
+module
+
+public import Sandpile.External.RSW.ScaleCompositionProved
+
+@[expose] public section
 
 /-!
 # Propagation of quasi-crossing estimates

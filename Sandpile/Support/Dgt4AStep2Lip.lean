@@ -1,5 +1,9 @@
-import Sandpile.Support.Dgt4AGaussTailLp
-import Sandpile.Support.LinGaussFactor
+module
+
+public import Sandpile.Support.Dgt4AGaussTailLp
+public import Sandpile.Support.LinGaussFactor
+
+@[expose] public section
 
 /-!
 # The Lipschitz constant of Step 2, case (a)
@@ -82,7 +86,6 @@ theorem exists_abs_avgIterate_innerGreenLp_le (hGH : Sandpile.External.GreenBoun
     mul_le_mul_of_nonneg_right hnorm hgn
   have hCtn : (0 : ℝ) ≤ Real.sqrt Ct := Real.sqrt_nonneg _
   nlinarith [hcs, hmul, hjp, hgn, hCtn]
-
 
 /-- **The Lipschitz constant of Step 2** (`sandpile.tex:5109-5119`):
 `P^j\Cov(V_\infty(\cdot),V_\infty(0))(0)/\Sigma^2\leq Cj^{(4-d)/4}`.  The one-site variance

@@ -1,5 +1,9 @@
-import LatticeProb.Prob.ProductMeasuresAndResampling.Splice
-import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
+module
+
+public import LatticeProb.Prob.ProductMeasuresAndResampling.Splice
+public import LatticeProb.Prob.ProductMeasuresAndResampling.Coordinate
+
+@[expose] public section
 
 /-!
 # Conditional Expectation of a Coordinate Under a Product σ-Algebra

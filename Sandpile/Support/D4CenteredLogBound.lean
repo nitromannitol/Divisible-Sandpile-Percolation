@@ -1,6 +1,10 @@
-import Sandpile.Support.D4LogAverage
-import Sandpile.Support.D4KernelCentering
-import Sandpile.Support.D4OmegaEmbedCovariance
+module
+
+public import Sandpile.Support.D4LogAverage
+public import Sandpile.Support.D4KernelCentering
+public import Sandpile.Support.D4OmegaEmbedCovariance
+
+@[expose] public section
 
 /-!
 # Centered kernels with logarithmic mesh bounds

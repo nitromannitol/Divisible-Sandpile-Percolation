@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.QuantileStoppingVersion
-import Mathlib.Probability.Kernel.Disintegration.StandardBorel
+module
+
+public import Sandpile.External.Stopping.QuantileStoppingVersion
+public import Mathlib.Probability.Kernel.Disintegration.StandardBorel
+
+@[expose] public section
 
 /-!
 # Joint laws of adapted stopping versions

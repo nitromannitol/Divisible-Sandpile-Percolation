@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StepWalkJointMeasurable
+module
+
+public import Sandpile.External.Stopping.StepWalkJointMeasurable
+
+@[expose] public section
 
 /-!
 # Right-continuity of diffusive step walks

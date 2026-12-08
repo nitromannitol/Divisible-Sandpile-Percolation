@@ -1,8 +1,12 @@
-import Mathlib
-import Sandpile.External.MVBE.PerimStein
-import Sandpile.External.MVBE.PerimInner
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeOrthantPerimeter
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.PerimStein
+public import Sandpile.External.MVBE.PerimInner
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeOrthantPerimeter
+
+@[expose] public section
 
 /-!
 # Assembly of the elementary Gaussian perimeter bound for the rounded-orthant class
@@ -77,7 +81,6 @@ theorem perimB_dyadic {α : Type*} [MeasurableSpace α] (ν : Measure α) (N : �
     exact hn
   have h2 : q ^ n ≤ q ^ (n + 1) := pow_le_pow_right₀ hq.le (Nat.le_succ n)
   nlinarith
-
 
 /-- **Open outer band for `N = √(perimN2 h ·)` on the product measure** from (G4): for
 `0 < s < s' ≤ 2 s`, `μ{s < N < s'} ≤ 3 C (s' - s)` when `Ψ(t) ≤ C t`. -/

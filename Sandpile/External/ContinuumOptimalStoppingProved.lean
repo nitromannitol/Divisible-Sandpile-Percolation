@@ -1,7 +1,11 @@
-import Sandpile.External.ContinuumOptimalStopping
-import Sandpile.Support.BrownianValueProcessAdapted
-import Sandpile.Support.BrownianFirstContactMartingale
-import Sandpile.Support.BrownianOptimalityReduction
+module
+
+public import Sandpile.External.ContinuumOptimalStopping
+public import Sandpile.Support.BrownianValueProcessAdapted
+public import Sandpile.Support.BrownianFirstContactMartingale
+public import Sandpile.Support.BrownianOptimalityReduction
+
+@[expose] public section
 
 /-!
 # Brownian optimal stopping, proved

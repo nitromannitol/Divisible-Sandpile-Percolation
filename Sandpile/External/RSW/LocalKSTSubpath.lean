@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.KSTStripSubpath
+module
+
+public import Sandpile.External.RSW.KSTStripSubpath
+
+@[expose] public section
 
 /-!
 # Local KST subpaths

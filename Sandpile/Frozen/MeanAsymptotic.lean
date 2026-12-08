@@ -1,7 +1,11 @@
-import Sandpile.Continuum.Stopping
-import Sandpile.Law
-import Sandpile.External.LocalCLTProved
-import Sandpile.Support.MeanACorollary
+module
+
+public import Sandpile.Continuum.Stopping
+public import Sandpile.Law
+public import Sandpile.External.LocalCLTProved
+public import Sandpile.Support.MeanACorollary
+
+@[expose] public section
 
 /-!
 # Mean and variance asymptotics from the continuum value, below dimension four
@@ -24,7 +28,6 @@ open MeasureTheory ProbabilityTheory Filter Topology
 open scoped NNReal ENNReal
 
 universe u
-
 
 -- FROZEN-STATEMENT-BEGIN
 theorem Sandpile.Frozen.dlt4_mean_asymptotic

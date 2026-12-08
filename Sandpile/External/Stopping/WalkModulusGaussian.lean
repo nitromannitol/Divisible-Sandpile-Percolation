@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.ModulusGrid
-import Sandpile.External.Stopping.WalkGaussianInterval
+module
+
+public import Sandpile.External.Stopping.ModulusGrid
+public import Sandpile.External.Stopping.WalkGaussianInterval
+
+@[expose] public section
 
 /-!
 # Gaussian modulus bound for rescaled walks

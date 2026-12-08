@@ -1,6 +1,10 @@
-import Sandpile.Support.NearOptimalPathStopping
-import Sandpile.Support.StoppedRewardSpatialContinuity
-import Sandpile.Support.BrownianValueContinuity
+module
+
+public import Sandpile.Support.NearOptimalPathStopping
+public import Sandpile.Support.StoppedRewardSpatialContinuity
+public import Sandpile.Support.BrownianValueContinuity
+
+@[expose] public section
 
 /-!
 # Finite near-optimal families

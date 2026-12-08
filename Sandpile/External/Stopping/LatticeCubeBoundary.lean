@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.LatticeCubeGeometry
-import LatticeProb.Graph.Boundary
+module
+
+public import Sandpile.External.Stopping.LatticeCubeGeometry
+public import LatticeProb.Graph.Boundary
+
+@[expose] public section
 
 /-!
 # Scaled lattice cube boundaries

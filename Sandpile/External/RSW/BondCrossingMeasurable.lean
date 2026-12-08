@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.SiteBondCrossing
+module
+
+public import Sandpile.External.RSW.SiteBondCrossing
+
+@[expose] public section
 
 /-!
 # Measurability of bond crossing events

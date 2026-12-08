@@ -1,5 +1,9 @@
-import Sandpile.Support.Dgt4AStep2Lip
-import Sandpile.Support.Dgt4AStep2Horizon
+module
+
+public import Sandpile.Support.Dgt4AStep2Lip
+public import Sandpile.Support.Dgt4AStep2Horizon
+
+@[expose] public section
 
 /-!
 # Step 2 of case (a): the closing Lipschitz-horizon bound
@@ -116,6 +120,5 @@ theorem tendsto_meanOdometer_sq_mul_horizon_lip
         ≤ (K ^ 2 * Real.log n) * (C * (dgt4Horizon d n : ℝ) ^ (-(((d : ℝ) - 4) / 4))) := by
           exact mul_le_mul hsqlog hLip hLipnn (by positivity)
       _ = (C * K ^ 2) * (Real.log n * (dgt4Horizon d n : ℝ) ^ (-(((d : ℝ) - 4) / 4))) := by ring
-
 
 end Sandpile

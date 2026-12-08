@@ -1,6 +1,10 @@
-import Sandpile.External.LSSDomination
-import LatticeProb.Percolation.ProductDomination.Countable
-import LatticeProb.Percolation.Peierls
+module
+
+public import Sandpile.External.LSSDomination
+public import LatticeProb.Percolation.ProductDomination.Countable
+public import LatticeProb.Percolation.Peierls
+
+@[expose] public section
 
 /-!
 # Percolation of high-density dependent fields

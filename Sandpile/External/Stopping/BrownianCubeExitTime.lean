@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.BrownianCubeExit
-import Sandpile.External.Stopping.RegularExitTime
+module
+
+public import Sandpile.External.Stopping.BrownianCubeExit
+public import Sandpile.External.Stopping.RegularExitTime
+
+@[expose] public section
 
 /-!
 # Brownian cube exit times

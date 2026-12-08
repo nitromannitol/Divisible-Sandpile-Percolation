@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeStoppedPathLimit
-import Mathlib.MeasureTheory.Measure.Portmanteau
+module
+
+public import Sandpile.External.Stopping.CubeStoppedPathLimit
+public import Mathlib.MeasureTheory.Measure.Portmanteau
+
+@[expose] public section
 
 /-!
 # Cube constraints under weak convergence

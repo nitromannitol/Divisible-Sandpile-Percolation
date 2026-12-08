@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkBrownianPathLimit
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
+module
+
+public import Sandpile.External.Stopping.WalkBrownianPathLimit
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathCoords
+
+@[expose] public section
 
 /-!
 # Walk invariance principle

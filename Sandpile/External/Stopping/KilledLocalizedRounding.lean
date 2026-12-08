@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.KilledRewardLocalization
+module
+
+public import Sandpile.External.Stopping.KilledRewardLocalization
+
+@[expose] public section
 
 /-!
 # Rounding localized killed rewards

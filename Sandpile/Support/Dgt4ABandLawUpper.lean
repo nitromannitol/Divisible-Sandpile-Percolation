@@ -1,4 +1,8 @@
-import Sandpile.Support.Dgt4ABandLawDensity
+module
+
+public import Sandpile.Support.Dgt4ABandLawDensity
+
+@[expose] public section
 
 /-!
 # Step-1 upper isolation for the band law
@@ -60,7 +64,6 @@ theorem max_neg_sub_le_exp (c z : ℝ) : max (-z - c) 0 ≤ Real.exp (-(z + c)) 
   · rw [max_eq_left h.le, show -(z + c) = -z - c by ring]
     have := Real.add_one_le_exp (-z - c)
     linarith
-
 
 /-- The integrand of the first-moment half of `eq:dgt4-band-upper-isolation`. -/
 def upperExcess (c z : ℝ) : ℝ := max (-z - c) 0
@@ -154,8 +157,6 @@ theorem integral_bandComponent_upperExcess_le {a' θ' : ℝ} {m' : ℕ} (hθ : 0
         (bandComponent_nonneg hθ.le hl1 ha x)
   refine (integral_mono hint hdom hpt).trans (le_of_eq ?_)
   rw [integral_mul_const, integral_bandComponent_eq_one hθ hm hl0 hl1 ha, one_mul]
-
-
 
 /-- **The first-moment half of `eq:dgt4-band-upper-isolation`, as an estimate.**
 Beyond the `k`th band level only the positive summand and the bands above
@@ -275,8 +276,6 @@ theorem integral_upperExcess_bandLaw_le (hw0 : 0 ≤ w0) (hw : ∀ k, 0 ≤ w k)
       exact integral_congr_ae (Filter.Eventually.of_forall fun x => by ring)
   rw [hsplit, hbridge, htail]
   linarith [htaille, hgauss]
-
-
 
 /-- **`eq:dgt4-band-upper-isolation` for the constructed law.** -/
 theorem bandUpperIsolation_law (P : BandParameters) (hA : P.A⁻¹ ≤ P.l1)

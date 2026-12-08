@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CubeStoppedClock
+module
+
+public import Sandpile.External.Stopping.CubeStoppedClock
+
+@[expose] public section
 
 /-!
 # Invariance principle for cube-stopped walks

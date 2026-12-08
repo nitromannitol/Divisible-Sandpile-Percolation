@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeStabilityFromCompleted
-import Sandpile.External.Stopping.ApproximatedCubeValue
+module
+
+public import Sandpile.External.Stopping.CubeStabilityFromCompleted
+public import Sandpile.External.Stopping.ApproximatedCubeValue
+
+@[expose] public section
 
 /-!
 # Cube stability for continuous realizations

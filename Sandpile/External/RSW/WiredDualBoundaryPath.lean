@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.WiredDualCentralBoundary
-import Sandpile.External.RSW.PathLeaf
-import Sandpile.External.RSW.BondWalk
+module
+
+public import Sandpile.External.RSW.WiredDualCentralBoundary
+public import Sandpile.External.RSW.PathLeaf
+public import Sandpile.External.RSW.BondWalk
+
+@[expose] public section
 
 /-!
 # Simple dual paths near wired boundaries

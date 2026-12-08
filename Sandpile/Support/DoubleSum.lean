@@ -1,5 +1,9 @@
-import LatticeProb.Walk.GreenAndPotential.WindowD4
-import LatticeProb.Walk.GreenAndPotential.GreenSq
+module
+
+public import LatticeProb.Walk.GreenAndPotential.WindowD4
+public import LatticeProb.Walk.GreenAndPotential.GreenSq
+
+@[expose] public section
 
 /-!
 # Paired time-step estimates for doubled sums
@@ -29,7 +33,6 @@ theorem sum_time_pair_identity (f : ℕ → ℝ) (t : ℕ) (ht : 1 ≤ t) :
       Finset.sum_Ico_succ_top ht, ih]
     push_cast
     ring
-
 
 /-- The double sum `∑_{a,b<t} f(a+b)` is within `5M` of the singly-weighted sum
 `∑_{1≤s<t} s * f(s)`, given `f` is nonnegative, bounded by `M` at `0`, and bounded by
@@ -96,7 +99,6 @@ theorem double_sum_sub_weighted_bound (f : ℕ → ℝ) (M : ℝ) (hM : 0 ≤ M)
   rw [abs_of_nonneg (by
     linarith [hf 0, Finset.sum_nonneg (fun s (_ : s ∈ Finset.Ico 1 t) => hf s)])]
   linarith
-
 
 /-- Combining `double_sum_sub_weighted_bound` with `sum_time_pair_identity` and a pointwise
 paired approximation `f n + f (n + 1) ≈ A/n^2 * exp (-2q/n)` (error `C/n^3`) bounds the double

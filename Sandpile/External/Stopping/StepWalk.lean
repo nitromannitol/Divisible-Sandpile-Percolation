@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkFloorInterpolation
-import Sandpile.External.Stopping.TimeChange
+module
+
+public import Sandpile.External.Stopping.WalkFloorInterpolation
+public import Sandpile.External.Stopping.TimeChange
+
+@[expose] public section
 
 /-!
 # Step walks and interpolated walks

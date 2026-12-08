@@ -1,6 +1,10 @@
-import Sandpile.External.ContinuumOptimalStopping
-import Sandpile.Support.AugmentedStoppingPayoff
-import Sandpile.Support.StopMeasurable
+module
+
+public import Sandpile.External.ContinuumOptimalStopping
+public import Sandpile.Support.AugmentedStoppingPayoff
+public import Sandpile.Support.StopMeasurable
+
+@[expose] public section
 
 /-!
 # Brownian stopping values under augmentation

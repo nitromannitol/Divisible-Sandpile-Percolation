@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.PlanarRSWArmReduction
-import Sandpile.External.RSW.DualBridgeLong
+module
+
+public import Sandpile.External.RSW.PlanarRSWArmReduction
+public import Sandpile.External.RSW.DualBridgeLong
+
+@[expose] public section
 
 /-!
 # Transferring arm estimates to the dual law

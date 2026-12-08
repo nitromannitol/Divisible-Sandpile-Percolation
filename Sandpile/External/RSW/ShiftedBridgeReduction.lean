@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.BridgeLongComparison
-import Sandpile.External.RSW.DualRotatedProbability
+module
+
+public import Sandpile.External.RSW.BridgeLongComparison
+public import Sandpile.External.RSW.DualRotatedProbability
+
+@[expose] public section
 
 /-!
 # Bridge comparison and shifted dual crossings

@@ -1,4 +1,8 @@
-import Sandpile.Support.CrossFKG
+module
+
+public import Sandpile.Support.CrossFKG
+
+@[expose] public section
 
 /-!
 # The FKG circuit probability of Step 1
@@ -54,7 +58,6 @@ theorem circuit_probability {Ω : Type} [MeasurableSpace Ω] {P : Measure Ω}
     (fun i => upperEvent_crossApprox (X := X) (a i) (b i) (dir i) (lev i)) Finset.univ hc
     (fun i => hcA i)
   simpa using h
-
 
 /-- The circuit probability of the four sides of an annulus, from the FKG
 inequality: the four crossing events are increasing events of the field, each of

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.PathEdgePrefix
-import Sandpile.External.RSW.PathLeaf
+module
+
+public import Sandpile.External.RSW.PathEdgePrefix
+public import Sandpile.External.RSW.PathLeaf
+
+@[expose] public section
 
 /-!
 # Subpaths determined by their edges

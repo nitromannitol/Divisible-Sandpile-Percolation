@@ -1,5 +1,9 @@
-import Sandpile.MainTheorems
-import Sandpile.Frozen.MeanAsymptotic
+module
+
+public import Sandpile.MainTheorems
+public import Sandpile.Frozen.MeanAsymptotic
+
+@[expose] public section
 
 /-!
 # Mean growth without the optimal-stopping input

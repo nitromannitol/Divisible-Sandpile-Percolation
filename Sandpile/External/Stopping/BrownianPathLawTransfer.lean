@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CenteredWalkCoupling
+module
+
+public import Sandpile.External.Stopping.CenteredWalkCoupling
+
+@[expose] public section
 
 /-!
 # Brownian coordinates under a change of path realization

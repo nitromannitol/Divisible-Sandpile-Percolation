@@ -1,7 +1,11 @@
-import LatticeProb.Walk.SimpleRandomWalkKernels.ExteriorDirichlet
-import LatticeProb.Walk.SimpleRandomWalkKernels.Range
-import Sandpile.Walk
-import Sandpile.External.GaussianUpperProved
+module
+
+public import LatticeProb.Walk.SimpleRandomWalkKernels.ExteriorDirichlet
+public import LatticeProb.Walk.SimpleRandomWalkKernels.Range
+public import Sandpile.Walk
+public import Sandpile.External.GaussianUpperProved
+
+@[expose] public section
 
 /-!
 # The hitting probability of the origin and the exterior Dirichlet problem

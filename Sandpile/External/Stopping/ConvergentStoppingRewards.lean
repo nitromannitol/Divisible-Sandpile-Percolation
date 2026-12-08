@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ConditionalStoppingApproximation
+module
+
+public import Sandpile.External.Stopping.ConditionalStoppingApproximation
+
+@[expose] public section
 
 /-!
 # Reward convergence for approximated stopping times

@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Block-scaling arithmetic for level monotonicity
@@ -170,6 +174,5 @@ theorem exists_log_floor_sqrt (Aex : ℕ) :
         ≤ (1/4:ℝ) * Real.log (Real.sqrt ((t:ℝ)/((Aex+1):ℝ))) := hloghalf
     linarith
   linarith
-
 
 end Sandpile

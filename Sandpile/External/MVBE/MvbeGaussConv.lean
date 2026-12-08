@@ -1,5 +1,9 @@
-import Mathlib
-import LatticeProb.Gauss.MultivariateDensity
+module
+
+public import Mathlib
+public import LatticeProb.Gauss.MultivariateDensity
+
+@[expose] public section
 
 /-!
 # Gaussian convolution identities

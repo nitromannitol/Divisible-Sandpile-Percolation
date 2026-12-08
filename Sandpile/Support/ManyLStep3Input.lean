@@ -1,5 +1,9 @@
-import Sandpile.Support.ManyLManyLimits
-import Sandpile.Support.ContLogisticLaw
+module
+
+public import Sandpile.Support.ManyLManyLimits
+public import Sandpile.Support.ContLogisticLaw
+
+@[expose] public section
 
 /-! # Naming Step 3's subsequential-convergence input
 
@@ -87,6 +91,5 @@ theorem dgt4_many_limits_of_step3 (d : ℕ) (hd : 5 ≤ d)
   obtain ⟨ν, hprob, hmean, hvar, hdens, htail⟩ := exists_scenery_law
   exact dgt4_many_limits_of_sub d hd ν hprob hmean hvar hdens htail
     (hstep3 ν hmean hvar hdens htail)
-
 
 end Sandpile.Support

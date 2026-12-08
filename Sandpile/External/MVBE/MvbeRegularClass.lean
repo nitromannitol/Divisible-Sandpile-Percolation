@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Regular classes of sets (Raic's (A1)-(A8)) and the class of rounded orthants

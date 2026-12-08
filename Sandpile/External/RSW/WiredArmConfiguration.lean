@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.WiredArm
+module
+
+public import Sandpile.External.RSW.WiredArm
+
+@[expose] public section
 
 /-!
 # Wired boundary configurations for arms

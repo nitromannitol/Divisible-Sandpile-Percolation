@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkBrownianLowerLimit
-import Sandpile.External.Stopping.WalkVaryingHorizon
-import Sandpile.External.Stopping.ValueHorizonContinuity
+module
+
+public import Sandpile.External.Stopping.WalkBrownianLowerLimit
+public import Sandpile.External.Stopping.WalkVaryingHorizon
+public import Sandpile.External.Stopping.ValueHorizonContinuity
+
+@[expose] public section
 
 /-!
 # Brownian lower bound at varying horizons

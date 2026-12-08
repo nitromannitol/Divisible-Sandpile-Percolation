@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.SideWalkSubpath
-import Sandpile.External.RSW.WallGluing
+module
+
+public import Sandpile.External.RSW.SideWalkSubpath
+public import Sandpile.External.RSW.WallGluing
+
+@[expose] public section
 
 /-!
 # Side-walk alternatives for quasi-crossings

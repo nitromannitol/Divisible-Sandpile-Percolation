@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkBlockCLT
-import Sandpile.External.Stopping.IndependentBlocks
-import Sandpile.External.Stopping.IndependentLimits
+module
+
+public import Sandpile.External.Stopping.WalkBlockCLT
+public import Sandpile.External.Stopping.IndependentBlocks
+public import Sandpile.External.Stopping.IndependentLimits
+
+@[expose] public section
 
 /-!
 # Joint central limit theorem for walk increment blocks

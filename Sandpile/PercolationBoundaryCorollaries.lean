@@ -1,5 +1,9 @@
-import Sandpile.PercolationCorollaries
-import Sandpile.External.ExteriorBoundaryConnectedProved
+module
+
+public import Sandpile.PercolationCorollaries
+public import Sandpile.External.ExteriorBoundaryConnectedProved
+
+@[expose] public section
 
 /-! # Percolation without the exterior-boundary assumption -/
 

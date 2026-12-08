@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.RefinedWiredBoundaryCut
-import Sandpile.External.RSW.RefinedWiredWallIntersection
+module
+
+public import Sandpile.External.RSW.RefinedWiredBoundaryCut
+public import Sandpile.External.RSW.RefinedWiredWallIntersection
+
+@[expose] public section
 
 /-!
 # A dual bridge meeting all walls

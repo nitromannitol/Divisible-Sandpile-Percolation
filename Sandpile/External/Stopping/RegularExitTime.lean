@@ -1,5 +1,9 @@
-import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExit
-import Mathlib
+module
+
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExit
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Identification of a regular exit time

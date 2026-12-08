@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.Association
+module
+
+public import Sandpile.External.RSW.Association
+
+@[expose] public section
 
 /-!
 # Probability bound for a quasi-crossing cascade

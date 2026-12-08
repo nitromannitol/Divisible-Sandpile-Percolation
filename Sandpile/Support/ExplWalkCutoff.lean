@@ -1,6 +1,10 @@
-import Sandpile.Support.ExplDyadic
-import Sandpile.External.MaxDisplacementProved
-import Sandpile.Support.ContCoeffCoarse
+module
+
+public import Sandpile.Support.ExplDyadic
+public import Sandpile.External.MaxDisplacementProved
+public import Sandpile.Support.ContCoeffCoarse
+
+@[expose] public section
 
 /-!
 # The Walk Cutoff Error
@@ -42,7 +46,6 @@ open scoped NNReal ENNReal
 namespace Sandpile
 
 variable {d : ℕ}
-
 
 /-- The Euclidean norm of the difference of two scaled sites is the lattice distance
 divided by the scale. -/
@@ -131,7 +134,6 @@ theorem walkLaw_real_displacement_le (hd : 1 ≤ d) {C₀ c₀ : ℝ} (hC₀ : 0
     _ ≤ C₀ * Real.exp (-(c₀ * (r * R) ^ 2 / (4 * (m : ℝ)))) :=
         mul_le_mul_of_nonneg_left hexp hC₀.le
 
-
 /-- **The walk reaches the `j`-th dyadic annulus about the origin with a Gaussian
 probability.**  From a start of scaled norm at most `ρ`, reaching norm `2^jA` means moving
 `2^jA - ρ`, which is at least half of `2^jA` once `2ρ ≤ A`.  The constants depend only on
@@ -199,7 +201,6 @@ theorem exists_walk_annulus_reach_bound (d : ℕ) (hd : 1 ≤ d) :
       ≤ C₀ * Real.exp (-(c₀ * (r * R) ^ 2 / (4 * (m : ℝ)))) := le_trans hmono hbase
     _ ≤ C₀ * Real.exp (-(c₀ / 16 * (2 ^ j * A) ^ 2 / T)) :=
         mul_le_mul_of_nonneg_left hexp hC₀.le
-
 
 /-- **The dyadic sum of `sandpile.tex:1908-1921`, on the walk.**  A reward bounded on the
 `j`-th dyadic annulus by `K (2^{j+1}A)^p`, and a Gaussian tail for reaching that annulus,
@@ -273,7 +274,6 @@ theorem exists_walk_cutoff_error (d : ℕ) (hd : 1 ≤ d) (p : ℕ) {K T ε : �
   have hA4 : (4 : ℝ) ≤ A := le_trans (le_max_right _ _) hA
   exact hA₀ A hAA₀ x R n τ F hmeas hconf hV
     (fun j => hreach T hT R hR x ρ A hρ hxρ hρA hA4 m hm hmT τ hτ j) hint
-
 
 /-- The Euclidean site distance is at most `d` times the box distance, because each
 coordinate difference is at most the box distance. -/
@@ -369,8 +369,6 @@ theorem exists_walk_cutoff_error_of_annulus_bound (d : ℕ) (hd : 1 ≤ d) (p : 
   exact hA₀ A hA R hR x ρ hρ hxρ hρA m n hm hmT τ hτ F hmeas hconf
     (fun X j _ => hV X j) hint
 
-
-
 /-- The event that the scaled walk has reached a given radius when it stops is measurable: a
 bounded stopping time and the position at it are settled by the positions up to the bound. -/
 theorem measurableSet_reach_stopped (R c : ℝ) {τ : (ℕ → Site d) → ℕ}
@@ -435,8 +433,6 @@ theorem integrable_cutoff_error_of_bound (hd : 1 ≤ d) (x : Site d) (R A M : �
   rw [Real.norm_eq_abs, abs_of_nonneg hnn]
   nlinarith
 
-
-
 /-- The integrand of the cutoff error is integrable whenever the stopped reward is, because
 the complement of the cutoff has values in `[0,1]`. -/
 theorem integrable_cutoff_error_of_integrable (x : Site d) (R A : ℝ)
@@ -499,6 +495,5 @@ theorem exists_walk_cutoff_stoppingSup_gap (d : ℕ) (hd : 1 ≤ d) (p : ℕ) {K
     (fun j => measurableSet_reach_stopped R (2 ^ j * A) hτ hτm)
     (fun X j hj => hV τ hτm X j hj)
     (integrable_cutoff_error_of_integrable x R A hτ hτm F (hmeasF τ hτ hτm) (hF τ hτ hτm))
-
 
 end Sandpile

@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.MeasurableSpace.Constructions
-import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
+module
+
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.Metric
+
+@[expose] public section
 
 /-!
 # Measurable selection from finitely many balls

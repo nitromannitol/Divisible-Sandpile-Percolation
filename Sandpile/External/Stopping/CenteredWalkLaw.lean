@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.CenteredWalkDecode
-import Sandpile.External.Stopping.WalkBrownianInvariance
-import LatticeProb.Walk.SimpleRandomWalkKernels.Range
+module
+
+public import Sandpile.External.Stopping.CenteredWalkDecode
+public import Sandpile.External.Stopping.WalkBrownianInvariance
+public import LatticeProb.Walk.SimpleRandomWalkKernels.Range
+
+@[expose] public section
 
 /-!
 # Law of the centered interpolated walk

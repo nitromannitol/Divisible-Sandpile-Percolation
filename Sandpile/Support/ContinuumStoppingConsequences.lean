@@ -1,7 +1,11 @@
-import Sandpile.Support.BrownianScalingLimitUnconditional
-import Sandpile.Support.ContinuumValueSelfSimilarUnconditional
-import Sandpile.Support.MeanAsymptoticUnconditional
-import Sandpile.Support.MeanGrowthLowUnconditional
+module
+
+public import Sandpile.Support.BrownianScalingLimitUnconditional
+public import Sandpile.Support.ContinuumValueSelfSimilarUnconditional
+public import Sandpile.Support.MeanAsymptoticUnconditional
+public import Sandpile.Support.MeanGrowthLowUnconditional
+
+@[expose] public section
 
 /-!
 # Consequences of continuum stopping stability

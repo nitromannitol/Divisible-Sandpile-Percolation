@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CausalCubeJointLawReward
-import Sandpile.External.Stopping.CubeWalkParameterizedClock
+module
+
+public import Sandpile.External.Stopping.CausalCubeJointLawReward
+public import Sandpile.External.Stopping.CubeWalkParameterizedClock
+
+@[expose] public section
 
 /-!
 # Cube-killed rewards of weak walk-clock limits

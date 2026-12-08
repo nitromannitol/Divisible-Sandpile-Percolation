@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.BrownianIntervalCharacteristic
+module
+
+public import Sandpile.External.Stopping.BrownianIntervalCharacteristic
+
+@[expose] public section
 
 /-!
 # Brownian interval characteristic functions at arbitrary arguments

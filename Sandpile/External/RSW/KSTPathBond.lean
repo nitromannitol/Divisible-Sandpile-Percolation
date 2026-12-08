@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.KSTPathEdges
+module
+
+public import Sandpile.External.RSW.KSTPathEdges
+
+@[expose] public section
 
 /-!
 # Bond configurations supported on a path

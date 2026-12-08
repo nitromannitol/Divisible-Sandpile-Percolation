@@ -1,12 +1,16 @@
-import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
-import Sandpile.Continuum.DomainSobolev.Lattice
-import Sandpile.Support.Dgt4ALinNegSobolev
-import Sandpile.Continuum.DomainSobolev.Comparison
-import Sandpile.Frozen.DGT4LinearizationFromSurvival
-import Sandpile.Support.LinStep3Core
-import Sandpile.Continuum.DomainSobolev.GraphCharts
-import Sandpile.External.RellichKondrachovNegSobolevProved
-import Sandpile.Support.LatticePairingSobolevMeasurable
+module
+
+public import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
+public import Sandpile.Continuum.DomainSobolev.Lattice
+public import Sandpile.Support.Dgt4ALinNegSobolev
+public import Sandpile.Continuum.DomainSobolev.Comparison
+public import Sandpile.Frozen.DGT4LinearizationFromSurvival
+public import Sandpile.Support.LinStep3Core
+public import Sandpile.Continuum.DomainSobolev.GraphCharts
+public import Sandpile.External.RellichKondrachovNegSobolevProved
+public import Sandpile.Support.LatticePairingSobolevMeasurable
+
+@[expose] public section
 
 /-! # The linearization error in the domain Sobolev norm -/
 

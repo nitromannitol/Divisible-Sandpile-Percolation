@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.RightFiltrationApproximation
+module
+
+public import Sandpile.External.Stopping.RightFiltrationApproximation
+
+@[expose] public section
 
 /-!
 # Stopping clocks from adapted thresholds

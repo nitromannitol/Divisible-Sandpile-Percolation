@@ -1,5 +1,9 @@
-import Sandpile.Continuum.Sobolev
-import LatticeProb.Analysis.Sobolev.RellichKondrachovNegSobolev
+module
+
+public import Sandpile.Continuum.Sobolev
+public import LatticeProb.Analysis.Sobolev.RellichKondrachovNegSobolev
+
+@[expose] public section
 
 /-!
 # Rellich-Kondrachov negative-Sobolev embedding

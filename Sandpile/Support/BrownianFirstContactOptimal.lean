@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianApproxContactOptimality
-import Sandpile.Support.ContinuousApproxContact
-import Sandpile.Support.StoppedProcessConvergence
+module
+
+public import Sandpile.Support.BrownianApproxContactOptimality
+public import Sandpile.Support.ContinuousApproxContact
+public import Sandpile.Support.StoppedProcessConvergence
+
+@[expose] public section
 
 /-!
 # Optimality of Brownian first contact

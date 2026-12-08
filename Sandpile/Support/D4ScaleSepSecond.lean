@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The lattice-count bound and the second scale-separation majorant
@@ -37,7 +41,6 @@ theorem scale_sep_nR_le (α : ℝ) (hα : 2 < α) (R : ℝ) (hR : 2 ≤ R) :
   have hN2 : R * Real.sqrt (⌊R ^ α⌋₊ : ℝ) ≤ R * R ^ (α / 2) :=
     mul_le_mul_of_nonneg_left h1 (le_of_lt hR0)
   exact le_trans hN1 (le_trans hN2 (le_of_eq hN3))
-
 
 /-- **The second scale-separation majorant** (`sandpile.tex:3334-3336`): under the side condition
 `n_R ≤ t_R/2`, `n_R log²(t_R+2)/(t_R-n_R) ≤ 8 log²(R^α+2)/R^{α/2-1}`, using the bound

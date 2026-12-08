@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.BridgePieceSymmetry
-import Sandpile.External.RSW.TopConnectedPath
+module
+
+public import Sandpile.External.RSW.BridgePieceSymmetry
+public import Sandpile.External.RSW.TopConnectedPath
+
+@[expose] public section
 
 /-!
 # Reflection in the horizontal axis

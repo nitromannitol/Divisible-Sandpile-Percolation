@@ -1,5 +1,9 @@
-import Sandpile.External.ExteriorBoundaryConnected
-import LatticeProb.Lattice.Planar.ExteriorBoundaryConnected
+module
+
+public import Sandpile.External.ExteriorBoundaryConnected
+public import LatticeProb.Lattice.Planar.ExteriorBoundaryConnected
+
+@[expose] public section
 
 /-! # Exterior-boundary connectivity -/
 

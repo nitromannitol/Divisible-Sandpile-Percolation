@@ -1,6 +1,10 @@
-import Mathlib
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeClassLayer
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeClassLayer
+
+@[expose] public section
 
 /-!
 # Image classes under a linear map (Raic, Lemma 2.3, with the correction D-b)
@@ -284,7 +288,6 @@ theorem mvbeImage_a8_gradient_sub_le [NeZero m] :
         have h2 := mul_le_mul_of_nonneg_left h1 C.kappa_nonneg
         linarith
 
-
 end Fields
 
 /-- **The image class** (Raič, Lemma 2.3, with the normalisation `‖T⁻¹‖`).  For a regular class `C` and a continuous linear equivalence `T` of `ℝ^m`,
@@ -388,8 +391,6 @@ theorem mvbe_norm_le_adjoint
 
 end Perimeter
 
-
-
 section PerimeterBound
 
 variable {m : ℕ} [NeZero m] {κ : ℝ}
@@ -487,7 +488,6 @@ theorem MvbeRegularClass.imageCLE_gammaStar_le (C : MvbeRegularClass m κ)
     exact le_rfl
 
 end PerimeterBound
-
 
 section MatrixImage
 

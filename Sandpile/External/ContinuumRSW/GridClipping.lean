@@ -1,5 +1,9 @@
-import Sandpile.External.ContinuumRSW.GridApproximation
-import Sandpile.Support.CrossVertex
+module
+
+public import Sandpile.External.ContinuumRSW.GridApproximation
+public import Sandpile.Support.CrossVertex
+
+@[expose] public section
 
 /-!
 # Grid crossings with a non-aligned face

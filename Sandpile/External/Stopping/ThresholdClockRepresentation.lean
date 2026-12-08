@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.AdaptedThresholdClock
+module
+
+public import Sandpile.External.Stopping.AdaptedThresholdClock
+
+@[expose] public section
 
 /-!
 # Countable representations of stopping clocks

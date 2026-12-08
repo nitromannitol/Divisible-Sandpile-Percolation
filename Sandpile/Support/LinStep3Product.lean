@@ -1,4 +1,8 @@
-import Sandpile.Support.LinStep2Split
+module
+
+public import Sandpile.Support.LinStep2Split
+
+@[expose] public section
 
 /-! # Step 3 threshold-product bookkeeping
 
@@ -174,7 +178,6 @@ theorem card_inter_image_le_pairs (i j : ℕ) (X Y : ℕ → ι) :
       have : rz z1 = rz z2 := congrArg Prod.fst heq
       rw [← hr1, ← hr2, this]
   exact_mod_cast hcard
-
 
 /-- **Step 3 in the shape `eq:dgt4-positive-path-covariance` needs.**  With every threshold
 at most `c`, the two products differ by at most `2c` times the number of shared time pairs. -/

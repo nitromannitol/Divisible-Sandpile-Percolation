@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualRotatedCrossing
-import Sandpile.External.RSW.DualFieldLaw
+module
+
+public import Sandpile.External.RSW.DualRotatedCrossing
+public import Sandpile.External.RSW.DualFieldLaw
+
+@[expose] public section
 
 /-!
 # Rotated dual crossing probabilities

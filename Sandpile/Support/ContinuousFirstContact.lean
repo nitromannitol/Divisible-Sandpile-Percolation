@@ -1,4 +1,8 @@
-import LatticeProb.Prob.UpcrossingsAndWilliamsDecomposition.StopFunctionalHit
+module
+
+public import LatticeProb.Prob.UpcrossingsAndWilliamsDecomposition.StopFunctionalHit
+
+@[expose] public section
 
 /-!
 # First contact of a continuous adapted process

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkJointBlockCLT
+module
+
+public import Sandpile.External.Stopping.WalkJointBlockCLT
+
+@[expose] public section
 
 /-!
 # Joint limits of diffusively scaled increment blocks

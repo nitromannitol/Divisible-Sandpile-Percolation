@@ -1,6 +1,10 @@
-import LatticeProb.Prob.MomentInequalities.WeightedConc
-import Sandpile.Support.Norms
-import Sandpile.Support.ExitAverage
+module
+
+public import LatticeProb.Prob.MomentInequalities.WeightedConc
+public import Sandpile.Support.Norms
+public import Sandpile.Support.ExitAverage
+
+@[expose] public section
 
 /-! # Exit-Averaged Concentration in Dimension Four
 

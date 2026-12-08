@@ -1,7 +1,11 @@
-import Sandpile.External.BallGreenBounds
-import Sandpile.External.GreenBoundsHighProved
-import Sandpile.Support.ExitGreen
-import Sandpile.Support.NearKernel
+module
+
+public import Sandpile.External.BallGreenBounds
+public import Sandpile.External.GreenBoundsHighProved
+public import Sandpile.Support.ExitGreen
+public import Sandpile.Support.NearKernel
+
+@[expose] public section
 
 /-!
 # The ball-killed Green estimates, proved
@@ -2138,7 +2142,6 @@ theorem survival_summable (r : ℕ) :
 
 end Sandpile.External
 
-
 namespace Sandpile.External
 
 /-- Splitting the tail sum of `survival` at index `(N+j)/2` into even and odd `j` and using
@@ -2204,7 +2207,6 @@ theorem survival_tsum_halfShift_le
     _ = 2 * (∑' t : ℕ, g t) := by ring
 
 end Sandpile.External
-
 
 namespace Sandpile.External
 
@@ -3311,7 +3313,6 @@ theorem geodesicPath_succ_eq_add_or_sub_unit (w : Sandpile.Site 4) {k : ℕ}
   · exact ⟨i, Or.inl (by rw [geodesicPath_succ, towardStep, hi])⟩
   · exact ⟨i, Or.inr (by rw [geodesicPath_succ, towardStep, hi]; abel)⟩
 
-
 /-- A coordinate unit vector has Euclidean norm at most (in fact equal to) `1`. -/
 theorem latticeNorm_unit_le (i : Fin 4) :
     BallGreen.latticeNorm (LatticeProb.unit i) ≤ 1 := by
@@ -3419,7 +3420,6 @@ theorem sum_killedGreen_unit_diff_shell_le
     · rw [Set.indicator_of_notMem hS]
   rw [tsum_eq_sum hzero] at h4'
   exact h4'
-
 
 /-- Decomposing the tail region `|u| ≥ T` into dyadic annuli and applying
 `sum_killedGreen_unit_diff_shell_le` to each, then summing the resulting geometric series,
@@ -3650,7 +3650,6 @@ theorem tsum_killedGreen_unit_diff_tail_le
       _ = 8 * C₄ / (T : ℝ) ^ 2 := by ring
   rw [tsum_eq_sum hballzero]
   exact hsum_point.trans (hsum_shell.trans hsum_geom)
-
 
 /-- The `ℓ¹` norm is at most twice the Euclidean norm on `Sandpile.Site 4`, by Cauchy-Schwarz
 applied to the four coordinates. -/

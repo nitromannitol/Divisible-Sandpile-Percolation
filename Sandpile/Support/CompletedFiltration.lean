@@ -1,4 +1,8 @@
-import Sandpile.Support.StoppingTimeRepresentative
+module
+
+public import Sandpile.Support.StoppingTimeRepresentative
+
+@[expose] public section
 
 /-!
 # Completion of filtrations

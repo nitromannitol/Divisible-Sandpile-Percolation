@@ -1,8 +1,12 @@
-import Sandpile.Support.ManyLReindex
-import Sandpile.Support.ManyLMeasureBridge
-import Sandpile.Support.ContDGT4Membrane
-import Sandpile.Support.TightWeightedMembrane
-import Sandpile.Frozen.WeightedMembraneLimit
+module
+
+public import Sandpile.Support.ManyLReindex
+public import Sandpile.Support.ManyLMeasureBridge
+public import Sandpile.Support.ContDGT4Membrane
+public import Sandpile.Support.TightWeightedMembrane
+public import Sandpile.Frozen.WeightedMembraneLimit
+
+@[expose] public section
 
 /-!
 # Step-3 subsequential convergence for the many-limits theorem
@@ -23,7 +27,6 @@ open scoped ENNReal NNReal
 namespace Sandpile.Support
 
 open Sandpile Sandpile.Continuum
-
 
 open Sandpile Sandpile.Continuum
 
@@ -130,9 +133,6 @@ theorem dgt4_subseq_pairing
   exact tendstoInDistribution_of_sub_tendstoInMeasure P (fun L => O (g L)) (fun L => W (g L)) _
     hWlim hmeasure (fun L => (hOmem (g L)).aestronglyMeasurable.aemeasurable)
 
-
-
-
 open Sandpile Sandpile.Continuum
 
 /-- **Tightness of the rescaled centred odometer along a subsequence.**  The
@@ -153,7 +153,6 @@ theorem dgt4_odometer_tight_subseq
               Sandpile.meanOdometer (Sandpile.centeredMassLaw d ν) ⌊g L ^ 2 * T⌋₊) φ) := by
   have h := dgt4_odometer_tight hGreenHigh hBesov hd ν hsq hpos T hT s hs
   exact Sandpile.Support.TightInNegSobolev.comp_atTop h hg1
-
 
 /-- **The Step-3 subsequential convergence of `thm:dgt4-many-limits`.**  Along a
 subsequence `g = Rseq ∘ kl` tending to infinity, the linearization of the
@@ -199,6 +198,5 @@ theorem dgt4_subsequential_convergence
       (Sandpile.Continuum.weightedMembraneCov d (variance (id : ℝ → ℝ) ν) κ T) := by
   refine ⟨fun φ hφ => dgt4_subseq_pairing d hd ν hsq κ T g q hlin hW φ hφ, ?_⟩
   exact dgt4_odometer_tight_subseq d hGreenHigh hBesov hd ν hsq hpos T hT s hs g hg1
-
 
 end Sandpile.Support

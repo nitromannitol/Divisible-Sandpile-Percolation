@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkCubeStepLowerValue
-import Sandpile.External.Stopping.CompactRewardTranslation
+module
+
+public import Sandpile.External.Stopping.WalkCubeStepLowerValue
+public import Sandpile.External.Stopping.CompactRewardTranslation
+
+@[expose] public section
 
 /-!
 # Lower cube bounds for lattice grid rewards

@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.RandomizedRightCubeValue
-import Sandpile.External.Stopping.TranslatedRandomizedCubeConstraint
-import Sandpile.External.Stopping.PathClockCausality
+module
+
+public import Sandpile.External.Stopping.RandomizedRightCubeValue
+public import Sandpile.External.Stopping.TranslatedRandomizedCubeConstraint
+public import Sandpile.External.Stopping.PathClockCausality
+
+@[expose] public section
 
 /-!
 # Translated cube rewards of randomized joint laws

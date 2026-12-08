@@ -1,6 +1,10 @@
-import Sandpile.Support.ExplDyadic
-import Sandpile.Support.ExplBallExit
-import Sandpile.Support.StopMeasurable
+module
+
+public import Sandpile.Support.ExplDyadic
+public import Sandpile.Support.ExplBallExit
+public import Sandpile.Support.StopMeasurable
+
+@[expose] public section
 
 /-! # The Brownian dyadic-annulus cutoff error
 
@@ -270,7 +274,6 @@ theorem exists_brownianDiscount_cutoff_gap_of_growth (d : ℕ) (p : ℕ) {K T ε
     _ ≤ K * (2 * (2 ^ (j + 1) * A)) ^ p := mul_le_mul_of_nonneg_left hstep hK
     _ = K * 2 ^ p * (2 ^ (j + 1) * A) ^ p := by rw [hpow]; ring
 
-
 /-- **The event that the stopped motion has reached a given radius is measurable**, which is
 the side condition of `exists_brownian_cutoff_error` at every dyadic radius.  A bounded
 stopping time of the motion's natural filtration is measurable as soon as the motion is, and
@@ -282,6 +285,5 @@ theorem measurableSet_reach_brownian {Ω : Type*} [MeasurableSpace Ω]
     MeasurableSet {ω | c ≤ ‖B (τ ω) ω‖} :=
   ((measurable_stopped_position hm hc
     (hτ.measurable (fun t => (hm t).stronglyMeasurable))).norm) measurableSet_Ici
-
 
 end Sandpile.Continuum

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.KSTPathRestriction
-import Sandpile.External.RSW.QuasiCascadeCover
+module
+
+public import Sandpile.External.RSW.KSTPathRestriction
+public import Sandpile.External.RSW.QuasiCascadeCover
+
+@[expose] public section
 
 /-!
 # Subpaths under restriction

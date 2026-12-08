@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.UnorientedCascadeCover
-import Sandpile.External.RSW.QuasiCascadeProbability
+module
+
+public import Sandpile.External.RSW.UnorientedCascadeCover
+public import Sandpile.External.RSW.QuasiCascadeProbability
+
+@[expose] public section
 
 /-!
 # The unoriented quasi-crossing cascade

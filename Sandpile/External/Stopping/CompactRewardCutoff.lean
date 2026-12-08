@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CompactRewardModulus
-import Mathlib.Topology.UrysohnsLemma
+module
+
+public import Sandpile.External.Stopping.CompactRewardModulus
+public import Mathlib.Topology.UrysohnsLemma
+
+@[expose] public section
 
 /-!
 # Compactly supported reward cutoffs

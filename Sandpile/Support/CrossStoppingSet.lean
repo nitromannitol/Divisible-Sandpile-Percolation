@@ -1,7 +1,11 @@
-import Mathlib.Probability.Independence.Basic
-import Mathlib.Probability.Independence.Integration
-import Mathlib.MeasureTheory.Measure.Tilted
-import Mathlib.InformationTheory.KullbackLeibler.Basic
+module
+
+public import Mathlib.Probability.Independence.Basic
+public import Mathlib.Probability.Independence.Integration
+public import Mathlib.MeasureTheory.Measure.Tilted
+public import Mathlib.InformationTheory.KullbackLeibler.Basic
+
+@[expose] public section
 
 /-!
 # Adaptive Cameron–Martin comparison for stopping sets
@@ -104,7 +108,6 @@ theorem integrable_finset_prod_and_integral [IsProbabilityMeasure P]
       rw [hind.integral_fun_mul_eq_mul_integral (hfi j).aestronglyMeasurable
         ih.1.aestronglyMeasurable, hf1 j, ih.2, mul_one]
 
-
 /-- `S` is a stopping set for the independent family `G`: the event that the set of
 revealed coordinates is exactly `A` is decided by the coordinates in `A`. -/
 def IsIndepStoppingSet {Ω ι : Type*} (G : ι → MeasurableSpace Ω) (S : Ω → Finset ι) : Prop :=
@@ -115,7 +118,6 @@ membership in `E` is decided by the coordinates in `A`. -/
 def IndepBlockDecides {Ω ι : Type*} (G : ι → MeasurableSpace Ω) (S : Ω → Finset ι)
     (E : Set Ω) : Prop :=
   ∀ A : Finset ι, MeasurableSet[indepAlg G (A : Set ι)] (E ∩ {ω | S ω = A})
-
 
 omit mΩ in
 /-- The event that a coordinate `i` is not revealed by the stopping set `S` is measurable for

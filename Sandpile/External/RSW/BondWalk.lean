@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualCrossing
-import Mathlib.Combinatorics.SimpleGraph.Walk.Decomp
+module
+
+public import Sandpile.External.RSW.DualCrossing
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Decomp
+
+@[expose] public section
 
 /-!
 # Open subwalks

@@ -1,4 +1,8 @@
-import Sandpile.Support.Dgt4ABandDensity
+module
+
+public import Sandpile.Support.Dgt4ABandDensity
+
+@[expose] public section
 
 /-!
 # The one-site law as a measure
@@ -95,7 +99,6 @@ theorem bandLaw_apply (hw0 : 0 ≤ w0) (hw : ∀ k, 0 ≤ w k) (hθ : ∀ k, 0 �
     · exact Filter.Eventually.of_forall fun x =>
         mul_nonneg (hw k) (bandComponent_nonneg (hθ k) hl1 (ha k) x)
 
-
 /-- **The one-site law is a probability measure.** -/
 theorem isProbabilityMeasure_bandLaw (hw0 : 0 ≤ w0) (hw : ∀ k, 0 ≤ w k) (hθ : ∀ k, 0 < θ k)
     (hl0 : 0 < l1) (hl1 : l1 < 1) (ha : ∀ k, 0 < a k) (hm : ∀ k, 0 < m k)
@@ -147,7 +150,6 @@ lemma bandLaw_Iio (s : ℝ) :
     _ ≤ bandLaw w0 mu v l1 a w θ m (Iio s) + bandLaw w0 mu v l1 a w θ m {s} := measure_union_le _ _
     _ = bandLaw w0 mu v l1 a w θ m (Iio s) := by rw [hsing, add_zero]
 
-
 /-- **The law has a strictly positive `C^∞` density**, one of the four analytic
 clauses the scenery of `thm:dgt4-many-limits` must satisfy. -/
 theorem exists_density_bandLaw (hw0 : 0 < w0) (hv : v ≠ 0) (hθ : ∀ k, 0 ≤ θ k)
@@ -159,8 +161,6 @@ theorem exists_density_bandLaw (hw0 : 0 < w0) (hv : v ≠ 0) (hθ : ∀ k, 0 ≤
   ⟨bandLawDensity w0 mu v l1 a w θ m,
     fun z => bandLawDensity_pos hw0 hv hθ hw hl1 ha z,
     contDiff_bandLawDensity hl0 hl1 ha hm hatop, rfl⟩
-
-
 
 /-- The summands of the density, indexed so that the positive summand is the
 zeroth one. -/
@@ -215,6 +215,5 @@ theorem integral_bandLaw {h : ℝ → ℝ} (hw0 : 0 ≤ w0) (hw : ∀ k, 0 ≤ w
     exact norm_integral_le_integral_norm _
   rw [hsumI.tsum_eq_zero_add]
   rfl
-
 
 end Sandpile.Support

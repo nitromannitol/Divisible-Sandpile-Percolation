@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StepWalkAldous
+module
+
+public import Sandpile.External.Stopping.StepWalkAldous
+
+@[expose] public section
 
 /-!
 # Stopping times of the step walk

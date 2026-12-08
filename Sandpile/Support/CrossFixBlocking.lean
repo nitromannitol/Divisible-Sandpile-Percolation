@@ -1,5 +1,9 @@
-import Sandpile.Support.CrossGrid
-import Sandpile.Support.CrossBlocking
+module
+
+public import Sandpile.Support.CrossGrid
+public import Sandpile.Support.CrossBlocking
+
+@[expose] public section
 
 /-!
 # Transferring a connected set to a nearest-neighbour lattice walk
@@ -338,7 +342,6 @@ theorem exists_lattice_walk_of_connected_superlevel
     Metric.mem_thickening_iff.mpr ⟨u, huΓ, by linarith⟩
   exact le_of_lt (hδsub hmem)
 
-
 /-- The transfer of a positive crossing to a lattice walk: a compact connected
 set on which the continuous field is positive, joining two points of a
 rectangle, carries a nearest-neighbour lattice walk of some mesh whose grid
@@ -372,7 +375,6 @@ theorem exists_lattice_walk_of_crosses_nonpos {X : Sandpile.Continuum.Space 2 �
     simpa using hp j hj
   exact neg_le_neg_iff.mp h
 
-
 /-- The arm gives a nearest-neighbour left-right lattice walk of the rectangle:
 a compact connected set on which the field is positive, joining the left side of
 a lattice rectangle to its right side, carries such a walk whose grid points all
@@ -386,7 +388,6 @@ theorem exists_leftRight_walk_of_arm {X : Sandpile.Continuum.Space 2 → ℝ}
     ∃ (t : ℝ) (p : (lattice 2).Walk (roundSite t x) (roundSite t y)),
       0 < t ∧ ∀ j ≤ p.length, -η ≤ X (gridPt t (p.getVert j)) :=
   Sandpile.Support.exists_lattice_walk_of_crosses hX hΓc hΓn hΓ hη hx hy
-
 
 /-- The blocking of the arm by the circuit, in the sign the arm bound uses: a
 left-right nearest-neighbour lattice walk of a lattice rectangle on which the

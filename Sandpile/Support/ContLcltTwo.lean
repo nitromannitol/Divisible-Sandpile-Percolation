@@ -1,4 +1,8 @@
-import Sandpile.Support.ContLcltStep
+module
+
+public import Sandpile.Support.ContLcltStep
+
+@[expose] public section
 
 /-!
 # The local central limit theorem for a double time sum with two weights
@@ -301,6 +305,5 @@ theorem tendsto_scaled_time_sum_of_localCLT'
   filter_upwards [eventually_gt_atTop (0:ℝ)] with R hR
   rw [hAdef, hFdef]
   exact (scaled_time_sum_eq_filter' hR T g₁ g₂ (X R) (Y R)).symm
-
 
 end Sandpile.Support

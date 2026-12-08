@@ -1,5 +1,9 @@
-import Sandpile.Support.StoppingTimeRepresentative
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Sandpile.Support.StoppingTimeRepresentative
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # Approximation of stopping payoffs

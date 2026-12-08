@@ -1,4 +1,8 @@
-import Sandpile.Support.Dgt4LargeSites
+module
+
+public import Sandpile.Support.Dgt4LargeSites
+
+@[expose] public section
 
 /-!
 # Truncation replacing the Step 1 conditioning
@@ -151,7 +155,6 @@ theorem measure_small_inter_largeSites_empty_le (ν : Measure ℝ) [IsProbabilit
   exact measure_small_inter_empty_le ν (by omega) n
     (fun z => Sandpile.green d 0 z / Sandpile.green d 0 0) hcnn _ r
 
-
 /-- The neighbour average at the origin of a localized odometer reads only the box. -/
 theorem avg_localizedOdometer_congr_box (hd : 1 ≤ d) (D : Set (Sandpile.Site d)) (n : ℕ)
     (ζ η : Sandpile.Site d → ℝ)
@@ -263,7 +266,6 @@ theorem avg_pairOdometer_trunc_eq (hd : 1 ≤ d) (n : ℕ) (c : Sandpile.Site d 
           nlinarith [hle, mul_comm (ζ w) (c w)]
         exact max_eq_left hge
 
-
 /-- The conditioning of `sandpile.tex:5361-5363` on `\{A_n=\{z\}\}`, in the same
 unconditioned form: the odometer killed at `\{0,z\}` is below the neighbour average, does not
 read the scenery at either killed site, and on the event agrees with its value at the
@@ -294,7 +296,6 @@ theorem measure_small_inter_largeSites_singleton_le (ν : Measure ℝ) [IsProbab
   show Sandpile.avg (pairOdometer z₀ (truncScenery _ _ ζ) n) 0 ≤ r
   rw [avg_pairOdometer_trunc_eq (by omega) n _ hcnn _ z₀ ζ hall]
   exact le_trans (avg_pairOdometer_le (by omega) z₀ ζ n) h1
-
 
 /-- The neighbour average at the origin of a localized odometer is measurable in the scenery. -/
 theorem measurable_avg_localizedOdometer (hd : 1 ≤ d) (D : Set (Sandpile.Site d)) (n : ℕ) :
@@ -417,7 +418,6 @@ theorem measure_small_inter_empty_le' (ν : Measure ℝ) [IsProbabilityMeasure �
       ≤ (LatticeProb.iidLaw d ν) {ζ | truncOriginAverage d ν K n ζ ≤ r} :=
   measure_small_inter_empty_le ν (by omega) n (greenRatioWeight d)
     (greenRatioWeight_nonneg hd) (originLevel d ν K n) r
-
 
 /-- The unconditioned deviation estimate that Step 1 needs. -/
 def TruncatedOriginDeviation (d : ℕ) (ν : Measure ℝ) (K β : ℝ) : Prop :=
@@ -558,7 +558,6 @@ theorem smallOriginNeighborAverage_of_truncated
     congr 1
     rw [show ((2 : ℝ)) = ((2 : ℕ) : ℝ) by norm_num, ENNReal.ofReal_natCast]
     norm_num
-
 
 /-- **Case (b) of `prop:dgt4-contact-asymptotics` from an unconditioned deviation estimate.**
 Everything of `sandpile.tex:5301-5412` except `TruncatedOriginDeviation` is proved: the

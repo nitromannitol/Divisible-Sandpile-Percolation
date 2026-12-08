@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.EdgeCarrier
-import Sandpile.External.RSW.BondSymmetry
-import Sandpile.Support.GridRectangle
-import Sandpile.Support.WalkRay
+module
+
+public import Sandpile.External.RSW.EdgeCarrier
+public import Sandpile.External.RSW.BondSymmetry
+public import Sandpile.Support.GridRectangle
+public import Sandpile.Support.WalkRay
+
+@[expose] public section
 
 /-!
 # Lattice symmetries of the induced edge law

@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.RefinedWiredWallBridge
-import Sandpile.External.RSW.RefinedRectangleWalks
-import Sandpile.External.RSW.HorizontalBridgeWalls
+module
+
+public import Sandpile.External.RSW.RefinedWiredWallBridge
+public import Sandpile.External.RSW.RefinedRectangleWalks
+public import Sandpile.External.RSW.HorizontalBridgeWalls
+
+@[expose] public section
 
 /-!
 # Horizontal crossings and KST wall obstructions

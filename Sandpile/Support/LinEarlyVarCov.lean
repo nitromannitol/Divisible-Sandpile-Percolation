@@ -1,6 +1,10 @@
-import Sandpile.Support.LinEarlyVar
-import Sandpile.Support.LinEarlyVarDefs
-import Sandpile.Support.LinEarlyVarFubini
+module
+
+public import Sandpile.Support.LinEarlyVar
+public import Sandpile.Support.LinEarlyVarDefs
+public import Sandpile.Support.LinEarlyVarFubini
+
+@[expose] public section
 
 /-!
 # Covariance of two path integrals against the walk-pair law
@@ -37,6 +41,5 @@ theorem covariance_pathIntegral_eq_walkPair [NeZero d]
   rw [covariance_integral_integral (α := Site d → ℝ) (β := ℕ → Site d) μ
     (walkLaw d x) (walkLaw d y) g h hg hh C hgb hhb]
   rfl
-
 
 end Sandpile

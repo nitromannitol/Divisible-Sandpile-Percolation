@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import Mathlib.Basic.NNReal.Basic
+module
+
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import Mathlib.Basic.NNReal.Basic
+
+@[expose] public section
 
 /-!
 # Minimality of a first contact time

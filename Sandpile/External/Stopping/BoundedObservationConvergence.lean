@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ConditionalPredictorDensity
+module
+
+public import Sandpile.External.Stopping.ConditionalPredictorDensity
+
+@[expose] public section
 
 /-!
 # L¹ convergence of bounded continuous observations

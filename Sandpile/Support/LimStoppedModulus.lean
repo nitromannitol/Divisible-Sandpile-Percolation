@@ -1,8 +1,12 @@
-import Sandpile.Support.LimStoppedKernel
-import Sandpile.Support.LimStoppedTransfer
-import Sandpile.Support.MeanAIncrement
-import Sandpile.Support.LimKernelShift
-import Sandpile.Support.LimStoppedContinuity
+module
+
+public import Sandpile.Support.LimStoppedKernel
+public import Sandpile.Support.LimStoppedTransfer
+public import Sandpile.Support.MeanAIncrement
+public import Sandpile.Support.LimKernelShift
+public import Sandpile.Support.LimStoppedContinuity
+
+@[expose] public section
 
 /-!
 # The spatial modulus of the ball-stopped kernel
@@ -78,7 +82,6 @@ theorem abs_integral_mul_le_quad {α : Type*} [MeasurableSpace α] {μ : Measure
   refine h2.trans (le_of_eq ?_)
   rw [integral_div, integral_add (hf.const_mul a) (hg.const_mul b), integral_const_mul,
     integral_const_mul]
-
 
 /-! ### An explicit modulus constant for the Green kernel -/
 
@@ -853,7 +856,6 @@ theorem integral_sq_diffKernel_sub_le (hdd : d = 2 ∨ d = 3) (PB : Measure ΩB)
     integral_const_mul] at hmono
   have hb0 : (0 : ℝ) ≤ 2 * (2 * (d : ℝ)) ^ 2 := by positivity
   nlinarith [hmono, hball, hstop, mul_le_mul_of_nonneg_left hball hb0]
-
 
 end Modulus
 

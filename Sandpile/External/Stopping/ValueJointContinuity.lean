@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.ShiftedValueComparison
-import Sandpile.External.Stopping.BrownianValueIntrinsic
-import Sandpile.Support.D23CubeValueRegularity
+module
+
+public import Sandpile.External.Stopping.ShiftedValueComparison
+public import Sandpile.External.Stopping.BrownianValueIntrinsic
+public import Sandpile.Support.D23CubeValueRegularity
+
+@[expose] public section
 
 /-!
 # Joint continuity of Brownian stopping values

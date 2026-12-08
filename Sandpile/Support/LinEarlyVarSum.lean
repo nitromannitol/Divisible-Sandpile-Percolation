@@ -1,5 +1,9 @@
-import Sandpile.Support.LinEarlyVarDefs
-import Sandpile.Support.LinEarlyVarFubini
+module
+
+public import Sandpile.Support.LinEarlyVarDefs
+public import Sandpile.Support.LinEarlyVarFubini
+
+@[expose] public section
 
 /-!
 # Variance of a finite sum as a double sum of covariances
@@ -29,6 +33,5 @@ theorem variance_finset_sum_eq (μ : Measure (Site d → ℝ)) [IsProbabilityMea
   rw [covariance_fun_sum_left' hf hsum]
   refine Finset.sum_congr rfl fun x hx => ?_
   rw [covariance_fun_sum_right' hf (hf x hx)]
-
 
 end Sandpile

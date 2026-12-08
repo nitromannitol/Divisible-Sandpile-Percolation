@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.KilledWalkBrownianUpper
-import Sandpile.External.Stopping.CubeUniformLower
+module
+
+public import Sandpile.External.Stopping.KilledWalkBrownianUpper
+public import Sandpile.External.Stopping.CubeUniformLower
+
+@[expose] public section
 
 /-!
 # Uniform killed-walk upper bounds

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.ApproximatedCubeValue
-import Sandpile.External.Stopping.RawExitClock
+module
+
+public import Sandpile.External.Stopping.ApproximatedCubeValue
+public import Sandpile.External.Stopping.RawExitClock
+
+@[expose] public section
 
 /-!
 # Completed and raw cube-killed Brownian values

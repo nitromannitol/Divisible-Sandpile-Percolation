@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkBrownianUpper
-import Sandpile.External.Stopping.WalkUniformLower
+module
+
+public import Sandpile.External.Stopping.WalkBrownianUpper
+public import Sandpile.External.Stopping.WalkUniformLower
+
+@[expose] public section
 
 /-!
 # Uniform Brownian upper bounds

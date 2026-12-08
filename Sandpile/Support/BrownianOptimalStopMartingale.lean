@@ -1,5 +1,9 @@
-import Sandpile.Support.BrownianStoppedSupermartingale
-import Sandpile.Support.SupermartingaleEqualExpectations
+module
+
+public import Sandpile.Support.BrownianStoppedSupermartingale
+public import Sandpile.Support.SupermartingaleEqualExpectations
+
+@[expose] public section
 
 /-!
 # Martingale property at an optimal stop

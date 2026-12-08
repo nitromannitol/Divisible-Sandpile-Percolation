@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.IndependentClockEvent
+module
+
+public import Sandpile.External.Stopping.IndependentClockEvent
+
+@[expose] public section
 
 /-!
 # Future independence for parameterized clocks

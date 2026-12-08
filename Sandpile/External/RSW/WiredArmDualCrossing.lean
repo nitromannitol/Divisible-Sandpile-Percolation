@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.WiredArmDual
-import Sandpile.External.RSW.ArmCrossing
-import Sandpile.External.RSW.DualRotatedCrossing
+module
+
+public import Sandpile.External.RSW.WiredArmDual
+public import Sandpile.External.RSW.ArmCrossing
+public import Sandpile.External.RSW.DualRotatedCrossing
+
+@[expose] public section
 
 /-!
 # Dual crossing of the wired arm rectangle

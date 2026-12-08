@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.UnkilledStepValue
+module
+
+public import Sandpile.External.Stopping.UnkilledStepValue
+
+@[expose] public section
 
 /-!
 # Rounding whole-space stopping values

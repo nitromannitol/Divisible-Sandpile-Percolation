@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.StoppingLawTransfer
-import Sandpile.External.Stopping.ApproximatedClockValue
+module
+
+public import Sandpile.External.Stopping.StoppingLawTransfer
+public import Sandpile.External.Stopping.ApproximatedClockValue
+
+@[expose] public section
 
 /-!
 # Optimal stopping values and continuous path laws

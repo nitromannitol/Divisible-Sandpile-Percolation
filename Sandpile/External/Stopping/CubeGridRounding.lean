@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.KilledLocalizedRounding
+module
+
+public import Sandpile.External.Stopping.KilledLocalizedRounding
+
+@[expose] public section
 
 /-!
 # Cube-killed grid rounding

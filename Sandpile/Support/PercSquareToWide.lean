@@ -1,5 +1,9 @@
-import Sandpile.Support.BlockVerticalWalk
-import Sandpile.Support.BlockGeometry
+module
+
+public import Sandpile.Support.BlockVerticalWalk
+public import Sandpile.Support.BlockGeometry
+
+@[expose] public section
 
 /-!
 # Square-block crossings translate to wide-rectangle crossings
@@ -61,7 +65,5 @@ theorem tb_square_to_wide {r : ℕ} (_hr : 1 ≤ r) (F : Site 2 → ℝ) (ℓ : 
     set_option linter.unusedSimpArgs false in
     simp [Matrix.vecHead]
     omega
-
-
 
 end Sandpile

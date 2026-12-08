@@ -1,7 +1,11 @@
-import Sandpile.External.Stopping.NormalizedWalkClock
-import Sandpile.External.Stopping.JointClockCompactness
-import Sandpile.External.Stopping.WalkPathConvergence
-import LatticeProb.Topology.PolishContinuousMap
+module
+
+public import Sandpile.External.Stopping.NormalizedWalkClock
+public import Sandpile.External.Stopping.JointClockCompactness
+public import Sandpile.External.Stopping.WalkPathConvergence
+public import LatticeProb.Topology.PolishContinuousMap
+
+@[expose] public section
 
 /-!
 # Joint compactness of walks and stopping clocks

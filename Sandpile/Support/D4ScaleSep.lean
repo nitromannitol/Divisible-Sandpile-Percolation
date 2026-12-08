@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The first scale-separation bound
@@ -177,7 +181,5 @@ theorem scale_sep_first_bound (α : ℝ) (hα : 2 < α) (R : ℝ) (hR : 2 ≤ R)
       exact hJ
     exact h13
   exact h11
-
-
 
 end Sandpile.D4Super

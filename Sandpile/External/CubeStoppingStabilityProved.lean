@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeStabilityFromCompleted
-import Sandpile.External.Stopping.CubeValueRawClock
+module
+
+public import Sandpile.External.Stopping.CubeStabilityFromCompleted
+public import Sandpile.External.Stopping.CubeValueRawClock
+
+@[expose] public section
 
 /-!
 # Cube-killed stopping stability, proved

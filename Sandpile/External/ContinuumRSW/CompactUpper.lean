@@ -1,6 +1,10 @@
-import Mathlib.Topology.Order.OrderClosed
-import Mathlib.Topology.Compactness.Compact
-import Mathlib.Order.UpperLower.Closure
+module
+
+public import Mathlib.Topology.Order.OrderClosed
+public import Mathlib.Topology.Compactness.Compact
+public import Mathlib.Order.UpperLower.Closure
+
+@[expose] public section
 
 /-!
 # Finite-coordinate approximations of compact upper sets

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.AECubeClockStopping
+module
+
+public import Sandpile.External.Stopping.AECubeClockStopping
+
+@[expose] public section
 
 /-!
 # Continuous versions of sandpile Brownian motion

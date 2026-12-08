@@ -1,7 +1,11 @@
-import Sandpile.External.Stopping.BrownianPathLawTransfer
-import Sandpile.External.Stopping.BrownianCubeExit
-import Sandpile.External.Stopping.RegularExitTime
-import Sandpile.External.Stopping.CubeStoppedPathLimit
+module
+
+public import Sandpile.External.Stopping.BrownianPathLawTransfer
+public import Sandpile.External.Stopping.BrownianCubeExit
+public import Sandpile.External.Stopping.RegularExitTime
+public import Sandpile.External.Stopping.CubeStoppedPathLimit
+
+@[expose] public section
 
 /-!
 # Cube exits of coupled Brownian paths

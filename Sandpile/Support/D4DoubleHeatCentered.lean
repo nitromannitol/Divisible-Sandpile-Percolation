@@ -1,4 +1,8 @@
-import Sandpile.Support.D4DoubleHeatLog
+module
+
+public import Sandpile.Support.D4DoubleHeatLog
+
+@[expose] public section
 
 /-!
 # Centering the logarithmic double heat kernel

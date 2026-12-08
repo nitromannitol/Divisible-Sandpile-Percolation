@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.AdaptedKernelQuantile
-import Sandpile.External.Stopping.ThresholdClockRepresentation
+module
+
+public import Sandpile.External.Stopping.AdaptedKernelQuantile
+public import Sandpile.External.Stopping.ThresholdClockRepresentation
+
+@[expose] public section
 
 /-!
 # Adapted versions of quantile events

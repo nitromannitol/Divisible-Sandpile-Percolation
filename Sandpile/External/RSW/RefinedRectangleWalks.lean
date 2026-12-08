@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.RefinedRectangleAvoidance
-import Sandpile.External.RSW.RefinedWalkBounds
-import Sandpile.External.RSW.RefinedPrimalDisjoint
+module
+
+public import Sandpile.External.RSW.RefinedRectangleAvoidance
+public import Sandpile.External.RSW.RefinedWalkBounds
+public import Sandpile.External.RSW.RefinedPrimalDisjoint
+
+@[expose] public section
 
 /-!
 # Refined rectangle walks

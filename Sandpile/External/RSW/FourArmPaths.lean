@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.TranslatedArmTargets
-import Sandpile.External.RSW.FourArms
+module
+
+public import Sandpile.External.RSW.TranslatedArmTargets
+public import Sandpile.External.RSW.FourArms
+
+@[expose] public section
 
 /-!
 # The two inner paths of the four-arm event

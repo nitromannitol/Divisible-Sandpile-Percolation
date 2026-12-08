@@ -1,10 +1,14 @@
-import Sandpile.Support.CrossCubeOrth
-import Sandpile.Support.CrossTraceLaw
-import Sandpile.Support.CrossFixedScaleBall
-import Sandpile.Support.CrossLevelLoss
-import Sandpile.Support.CrossTrace
-import Sandpile.Support.CrossFixedScaleBall
-import Sandpile.Support.CrossEntropyPi
+module
+
+public import Sandpile.Support.CrossCubeOrth
+public import Sandpile.Support.CrossTraceLaw
+public import Sandpile.Support.CrossFixedScaleBall
+public import Sandpile.Support.CrossLevelLoss
+public import Sandpile.Support.CrossTrace
+public import Sandpile.Support.CrossFixedScaleBall
+public import Sandpile.Support.CrossEntropyPi
+
+@[expose] public section
 
 /-! # Trace law on revealed unit cubes
 
@@ -220,7 +224,6 @@ theorem measurable_trace_cubes {Ω : Type} [MeasurableSpace Ω] {d n : ℕ}
     hW.meas _
       (memLp_indicator_const 2 (hmeas i) (1 : ℝ)
         (Or.inr (by rw [hvol i]; exact ENNReal.one_ne_top)))
-
 
 /-- `prop:fixed-scale-crossings` from the cube exploration: the level loss of
 Steps 2-3 is supplied by the trace law on the revealed unit cubes, and the

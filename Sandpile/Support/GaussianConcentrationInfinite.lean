@@ -1,8 +1,12 @@
-import LatticeProb.Gauss.Coords
-import LatticeProb.Prob.GaussianComparisonInequalities.GaussLipConcentration
-import Mathlib.Probability.Martingale.Convergence
-import Mathlib.Probability.Process.Filtration
-import Mathlib.Probability.ProductMeasure
+module
+
+public import LatticeProb.Gauss.Coords
+public import LatticeProb.Prob.GaussianComparisonInequalities.GaussLipConcentration
+public import Mathlib.Probability.Martingale.Convergence
+public import Mathlib.Probability.Process.Filtration
+public import Mathlib.Probability.ProductMeasure
+
+@[expose] public section
 
 /-!
 # Gaussian concentration on an arbitrary product of standard Gaussians

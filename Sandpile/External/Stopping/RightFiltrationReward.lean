@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.RightFiltrationExitApproximation
-import Sandpile.Support.StopMeasurable
+module
+
+public import Sandpile.External.Stopping.RightFiltrationExitApproximation
+public import Sandpile.Support.StopMeasurable
+
+@[expose] public section
 
 /-!
 # Convergence of rewards at approximated stopping times

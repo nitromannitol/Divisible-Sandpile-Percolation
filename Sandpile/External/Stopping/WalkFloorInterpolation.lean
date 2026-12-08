@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkInterpolation
+module
+
+public import Sandpile.External.Stopping.WalkInterpolation
+
+@[expose] public section
 
 /-!
 # Interpolation error at the preceding grid point

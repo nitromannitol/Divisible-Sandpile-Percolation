@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.StripWallConfinement
-import Sandpile.External.RSW.StripWallOrder
-import Sandpile.External.RSW.QuasiCascadeCover
+module
+
+public import Sandpile.External.RSW.StripWallConfinement
+public import Sandpile.External.RSW.StripWallOrder
+public import Sandpile.External.RSW.QuasiCascadeCover
+
+@[expose] public section
 
 /-!
 # KST strip confinement

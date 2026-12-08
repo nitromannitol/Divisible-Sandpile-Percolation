@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ConnectedCorridorWalls
+module
+
+public import Sandpile.External.RSW.ConnectedCorridorWalls
+
+@[expose] public section
 
 /-!
 # Separation by a rectangle crossing

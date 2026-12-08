@@ -1,4 +1,8 @@
-import Sandpile.Support.TightNegSobolev
+module
+
+public import Sandpile.Support.TightNegSobolev
+
+@[expose] public section
 
 /-!
 # The `L²(D) ↪ H^{-s}(D)` Embedding
@@ -21,7 +25,6 @@ open scoped NNReal ENNReal FourierTransform
 
 namespace Sandpile.Support
 
-
 open Sandpile.Continuum
 
 /-- For `s ≥ 0` the `H^s` unit ball sits inside the `L²` unit ball: this is the
@@ -38,6 +41,5 @@ theorem lintegral_fourier_sq_le_of_sobolevNormSq_le (d : ℕ) (s : ℝ) (hs : 0 
     have := Real.rpow_le_rpow (by norm_num : (0:ℝ) ≤ 1) hbase hs
     rwa [Real.one_rpow] at this
   nlinarith [sq_nonneg ‖𝓕 (fun x => (φ x : ℂ)) ξ‖, norm_nonneg (𝓕 (fun x => (φ x : ℂ)) ξ)]
-
 
 end Sandpile.Support

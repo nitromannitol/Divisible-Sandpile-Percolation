@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.IndependentBlocks
+module
+
+public import Sandpile.External.Stopping.IndependentBlocks
+
+@[expose] public section
 
 /-!
 # Independent observations of disjoint blocks

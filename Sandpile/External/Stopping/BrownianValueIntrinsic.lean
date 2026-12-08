@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.StoppingValueLaw
-import Sandpile.External.Stopping.BrownianContinuousVersion
-import Sandpile.External.Stopping.WalkBrownianInvariance
+module
+
+public import Sandpile.External.Stopping.StoppingValueLaw
+public import Sandpile.External.Stopping.BrownianContinuousVersion
+public import Sandpile.External.Stopping.WalkBrownianInvariance
+
+@[expose] public section
 
 /-!
 # Brownian stopping values and realization

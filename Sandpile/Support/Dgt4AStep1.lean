@@ -1,8 +1,12 @@
-import Sandpile.Support.Dgt4AGaussTailVar
-import Sandpile.Support.Dgt4ATelescopeL2
-import Sandpile.Support.Dgt4AOdometerTailVar
-import Sandpile.Support.Dgt4AIterateSub
-import Sandpile.Support.Dgt4ATelescope
+module
+
+public import Sandpile.Support.Dgt4AGaussTailVar
+public import Sandpile.Support.Dgt4ATelescopeL2
+public import Sandpile.Support.Dgt4AOdometerTailVar
+public import Sandpile.Support.Dgt4AIterateSub
+public import Sandpile.Support.Dgt4ATelescope
+
+@[expose] public section
 
 /-!
 # Step 1 of case (a), at a fixed horizon
@@ -26,7 +30,6 @@ open scoped ENNReal NNReal
 namespace Sandpile
 
 variable {d : ℕ}
-
 
 /-- `D_n(x)=(V_\infty-u_n)(x)-P(V_\infty-u_n)(x)` at a general site. -/
 theorem sceneryDeviationField_eq_centered (hd : 3 ≤ d) (ζ : Site d → ℝ)
@@ -77,8 +80,6 @@ theorem centeredValue_eq_telescope (hd : 3 ≤ d) (ζ : Site d → ℝ)
     ring
   rw [hsplit] at htel
   linarith [htel]
-
-
 
 /-- `\E P^ju_n(0)=\E u_n(0)`: the mean odometer does not depend on the site and the heat
 kernel is a probability. -/

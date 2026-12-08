@@ -1,6 +1,10 @@
-import Sandpile.Support.StoppingTimeRepresentative
-import Sandpile.Continuum.Stopping
-import Mathlib.MeasureTheory.Function.FactorsThrough
+module
+
+public import Sandpile.Support.StoppingTimeRepresentative
+public import Sandpile.Continuum.Stopping
+public import Mathlib.MeasureTheory.Function.FactorsThrough
+
+@[expose] public section
 
 /-!
 # Stopping times as path functionals

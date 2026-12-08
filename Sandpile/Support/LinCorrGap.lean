@@ -1,6 +1,10 @@
-import Sandpile.Support.LinGaussFactor
-import Sandpile.Support.LinPairSum
-import Sandpile.Support.LinLastVisit
+module
+
+public import Sandpile.Support.LinGaussFactor
+public import Sandpile.Support.LinPairSum
+public import Sandpile.Support.LinLastVisit
+
+@[expose] public section
 
 /-!
 # The Gaussian correlation gap
@@ -263,6 +267,5 @@ theorem exists_correlation_gap (hd : 5 ≤ d) :
   rw [div_le_iff₀ hgs] at hval
   rw [tsum_green_mul_shift x y]
   exact hval
-
 
 end Sandpile

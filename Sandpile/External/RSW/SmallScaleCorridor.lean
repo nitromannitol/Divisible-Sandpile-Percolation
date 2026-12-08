@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.DisjointCorridorWalls
+module
+
+public import Sandpile.External.RSW.DisjointCorridorWalls
+
+@[expose] public section
 
 /-!
 # Corridors at small scales

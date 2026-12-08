@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ScaleComposition
+module
+
+public import Sandpile.External.RSW.ScaleComposition
+
+@[expose] public section
 
 /-!
 # Symmetry of finite product laws

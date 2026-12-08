@@ -1,4 +1,8 @@
-import Sandpile.Support.BrownianPolynomialReward
+module
+
+public import Sandpile.Support.BrownianPolynomialReward
+
+@[expose] public section
 
 /-!
 # The Brownian stopping value dominates the gain

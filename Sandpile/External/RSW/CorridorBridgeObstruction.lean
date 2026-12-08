@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CorridorWallSeparation
-import Sandpile.External.RSW.StripWallIntersection
+module
+
+public import Sandpile.External.RSW.CorridorWallSeparation
+public import Sandpile.External.RSW.StripWallIntersection
+
+@[expose] public section
 
 /-!
 # Bridge obstruction in a corridor

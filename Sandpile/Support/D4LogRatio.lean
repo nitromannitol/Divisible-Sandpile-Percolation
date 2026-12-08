@@ -1,4 +1,8 @@
-import Sandpile.Support.D4LogPower
+module
+
+public import Sandpile.Support.D4LogPower
+
+@[expose] public section
 
 /-!
 # Logarithmic ratios and distance bounds

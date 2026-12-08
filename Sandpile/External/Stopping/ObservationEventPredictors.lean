@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.BoundedObservationConvergence
-import Mathlib.MeasureTheory.Function.ContinuousMapDense
+module
+
+public import Sandpile.External.Stopping.BoundedObservationConvergence
+public import Mathlib.MeasureTheory.Function.ContinuousMapDense
+
+@[expose] public section
 
 /-!
 # Conditional predictors from converging observations

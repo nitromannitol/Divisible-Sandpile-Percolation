@@ -1,7 +1,11 @@
-import Sandpile.Support.BrownianCompactContinuation
-import Sandpile.Support.IntegrablePositionTail
-import Sandpile.Support.StoppedExpectationExtension
-import Sandpile.Support.BrownianValueProcessAdapted
+module
+
+public import Sandpile.Support.BrownianCompactContinuation
+public import Sandpile.Support.IntegrablePositionTail
+public import Sandpile.Support.StoppedExpectationExtension
+public import Sandpile.Support.BrownianValueProcessAdapted
+
+@[expose] public section
 
 /-!
 # Brownian stopped-value expectation bound

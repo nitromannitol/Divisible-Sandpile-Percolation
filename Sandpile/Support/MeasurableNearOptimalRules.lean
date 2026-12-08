@@ -1,5 +1,9 @@
-import Sandpile.Support.FiniteNearOptimalRules
-import Sandpile.Support.FiniteMeasurableSelection
+module
+
+public import Sandpile.Support.FiniteNearOptimalRules
+public import Sandpile.Support.FiniteMeasurableSelection
+
+@[expose] public section
 
 /-!
 # Measurable selection of near-optimal rules

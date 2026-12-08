@@ -1,7 +1,11 @@
-import Sandpile.External.Stopping.CubeConstraintWeakLimit
-import Sandpile.External.Stopping.KilledStepHorizon
-import Sandpile.External.Stopping.CoupledStepWalkConvergence
-import Sandpile.External.Stopping.LatticeCubeGeometry
+module
+
+public import Sandpile.External.Stopping.CubeConstraintWeakLimit
+public import Sandpile.External.Stopping.KilledStepHorizon
+public import Sandpile.External.Stopping.CoupledStepWalkConvergence
+public import Sandpile.External.Stopping.LatticeCubeGeometry
+
+@[expose] public section
 
 /-!
 # Cube constraints for interpolated walks

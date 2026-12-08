@@ -1,9 +1,13 @@
-import Sandpile.Support.Dgt4ABandOneStepLaw
-import Sandpile.Support.Dgt4ABandIndex
-import Sandpile.Support.Dgt4ABandSlowWeights
-import Sandpile.Support.Dgt4ABandInvert
-import Sandpile.Support.Dgt4AStep2Output
-import Sandpile.Support.GreenRatioStrict
+module
+
+public import Sandpile.Support.Dgt4ABandOneStepLaw
+public import Sandpile.Support.Dgt4ABandIndex
+public import Sandpile.Support.Dgt4ABandSlowWeights
+public import Sandpile.Support.Dgt4ABandInvert
+public import Sandpile.Support.Dgt4AStep2Output
+public import Sandpile.Support.GreenRatioStrict
+
+@[expose] public section
 
 /-!
 # Step 2 of the many-limits theorem, stated end to end
@@ -70,7 +74,6 @@ def BandModuli (P : BandParameters) (d : ℕ) (ν : Measure ℝ) (e : ℕ → �
       (∫ z, Real.exp (-(P.lam0 * z)) *
         Set.indicator {z : ℝ | -(z) ≤ P.l1 * P.level k} (fun _ => (1 : ℝ)) z ∂ν) /
       P.weight k ≤ e k)
-
 
 /-- **The diagonal argument.**  A family of properties, each holding eventually in `k`
 for every fixed positive tolerance, holds eventually at the tolerance `e k` of ONE

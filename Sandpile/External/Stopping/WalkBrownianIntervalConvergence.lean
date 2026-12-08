@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkIntervalCharacteristic
-import Sandpile.External.Stopping.BrownianIntervalCharacteristicAll
-import LatticeProb.Prob.CramerWold
+module
+
+public import Sandpile.External.Stopping.WalkIntervalCharacteristic
+public import Sandpile.External.Stopping.BrownianIntervalCharacteristicAll
+public import LatticeProb.Prob.CramerWold
+
+@[expose] public section
 
 /-!
 # Convergence of walk interval increments to Brownian increments

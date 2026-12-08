@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.BrownianContinuousVersion
-import Sandpile.External.Stopping.IndistinguishableKilledUpperBound
+module
+
+public import Sandpile.External.Stopping.BrownianContinuousVersion
+public import Sandpile.External.Stopping.IndistinguishableKilledUpperBound
+
+@[expose] public section
 
 /-!
 # Cube stopping values of a continuous Brownian version

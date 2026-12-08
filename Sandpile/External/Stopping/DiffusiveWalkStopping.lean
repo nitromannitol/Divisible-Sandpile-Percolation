@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkStoppingFiltration
+module
+
+public import Sandpile.External.Stopping.WalkStoppingFiltration
+
+@[expose] public section
 
 /-!
 # Discrete stopping times in diffusive time

@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.RectangleGluingProbability
+module
+
+public import Sandpile.External.RSW.RectangleGluingProbability
+
+@[expose] public section
 
 /-!
 # Gluing rectangles of integer aspect ratio

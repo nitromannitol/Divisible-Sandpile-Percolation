@@ -1,4 +1,8 @@
-import LatticeProb.Analysis.SmoothMaximum.SoftStability
+module
+
+public import LatticeProb.Analysis.SmoothMaximum.SoftStability
+
+@[expose] public section
 
 /-!
 # Positive derivative envelopes for smooth max/min compositions

@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.CubeStoppedPathLimit
-import Sandpile.External.Stopping.WalkInterpolation
-import Sandpile.Frozen.MeanLocalization
+module
+
+public import Sandpile.External.Stopping.CubeStoppedPathLimit
+public import Sandpile.External.Stopping.WalkInterpolation
+public import Sandpile.Frozen.MeanLocalization
+
+@[expose] public section
 
 /-!
 # Geometry of rescaled lattice cubes

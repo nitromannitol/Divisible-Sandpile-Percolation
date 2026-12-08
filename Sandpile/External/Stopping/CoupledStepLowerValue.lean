@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.StoppingValueLowerLimit
-import Sandpile.External.Stopping.CoupledStepWalkConvergence
+module
+
+public import Sandpile.External.Stopping.StoppingValueLowerLimit
+public import Sandpile.External.Stopping.CoupledStepWalkConvergence
+
+@[expose] public section
 
 /-!
 # Lower stopping-value bound for coupled step walks

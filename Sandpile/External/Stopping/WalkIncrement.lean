@@ -1,5 +1,9 @@
-import Sandpile.Walk
-import LatticeProb.Walk.MaxDisp
+module
+
+public import Sandpile.Walk
+public import LatticeProb.Walk.MaxDisp
+
+@[expose] public section
 
 /-!
 # Displacement after a bounded stopping time

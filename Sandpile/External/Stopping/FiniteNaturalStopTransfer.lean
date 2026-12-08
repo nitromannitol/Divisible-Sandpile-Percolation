@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.FiniteStoppingComapFactor
-import Sandpile.Continuum.Stopping
+module
+
+public import Sandpile.External.Stopping.FiniteStoppingComapFactor
+public import Sandpile.Continuum.Stopping
+
+@[expose] public section
 
 /-!
 # Finite natural stopping times under path maps

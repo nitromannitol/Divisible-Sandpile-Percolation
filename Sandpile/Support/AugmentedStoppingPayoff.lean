@@ -1,5 +1,9 @@
-import Sandpile.Support.CompletedFiltration
-import Sandpile.Support.StoppingPayoffApproximation
+module
+
+public import Sandpile.Support.CompletedFiltration
+public import Sandpile.Support.StoppingPayoffApproximation
+
+@[expose] public section
 
 /-!
 # Payoffs under augmented filtrations

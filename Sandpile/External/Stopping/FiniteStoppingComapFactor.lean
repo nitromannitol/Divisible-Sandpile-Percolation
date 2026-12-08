@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.FiniteDecisionConvergence
+module
+
+public import Sandpile.External.Stopping.FiniteDecisionConvergence
+
+@[expose] public section
 
 /-!
 # Finite stopping times under pullback filtrations

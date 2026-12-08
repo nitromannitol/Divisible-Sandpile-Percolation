@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.ArcIntersection
-import Sandpile.External.RSW.QuasiClosing
-import Sandpile.External.RSW.QuasiCascadeProbability
+module
+
+public import Sandpile.External.RSW.ArcIntersection
+public import Sandpile.External.RSW.QuasiClosing
+public import Sandpile.External.RSW.QuasiCascadeProbability
+
+@[expose] public section
 
 /-!
 # Bridge and path intersection

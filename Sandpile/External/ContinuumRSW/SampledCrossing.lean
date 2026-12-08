@@ -1,6 +1,10 @@
-import Sandpile.External.ContinuumRSW.SampledSymmetry
-import Sandpile.External.PlanarRSW
-import Sandpile.Support.RectangleMonotonicity
+module
+
+public import Sandpile.External.ContinuumRSW.SampledSymmetry
+public import Sandpile.External.PlanarRSW
+public import Sandpile.Support.RectangleMonotonicity
+
+@[expose] public section
 
 /-!
 # Lattice crossing comparison for sampled fields

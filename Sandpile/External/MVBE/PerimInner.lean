@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Inner (max-coordinate) part of the Gaussian layer bound for orthants
@@ -58,7 +62,6 @@ theorem perimPhi_hasDerivAt (x : ℝ) : HasDerivAt perimPhi (gaussianPDFReal 0 1
   have : perimPhi = fun y => perimPhi 0 + ∫ t in (0 : ℝ)..y, gaussianPDFReal 0 1 t :=
     funext perimPhi_eq_add
   rw [this]; exact h2
-
 
 theorem perim_pdf_pos (x : ℝ) : 0 < gaussianPDFReal 0 1 x := gaussianPDFReal_pos 0 1 x one_ne_zero
 
@@ -120,7 +123,6 @@ theorem perimPhi_zero : perimPhi 0 = 1 / 2 := by
     simp only [perim_gaussianPDFReal_eq, neg_sq]
   rw [perimPhi_eq_integral]
   linarith
-
 
 /-- The auxiliary function `a ↦ Φ̄(a) - φ(a)/(1+a)` of the hazard bound. -/
 noncomputable def perimHaz (a : ℝ) : ℝ := (1 - perimPhi a) - gaussianPDFReal 0 1 a * (1 + a)⁻¹
@@ -191,7 +193,6 @@ theorem perim_pdf_le_mul_survival_of_nonneg {x : ℝ} (hx : 0 ≤ x) :
     _ ≤ (1 - perimPhi x) * (1 + x) := by gcongr
     _ = (1 + x) * (1 - perimPhi x) := mul_comm _ _
 
-
 theorem perim_pdf_le_inv_sqrt (x : ℝ) : gaussianPDFReal 0 1 x ≤ (√(2 * π))⁻¹ := by
   rw [perim_gaussianPDFReal_eq]
   have : Real.exp (-(x ^ 2) / 2) ≤ 1 := by
@@ -221,7 +222,6 @@ theorem perim_pdf_le_hazard (x : ℝ) :
     have h3 := perim_inv_sqrt_le_half
     linarith
 
-
 /-- The cdf of the maximum coordinate: `F(u) = ∏ⱼ Φ(u + hⱼ)`. -/
 noncomputable def perimF {m : ℕ} (h : Fin m → ℝ) (u : ℝ) : ℝ := ∏ j, perimPhi (u + h j)
 
@@ -247,7 +247,6 @@ theorem perimF_deriv {m : ℕ} (h : Fin m → ℝ) (u : ℝ) :
 
 theorem perimF_differentiable {m : ℕ} (h : Fin m → ℝ) : Differentiable ℝ (perimF h) :=
   fun u => (perimF_hasDerivAt h u).differentiableAt
-
 
 theorem perimPhi_one_sub_nonneg (x : ℝ) : 0 ≤ 1 - perimPhi x := by
   linarith [perimPhi_lt_one x]
@@ -332,7 +331,6 @@ theorem perimF_deriv_le_general {m : ℕ} (h : Fin m → ℝ) (u : ℝ) {τ : �
         gcongr
     _ = (1 + τ) + Real.exp 1 * (m * gaussianPDFReal 0 1 τ) := by ring
 
-
 theorem perim_mul_pdf_sqrt_log_le (m : ℕ) :
     (m : ℝ) * gaussianPDFReal 0 1 (√(2 * Real.log m)) ≤ (√(2 * π))⁻¹ := by
   rcases Nat.eq_zero_or_pos m with hm | hm
@@ -378,7 +376,6 @@ theorem perimF_deriv_le_three {m : ℕ} (h : Fin m → ℝ) (u : ℝ) :
 theorem perimF_sub_le {m : ℕ} (h : Fin m → ℝ) {a b : ℝ} (hab : a ≤ b) :
     perimF h b - perimF h a ≤ (3 + √(2 * Real.log m)) * (b - a) :=
   image_sub_le_mul_sub_of_deriv_le (perimF_differentiable h) (perimF_deriv_le_three h) hab
-
 
 /-- The same Lipschitz bound with the threshold `max m 2`. -/
 theorem perimF_sub_le_max {m : ℕ} (h : Fin m → ℝ) {a b : ℝ} (hab : a ≤ b) :
@@ -435,7 +432,6 @@ theorem perim_stdGaussian_box {m : ℕ} (h : Fin m → ℝ) (b : ℝ) :
   rw [← map_pi_eq_stdGaussian, Measure.map_apply (PiLp.continuous_toLp 2 _).measurable
     (perim_euclid_box_measurableSet h b)]
   exact perim_pi_box h b
-
 
 theorem perim_sdiff_le_of_values {α : Type*} [MeasurableSpace α] {μ : Measure α} {A B : Set α}
     (hAB : A ⊆ B) (hA : MeasurableSet A) {x y c : ℝ} (hy0 : 0 ≤ y)

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.HorizonRewardModulus
-import Sandpile.Support.StopMeasurable
+module
+
+public import Sandpile.External.Stopping.HorizonRewardModulus
+public import Sandpile.Support.StopMeasurable
+
+@[expose] public section
 
 /-!
 # Reward comparisons across horizons

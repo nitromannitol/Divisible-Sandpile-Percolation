@@ -1,6 +1,10 @@
-import Sandpile.Support.D4HeatTimeSwap
-import Sandpile.Support.D4HeatTimeMultiplier
-import Sandpile.Support.D4SpectralLimit
+module
+
+public import Sandpile.Support.D4HeatTimeSwap
+public import Sandpile.Support.D4HeatTimeMultiplier
+public import Sandpile.Support.D4SpectralLimit
+
+@[expose] public section
 
 /-!
 # The finite-time heat and spectral covariance identity

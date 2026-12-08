@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.CornerBridge
-import Sandpile.External.RSW.BottomWalkChain
-import Sandpile.External.RSW.SpanningWalkCrossing
+module
+
+public import Sandpile.External.RSW.CornerBridge
+public import Sandpile.External.RSW.BottomWalkChain
+public import Sandpile.External.RSW.SpanningWalkCrossing
+
+@[expose] public section
 
 /-!
 # Translated bottom bridges

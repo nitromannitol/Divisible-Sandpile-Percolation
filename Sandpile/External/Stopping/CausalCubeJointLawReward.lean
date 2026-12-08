@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CubeJointLawReward
+module
+
+public import Sandpile.External.Stopping.CubeJointLawReward
+
+@[expose] public section
 
 /-!
 # Cube-killed rewards of causal joint laws

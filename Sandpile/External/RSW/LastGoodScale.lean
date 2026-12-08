@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CascadeInduction
-import Sandpile.External.RSW.BridgeScale
+module
+
+public import Sandpile.External.RSW.CascadeInduction
+public import Sandpile.External.RSW.BridgeScale
+
+@[expose] public section
 
 /-!
 # The last good scale in the bridge induction
@@ -77,7 +81,6 @@ theorem kstBridge_sq_of_bad_scales
     (mul_le_mul_of_nonneg_right hroot (b 0).property.1).trans hclose
   obtain ⟨g, hg⟩ := exists_intervalIso_comparison_of_finite_steps (kstScaleIso 1) b K hb
   exact sq_le_of_sqrt_mul_le_of_scale g (b K) (b 0) hg hclose'
-
 
 /-- Primal and dual bad-scale estimates turn the last good comparison into the final
 bridge comparison. -/

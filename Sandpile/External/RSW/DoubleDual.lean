@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.EdgeCarrierBridge
-import Sandpile.External.RSW.DualTranslation
+module
+
+public import Sandpile.External.RSW.EdgeCarrierBridge
+public import Sandpile.External.RSW.DualTranslation
+
+@[expose] public section
 
 /-!
 # Double duality of bond laws

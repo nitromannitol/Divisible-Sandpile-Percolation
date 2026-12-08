@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CenteredWalkInterpolation
+module
+
+public import Sandpile.External.Stopping.CenteredWalkInterpolation
+
+@[expose] public section
 
 /-!
 # Recovering a lattice walk from its centered interpolation

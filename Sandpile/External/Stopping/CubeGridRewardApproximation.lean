@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CubeGridRounding
+module
+
+public import Sandpile.External.Stopping.CubeGridRounding
+
+@[expose] public section
 
 /-!
 # Cube-killed rounding with approximating rewards

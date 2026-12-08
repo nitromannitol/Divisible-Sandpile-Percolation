@@ -1,5 +1,9 @@
-import Sandpile.Continuum.Membrane
-import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+module
+
+public import Sandpile.Continuum.Membrane
+public import Mathlib.MeasureTheory.Integral.Lebesgue.Markov
+
+@[expose] public section
 
 /-!
 # Negative Sobolev boundedness from an energy estimate

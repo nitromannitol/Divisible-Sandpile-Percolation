@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CenteredWalkCoupling
-import Sandpile.External.Stopping.StepWalkJointMeasurable
+module
+
+public import Sandpile.External.Stopping.CenteredWalkCoupling
+public import Sandpile.External.Stopping.StepWalkJointMeasurable
+
+@[expose] public section
 
 /-!
 # Uniform convergence of coupled step walks

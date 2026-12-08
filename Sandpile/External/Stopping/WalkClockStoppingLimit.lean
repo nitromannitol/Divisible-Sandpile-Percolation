@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ScaledClockCausality
+module
+
+public import Sandpile.External.Stopping.ScaledClockCausality
+
+@[expose] public section
 
 /-!
 # Stopping realizations of walk-clock limits

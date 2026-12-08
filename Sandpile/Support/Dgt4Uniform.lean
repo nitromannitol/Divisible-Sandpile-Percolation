@@ -1,4 +1,8 @@
-import Sandpile.Support.Dgt4LinInputs
+module
+
+public import Sandpile.Support.Dgt4LinInputs
+
+@[expose] public section
 
 /-!
 # Uniform-threshold survival inputs and the one-site lower tail
@@ -42,7 +46,6 @@ theorem tendsto_lowerTail_zero (ν : Measure ℝ) [IsProbabilityMeasure ν] :
   filter_upwards [Filter.eventually_ge_atTop (0 : ℝ)] with r hr
   exact ENNReal.toReal_mono (measure_ne_top ν _) (measure_mono (hanti _ _ (Nat.floor_le hr)))
 
-
 /-- The hypothesis pair of `lem:dgt4-linearization-from-survival` from the uniform
 thresholds carried by an unnamed threshold field, the form Step 3 of
 `thm:dgt4-many-limits` uses at `sandpile.tex:6304-6310`. -/
@@ -82,6 +85,5 @@ theorem dgt4_survival_inputs_of_exists
   obtain ⟨J, hJ, hthr⟩ := h
   exact Sandpile.dgt4_survival_inputs_of_thresholds hGreenHigh hNormal d hd ν hatom hmean
     hvar hvar' J hJ T hT κ hκ hthr
-
 
 end Sandpile

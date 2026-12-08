@@ -1,4 +1,8 @@
-import LatticeProb.Analysis.SmoothMaximum.SoftComposition
+module
+
+public import LatticeProb.Analysis.SmoothMaximum.SoftComposition
+
+@[expose] public section
 
 /-!
 # Balanced bottleneck recursions

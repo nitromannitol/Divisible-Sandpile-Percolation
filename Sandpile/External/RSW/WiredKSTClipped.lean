@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredKSTBoundaryEntrance
-import Sandpile.External.RSW.TrimPathEndpoints
+module
+
+public import Sandpile.External.RSW.WiredKSTBoundaryEntrance
+public import Sandpile.External.RSW.TrimPathEndpoints
+
+@[expose] public section
 
 /-!
 # Clipping a wired dual crossing

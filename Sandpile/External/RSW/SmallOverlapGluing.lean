@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.BridgePieceSymmetry
-import Sandpile.External.RSW.AspectGluing
+module
+
+public import Sandpile.External.RSW.BridgePieceSymmetry
+public import Sandpile.External.RSW.AspectGluing
+
+@[expose] public section
 
 /-!
 # Long crossings from small extensions

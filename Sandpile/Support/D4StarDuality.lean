@@ -1,5 +1,9 @@
-import Sandpile.Support.BallRectangleDuality
-import Sandpile.Support.RectangleDuality
+module
+
+public import Sandpile.Support.BallRectangleDuality
+public import Sandpile.Support.RectangleDuality
+
+@[expose] public section
 
 /-!
 # The converse planar duality for the dimension-four percolation argument
@@ -79,7 +83,6 @@ lemma starGraph_adj_planeTranslate {z w : Site 2}
       rw [planeTranslate_apply_two, planeTranslate_apply_two]
     · show planeTranslate x z 3 = planeTranslate x w 3
       rw [planeTranslate_apply_three, planeTranslate_apply_three]
-
 
 /-- The star hom from the plane rectangle into the ambient lattice. -/
 def planeRectStarHom (ϑ : ℝ) (r : ℕ) (x : Site 4) :

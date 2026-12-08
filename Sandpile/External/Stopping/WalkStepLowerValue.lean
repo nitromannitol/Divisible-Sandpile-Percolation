@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.CoupledStepLowerValue
-import Sandpile.External.Stopping.RightStoppingValueTransfer
-import Sandpile.External.Stopping.StepWalkRightContinuous
+module
+
+public import Sandpile.External.Stopping.CoupledStepLowerValue
+public import Sandpile.External.Stopping.RightStoppingValueTransfer
+public import Sandpile.External.Stopping.StepWalkRightContinuous
+
+@[expose] public section
 
 /-!
 # Lower stopping-value bound under the walk law

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeStoppingLawTransfer
-import Sandpile.External.Stopping.BrownianValueIntrinsic
+module
+
+public import Sandpile.External.Stopping.CubeStoppingLawTransfer
+public import Sandpile.External.Stopping.BrownianValueIntrinsic
+
+@[expose] public section
 
 /-!
 # Cube-killed Brownian stopping values and path laws

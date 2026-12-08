@@ -1,5 +1,9 @@
-import LatticeProb.Topology.EmbeddedDisks.OrderedClockConvergence
-import LatticeProb.Prob.StoppedPathExitTrials.ContinuousStoppedPath
+module
+
+public import LatticeProb.Topology.EmbeddedDisks.OrderedClockConvergence
+public import LatticeProb.Prob.StoppedPathExitTrials.ContinuousStoppedPath
+
+@[expose] public section
 
 /-!
 # Stopped paths at regular exits

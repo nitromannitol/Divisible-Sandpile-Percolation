@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.AlphaDualBridgeLong
-import Sandpile.External.RSW.ArmTallDuality
+module
+
+public import Sandpile.External.RSW.AlphaDualBridgeLong
+public import Sandpile.External.RSW.ArmTallDuality
+
+@[expose] public section
 
 /-!
 # Narrow bridges and shifted tall crossings

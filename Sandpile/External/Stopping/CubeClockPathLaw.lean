@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.KilledValuePullback
-import Sandpile.External.Stopping.CubeClockConstraint
+module
+
+public import Sandpile.External.Stopping.KilledValuePullback
+public import Sandpile.External.Stopping.CubeClockConstraint
+
+@[expose] public section
 
 /-!
 # Cube-clock values and continuous path laws

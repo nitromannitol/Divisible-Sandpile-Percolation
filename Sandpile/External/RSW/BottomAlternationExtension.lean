@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.VerticalWalk
+module
+
+public import Sandpile.External.RSW.VerticalWalk
+
+@[expose] public section
 
 /-!
 # Boundary extensions for bottom alternation

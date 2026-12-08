@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.UnorientedBridgeInduction
-import Sandpile.External.RSW.ArmDualBridge
+module
+
+public import Sandpile.External.RSW.UnorientedBridgeInduction
+public import Sandpile.External.RSW.ArmDualBridge
+
+@[expose] public section
 
 /-!
 # Planar RSW from unoriented corridor geometry
@@ -34,7 +38,6 @@ theorem planarRSW_of_unoriented_quasi_crossing_estimates
     exact kstBridge_base_comparison_of_unoriented_geometry μ hμ.1 hμ.2.1 hμ.2.2.1 hμ.2.2.2
       (hnear μ hμ) (hnearDual μ hμ) hcover j
   · exact kstBridgeLongBase_1536
-
 
 /-- A uniform shifted arm estimate and the two geometric inclusions imply planar RSW. -/
 theorem planarRSW_of_shifted_arm_estimate_and_unoriented_geometry
@@ -78,7 +81,6 @@ theorem planarRSW_of_dual_bridge_obstruction_and_unoriented_geometry
   exact kstArm_ge_of_shifted_dualBridge_obstruction μ hμ.1 hμ.2.1 hμ.2.2.1 hμ.2.2.2
     s hlarge h64 (hobs μ hμ s hs hdiv)
 
-
 /-- The six-event inclusion and corridor cover imply planar RSW. -/
 theorem planarRSW_of_six_event_and_unoriented_corridor
     (hgeom : ∀ j, kstAdjacentSixEvent (kstBaseScale j) ⊆
@@ -91,6 +93,5 @@ theorem planarRSW_of_six_event_and_unoriented_corridor
   have h64 : 64 ∣ s := dvd_trans (by norm_num : 64 ∣ 192) hdiv
   have hlarge : 64 ≤ s := Nat.le_of_dvd hs h64
   exact one_sub_dual_centeredBridge_le_arm μ hμ.2.1 s hlarge
-
 
 end Sandpile.External.RSW

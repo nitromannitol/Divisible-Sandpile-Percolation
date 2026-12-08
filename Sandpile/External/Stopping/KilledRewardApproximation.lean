@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.KilledGridReward
+module
+
+public import Sandpile.External.Stopping.KilledGridReward
+
+@[expose] public section
 
 /-!
 # Approximation of killed stopping rewards

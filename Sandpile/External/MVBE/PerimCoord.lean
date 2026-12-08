@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # One Gaussian coordinate: the per-coordinate inequalities for the orthant perimeter bound

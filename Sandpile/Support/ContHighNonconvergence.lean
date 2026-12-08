@@ -1,7 +1,11 @@
-import Sandpile.Support.ContNonconvergence
-import Sandpile.Support.ContDGT4Membrane
-import Sandpile.Support.ExponentialMoments
-import Sandpile.Support.ExplFluctuation
+module
+
+public import Sandpile.Support.ContNonconvergence
+public import Sandpile.Support.ContDGT4Membrane
+public import Sandpile.Support.ExponentialMoments
+public import Sandpile.Support.ExplFluctuation
+
+@[expose] public section
 
 /-!
 # Non-convergence of the fluctuation field in high dimension
@@ -199,6 +203,5 @@ theorem high_nonconvergence_of
         (weightedMembraneCov_nonneg hLocalCLT hHeatKernel hd1 (by norm_num) hT hν2 φ hφ)
         (weightedMembraneCov_nonneg hLocalCLT hHeatKernel hd1 (by norm_num) hT hν2 φ hφ) hne)
       Rs Rs' hRs hRs' (hRsconv φ hφ) (hRs'conv φ hφ)
-
 
 end Sandpile.Support

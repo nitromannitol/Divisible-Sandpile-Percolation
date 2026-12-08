@@ -1,4 +1,8 @@
-import Sandpile.Support.AugmentedStoppingPayoff
+module
+
+public import Sandpile.Support.AugmentedStoppingPayoff
+
+@[expose] public section
 
 /-!
 # Stability of stopping values

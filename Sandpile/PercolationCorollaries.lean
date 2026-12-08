@@ -1,5 +1,9 @@
-import Sandpile.MainTheorems
-import Sandpile.External.BallOccupationDensityProved
+module
+
+public import Sandpile.MainTheorems
+public import Sandpile.External.BallOccupationDensityProved
+
+@[expose] public section
 
 /-!
 # Theorems 1.1 and 1.2 without the ball occupation density

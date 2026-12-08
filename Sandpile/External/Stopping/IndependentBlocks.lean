@@ -1,5 +1,9 @@
-import LatticeProb.Prob.MomentInequalities.Blocks
-import LatticeProb.Walk.Infinite
+module
+
+public import LatticeProb.Prob.MomentInequalities.Blocks
+public import LatticeProb.Walk.Infinite
+
+@[expose] public section
 
 /-!
 # Independence of disjoint increment blocks

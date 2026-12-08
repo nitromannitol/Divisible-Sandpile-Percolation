@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.UnorientedCorridorContact
-import Sandpile.External.RSW.UnorientedPlanarRSWReduction
+module
+
+public import Sandpile.External.RSW.UnorientedCorridorContact
+public import Sandpile.External.RSW.UnorientedPlanarRSWReduction
+
+@[expose] public section
 
 /-!
 # Planar RSW from unoriented corridor contact

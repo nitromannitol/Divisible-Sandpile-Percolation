@@ -1,4 +1,8 @@
-import Sandpile.Support.ExplOptionalSampling
+module
+
+public import Sandpile.Support.ExplOptionalSampling
+
+@[expose] public section
 
 /-!
 # Bounded Optional Sampling for Continuous Martingales
@@ -57,6 +61,5 @@ theorem integrable_stopped_martingale_eq_of_continuous {Ω : Type*}
   have hzero : (∫ ω, M 0 ω ∂P) = ∫ ω, M (T + 1) ω ∂P := by
     simpa using hM.setIntegral_eq (show (0 : ℝ≥0) ≤ T + 1 from zero_le) MeasurableSet.univ
   exact ⟨hI, hlast.trans hzero.symm⟩
-
 
 end Sandpile.Support

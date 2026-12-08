@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.QuasiCrossing
-import Sandpile.External.RSW.BondWalk
+module
+
+public import Sandpile.External.RSW.QuasiCrossing
+public import Sandpile.External.RSW.BondWalk
+
+@[expose] public section
 
 /-!
 # Gluing an open walk to a quasi-crossing wall

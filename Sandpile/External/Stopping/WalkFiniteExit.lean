@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.LatticeCubeBoundary
-import LatticeProb.Graph.ExitTime
-import LatticeProb.Graph.WalkAverage
+module
+
+public import Sandpile.External.Stopping.LatticeCubeBoundary
+public import LatticeProb.Graph.ExitTime
+public import LatticeProb.Graph.WalkAverage
+
+@[expose] public section
 
 /-!
 # Simple random walk exits finite sets

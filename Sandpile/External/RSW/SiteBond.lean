@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.Threshold
+module
+
+public import Sandpile.External.RSW.Threshold
+
+@[expose] public section
 
 /-!
 # From site configurations to bond configurations

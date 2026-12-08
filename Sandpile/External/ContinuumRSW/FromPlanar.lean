@@ -1,6 +1,10 @@
-import Sandpile.External.ContinuumRSW.MeshCrossings
-import Sandpile.External.ContinuumRSW
-import Sandpile.Support.CrossZeroLimit
+module
+
+public import Sandpile.External.ContinuumRSW.MeshCrossings
+public import Sandpile.External.ContinuumRSW
+public import Sandpile.Support.CrossZeroLimit
+
+@[expose] public section
 
 /-!
 # Continuum RSW from planar RSW

@@ -1,9 +1,13 @@
-import Sandpile.Frozen.D23CriticalLevelPercolation
-import Sandpile.External.LSSDominationProved
-import Sandpile.External.ContinuumRSWProved
-import Sandpile.External.PittGaussianFKGProved
-import Sandpile.External.BallOccupationDensityProved
-import Sandpile.External.CubeStoppingStabilityProved
+module
+
+public import Sandpile.Frozen.D23CriticalLevelPercolation
+public import Sandpile.External.LSSDominationProved
+public import Sandpile.External.ContinuumRSWProved
+public import Sandpile.External.PittGaussianFKGProved
+public import Sandpile.External.BallOccupationDensityProved
+public import Sandpile.External.CubeStoppingStabilityProved
+
+@[expose] public section
 
 /-!
 # Critical-level percolation in dimensions two and three

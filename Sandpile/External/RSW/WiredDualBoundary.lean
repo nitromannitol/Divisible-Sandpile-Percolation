@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.WiredDualInterior
+module
+
+public import Sandpile.External.RSW.WiredDualInterior
+
+@[expose] public section
 
 /-!
 # Boundary constraints for wired dual walks

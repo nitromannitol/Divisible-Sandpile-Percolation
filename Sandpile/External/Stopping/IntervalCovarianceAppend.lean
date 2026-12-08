@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.IntervalCovariance
+module
+
+public import Sandpile.External.Stopping.IntervalCovariance
+
+@[expose] public section
 
 /-!
 # Brownian covariance in endpoint form

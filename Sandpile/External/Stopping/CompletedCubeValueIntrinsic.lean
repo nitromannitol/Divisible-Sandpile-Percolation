@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeStoppingValueLaw
-import Sandpile.External.Stopping.ContinuousVersionCubeValue
+module
+
+public import Sandpile.External.Stopping.CubeStoppingValueLaw
+public import Sandpile.External.Stopping.ContinuousVersionCubeValue
+
+@[expose] public section
 
 /-!
 # Completed cube stopping values and realization

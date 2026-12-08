@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.CoupledBrownianCubeExit
-import Sandpile.External.Stopping.LatticeCubeExitFinite
-import Sandpile.External.Stopping.CenteredWalkCoupling
+module
+
+public import Sandpile.External.Stopping.CoupledBrownianCubeExit
+public import Sandpile.External.Stopping.LatticeCubeExitFinite
+public import Sandpile.External.Stopping.CenteredWalkCoupling
+
+@[expose] public section
 
 /-!
 # Coupled invariance principle for cube-stopped walks

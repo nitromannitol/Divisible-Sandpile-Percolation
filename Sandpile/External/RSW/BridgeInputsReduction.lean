@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.ShiftedBridgeReduction
-import Sandpile.External.RSW.BaseScaleReduction
-import Sandpile.External.RSW.BondSymmetry
+module
+
+public import Sandpile.External.RSW.ShiftedBridgeReduction
+public import Sandpile.External.RSW.BaseScaleReduction
+public import Sandpile.External.RSW.BondSymmetry
+
+@[expose] public section
 
 /-!
 # Reduction to bridge estimates

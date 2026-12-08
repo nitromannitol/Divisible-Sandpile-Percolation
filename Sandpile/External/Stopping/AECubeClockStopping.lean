@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.AECubeClockConstraint
+module
+
+public import Sandpile.External.Stopping.AECubeClockConstraint
+
+@[expose] public section
 
 /-!
 # Almost-sure cube exit stopping events

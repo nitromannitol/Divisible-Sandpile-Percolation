@@ -1,4 +1,8 @@
-import Sandpile.Support.SquareSummableStability
+module
+
+public import Sandpile.Support.SquareSummableStability
+
+@[expose] public section
 
 /-!
 # Extended nonnegative sums and square-summable defects

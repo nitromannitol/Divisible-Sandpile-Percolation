@@ -1,6 +1,10 @@
-import Sandpile.External.ContinuumRSW.SampledCrossing
-import Sandpile.Support.CrossRectangleWalk
-import Sandpile.Support.CrossingWitness
+module
+
+public import Sandpile.External.ContinuumRSW.SampledCrossing
+public import Sandpile.Support.CrossRectangleWalk
+public import Sandpile.Support.CrossingWitness
+
+@[expose] public section
 
 /-!
 # Grid approximation of rectangle crossings

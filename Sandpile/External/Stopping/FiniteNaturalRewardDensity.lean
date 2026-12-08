@@ -1,7 +1,11 @@
-import Sandpile.External.Stopping.NaturalFiniteStoppingReward
-import Sandpile.External.Stopping.StepRewardIntegrable
-import Sandpile.External.Stopping.ApproximatedClockValue
-import LatticeProb.Prob.BrownianExcursions.BoundedStopping
+module
+
+public import Sandpile.External.Stopping.NaturalFiniteStoppingReward
+public import Sandpile.External.Stopping.StepRewardIntegrable
+public import Sandpile.External.Stopping.ApproximatedClockValue
+public import LatticeProb.Prob.BrownianExcursions.BoundedStopping
+
+@[expose] public section
 
 /-!
 # Density of finite natural stopping rewards

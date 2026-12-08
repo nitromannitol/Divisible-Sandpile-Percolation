@@ -1,6 +1,10 @@
-import Sandpile.External.CubeStoppingStabilityProved
-import Sandpile.External.ContinuumStoppingStabilityProved
-import Sandpile.Frozen.DLT4KilledScaling
+module
+
+public import Sandpile.External.CubeStoppingStabilityProved
+public import Sandpile.External.ContinuumStoppingStabilityProved
+public import Sandpile.Frozen.DLT4KilledScaling
+
+@[expose] public section
 
 /-!
 # Killed scaling below dimension four

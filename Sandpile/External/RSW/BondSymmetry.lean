@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.FieldBondLaw
+module
+
+public import Sandpile.External.RSW.FieldBondLaw
+
+@[expose] public section
 
 /-!
 # Symmetries of the induced bond law

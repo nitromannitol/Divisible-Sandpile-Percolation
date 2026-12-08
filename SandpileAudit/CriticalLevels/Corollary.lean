@@ -1,6 +1,10 @@
-import Mathlib
-import Sandpile.External.BallOccupationDensityProved
-import SandpileAudit.CriticalLevels.Solution
+module
+
+public import Mathlib
+public import Sandpile.External.BallOccupationDensityProved
+public import SandpileAudit.CriticalLevels.Solution
+
+@[expose] public section
 
 /-!
 # Corollary: CriticalLevels without the ball occupation density

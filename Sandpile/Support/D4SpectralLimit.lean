@@ -1,5 +1,9 @@
-import Sandpile.Support.D4FourierEnergyIntegrable
-import Sandpile.Continuum.Membrane
+module
+
+public import Sandpile.Support.D4FourierEnergyIntegrable
+public import Sandpile.Continuum.Membrane
+
+@[expose] public section
 
 /-!
 # Infinite-time limit of the membrane Fourier energy

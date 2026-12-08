@@ -1,8 +1,12 @@
-import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExitStopping
-import Sandpile.External.Stopping.SandpileBrownianCubeExit
-import Sandpile.External.Stopping.CubeStoppedPathLimit
-import Sandpile.External.Stopping.RightFiltrationKilledValue
-import Sandpile.Support.ExplKilledValue
+module
+
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExitStopping
+public import Sandpile.External.Stopping.SandpileBrownianCubeExit
+public import Sandpile.External.Stopping.CubeStoppedPathLimit
+public import Sandpile.External.Stopping.RightFiltrationKilledValue
+public import Sandpile.Support.ExplKilledValue
+
+@[expose] public section
 
 /-!
 # Cube killing and regular exit clocks
@@ -41,7 +45,6 @@ theorem cube_constraint_iff_le_truncated_regular_clock {d : ℕ}
     (∀ s < τ, ∀ i, |f s i - x i| ≤ 1) ↔ τ ≤ min η T := by
   rw [cube_constraint_iff_le_regular_clock f x η τ hbefore hafter, le_min_iff]
   exact ⟨fun h => ⟨h, hτT⟩, And.left⟩
-
 
 /-- On regular Brownian paths, the cube payoff class is the class of stops
 bounded by the truncated first exit from the open cube. -/
@@ -83,7 +86,6 @@ theorem cubeStoppingPayoffs_eq_clockPayoffs {Ω : Type*} [MeasurableSpace Ω]
     rw [hclock] at hkillω
     exact (cube_constraint_iff_le_truncated_regular_clock (fun t => B t ω) x _ _ T
       (hτT ω) hregω.2.1 hregω.2.2).2 hkillω
-
 
 /-- The open-cube exit truncated at a finite horizon is a natural-filtration
 stopping time for a continuous process. -/

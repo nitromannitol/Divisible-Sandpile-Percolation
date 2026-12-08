@@ -1,6 +1,10 @@
-import Sandpile.Support.PathStoppingApproximation
-import Sandpile.Support.StopMeasurable
-import LatticeProb.Prob.BrownianPathLaws.BrownianRestartCanonical
+module
+
+public import Sandpile.Support.PathStoppingApproximation
+public import Sandpile.Support.StopMeasurable
+public import LatticeProb.Prob.BrownianPathLaws.BrownianRestartCanonical
+
+@[expose] public section
 
 /-!
 # Measurable continuation payoffs

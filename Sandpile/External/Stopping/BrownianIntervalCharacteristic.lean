@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.IntervalCovarianceAppend
-import LatticeProb.Prob.Scaling.BrownianFdd
+module
+
+public import Sandpile.External.Stopping.IntervalCovarianceAppend
+public import LatticeProb.Prob.Scaling.BrownianFdd
+
+@[expose] public section
 
 /-!
 # Characteristic functions of Brownian interval increments

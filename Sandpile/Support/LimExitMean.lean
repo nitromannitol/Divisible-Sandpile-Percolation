@@ -1,5 +1,9 @@
-import Sandpile.Support.LimExitTail
-import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
+module
+
+public import Sandpile.Support.LimExitTail
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianExitTime
+
+@[expose] public section
 
 /-!
 # Geometric decay of the mean ball-exit overshoot
@@ -182,7 +186,6 @@ theorem integrable_exitOvershoot (hm : ∀ t, StronglyMeasurable (B t))
         ≤ ‖(LatticeProb.exitTime B y s ω).toReal‖ := le_abs_self _
     have h2 : -t ≤ |t| := neg_le_abs t
     linarith
-
 
 /-- The integrated one-step inequality. -/
 theorem integral_exitOvershoot_step (_hd : 0 < d) (_hB : IsBrownian d y B P)

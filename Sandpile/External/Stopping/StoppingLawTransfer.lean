@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.IndistinguishableStoppingValue
-import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBound
-import LatticeProb.Prob.BrownianExcursions.BoundedStopping
+module
+
+public import Sandpile.External.Stopping.IndistinguishableStoppingValue
+public import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBound
+public import LatticeProb.Prob.BrownianExcursions.BoundedStopping
+
+@[expose] public section
 
 /-!
 # Finite stopping rewards and path laws

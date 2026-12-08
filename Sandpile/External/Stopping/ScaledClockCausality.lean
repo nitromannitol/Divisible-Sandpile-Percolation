@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ScaledClockFiltration
+module
+
+public import Sandpile.External.Stopping.ScaledClockFiltration
+
+@[expose] public section
 
 /-!
 # Causality of normalized clock distributions

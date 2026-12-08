@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.DualReflection
+module
+
+public import Sandpile.External.RSW.DualReflection
+
+@[expose] public section
 
 /-!
 # Reflection invariance of dual bonds

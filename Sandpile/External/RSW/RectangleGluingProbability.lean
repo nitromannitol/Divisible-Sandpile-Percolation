@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.RectangleGluing
-import Sandpile.External.RSW.DualRotatedProbability
+module
+
+public import Sandpile.External.RSW.RectangleGluing
+public import Sandpile.External.RSW.DualRotatedProbability
+
+@[expose] public section
 
 /-!
 # Rectangle gluing for associated bond laws

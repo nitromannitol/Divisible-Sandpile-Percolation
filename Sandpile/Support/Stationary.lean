@@ -1,8 +1,12 @@
-import Sandpile.Law
-import Sandpile.Support.Odometer
-import Sandpile.Support.Kernel
-import Sandpile.Support.Translation
-import LatticeProb.Prob.MomentInequalities.WeightedCLT
+module
+
+public import Sandpile.Law
+public import Sandpile.Support.Odometer
+public import Sandpile.Support.Kernel
+public import Sandpile.Support.Translation
+public import LatticeProb.Prob.MomentInequalities.WeightedCLT
+
+@[expose] public section
 
 /-!
 # Stationarity and integrability of the odometer in the scenery
@@ -208,7 +212,6 @@ theorem odometerOf_le_bound (ζ : Site d → ℝ) :
         push_cast; ring
       rw [hcast]
       exact add_le_add hzeta havg
-
 
 /-! ### Integrability and stationarity of the mean odometer -/
 

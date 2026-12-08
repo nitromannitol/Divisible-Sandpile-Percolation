@@ -1,4 +1,8 @@
-import LatticeProb.Prob.BrownianPathLaws.BrownianStrongMarkov
+module
+
+public import LatticeProb.Prob.BrownianPathLaws.BrownianStrongMarkov
+
+@[expose] public section
 
 /-!
 # Events selecting a stopped continuation

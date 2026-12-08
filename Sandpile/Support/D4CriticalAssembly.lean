@@ -1,10 +1,14 @@
-import Mathlib
-import Sandpile.Law
-import Sandpile.External.VarianceScale
-import Sandpile.External.HeatKernelBounds
-import Sandpile.Support.SceneryBridge
-import Sandpile.Support.MeanLocalization
-import Sandpile.Frozen.MeanLocalization
+module
+
+public import Mathlib
+public import Sandpile.Law
+public import Sandpile.External.VarianceScale
+public import Sandpile.External.HeatKernelBounds
+public import Sandpile.Support.SceneryBridge
+public import Sandpile.Support.MeanLocalization
+public import Sandpile.Frozen.MeanLocalization
+
+@[expose] public section
 
 /-!
 # Critical-Level Block Assembly
@@ -158,7 +162,6 @@ theorem exit_value_expectation_arith
   subst hb
   linarith
 
-
 /-- Localization-deficit arithmetic: a nonnegative deficit bounded by
 `C e^{-c A²} M` with `M ≤ K log r` and `C K e^{-c A²} ≤ c₀/4` is at most
 `c₀ log r / 4`. -/
@@ -178,7 +181,6 @@ theorem localization_deficit_arith
   have h4 : (c₀ / 4) * Real.log r = c₀ * Real.log r / 4 := by ring
   linarith
 
-
 /-- Localization lower-bound arithmetic of Step 1a: if the mean odometer is at
 least `c₀ log t` and the localization deficit is at most half of it, the
 localized mean is at least `c₀ log t / 2`. -/
@@ -187,7 +189,6 @@ theorem localized_mean_lower_arith
     (hmean : c₀ * Real.log t ≤ Mloc + D) (hD : D ≤ c₀ * Real.log t / 2) :
     c₀ * Real.log t / 2 ≤ Mloc := by
   linarith
-
 
 /-- Exit-tail deficit arithmetic of Step 1a: a deficit bounded by the exit
 probability `p ≤ C / Aex^2` times a payoff bound `M` is at most `c₀ log r / 4`
@@ -301,7 +302,6 @@ theorem exit_tail_small (C Aex : ℝ) (_hC : 0 ≤ C) (hC2 : C ≤ 2) (hAex : 2 
   have e3 : (2:ℝ) / 4 = 1 / 2 := by norm_num
   rw [e3] at e2
   linarith
-
 
 /-- Good-event mean lower bound: if the exit value `EY` is bounded below by
 `(1 - p) · m` with tail `p ≤ 1/2`, then `m / 2 ≤ EY`. -/

@@ -1,5 +1,9 @@
-import Sandpile.Continuum.Stopping
-import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+module
+
+public import Sandpile.Continuum.Stopping
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+
+@[expose] public section
 
 /-!
 # Past and future increments of continuous paths

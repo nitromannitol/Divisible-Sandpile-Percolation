@@ -1,4 +1,8 @@
-import LatticeProb.Prob.MomentInequalities.LpSmooth
+module
+
+public import LatticeProb.Prob.MomentInequalities.LpSmooth
+
+@[expose] public section
 
 /-!
 # Convexity bound on the resampling quotient

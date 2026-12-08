@@ -1,5 +1,9 @@
-import Sandpile.Frozen.DGT4OriginFrozen
-import Sandpile.Support.Dgt4ThresholdChain
+module
+
+public import Sandpile.Frozen.DGT4OriginFrozen
+public import Sandpile.Support.Dgt4ThresholdChain
+
+@[expose] public section
 
 /-!
 # The contact event through the killed odometer
@@ -53,7 +57,6 @@ theorem symmDiff_contact_eq_killed
               (Sandpile.scenery d σ) n) 0 < -Sandpile.scenery d σ 0} A) :=
   measure_symmDiff_congr_left _
     ((Sandpile.Frozen.dgt4_origin_frozen d hd ν hatom hmean hvar hvar').1 n).1
-
 
 /-- `ThresholdRelativeError`, the threshold comparison of both case proofs, written
 with the contact event replaced by `{-ζ(0) > Pw_n(0)}`. -/

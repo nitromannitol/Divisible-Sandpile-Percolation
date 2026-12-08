@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredKSTDualEdges
-import Sandpile.External.RSW.WiredDualStrip
+module
+
+public import Sandpile.External.RSW.WiredKSTDualEdges
+public import Sandpile.External.RSW.WiredDualStrip
+
+@[expose] public section
 
 /-!
 # Central vertices of the wired dual boundary

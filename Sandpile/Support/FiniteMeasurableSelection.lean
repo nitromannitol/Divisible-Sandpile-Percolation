@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.MeasurableSpace.Constructions
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 /-!
 # Selection from a finite measurable cover

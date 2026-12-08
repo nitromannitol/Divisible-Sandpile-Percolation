@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.KilledWalkCoupling
-import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExitStopping
+module
+
+public import Sandpile.External.Stopping.KilledWalkCoupling
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianOpenExitStopping
+
+@[expose] public section
 
 /-!
 # Measurable cube-stopped paths

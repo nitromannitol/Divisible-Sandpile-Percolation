@@ -1,7 +1,11 @@
-import Sandpile.Support.ExplBrownianSemigroup
-import Sandpile.Support.ExplHorizon
-import Sandpile.Support.StopMeasurable
-import Sandpile.Support.ExplGreenFubini
+module
+
+public import Sandpile.Support.ExplBrownianSemigroup
+public import Sandpile.Support.ExplHorizon
+public import Sandpile.Support.StopMeasurable
+public import Sandpile.Support.ExplGreenFubini
+
+@[expose] public section
 
 /-!
 # Brownian Path-Radius Envelope
@@ -28,7 +32,6 @@ open Sandpile.Continuum
 noncomputable def brownianPathRadius {Ω : Type*} {d : ℕ}
     (B : ℝ≥0 → Ω → Space d) (x : Space d) (T : ℝ≥0) (ω : Ω) : ℝ :=
   sSup ((fun s : ℝ≥0 => ‖B s ω - x‖) '' Set.Icc 0 T)
-
 
 /-- `a < brownianPathRadius B x T ω` iff the path exceeds displacement `a` from `x`
 at some time `s ≤ T`: the defining `sSup` over a compact, continuous image is

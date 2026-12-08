@@ -1,4 +1,8 @@
-import LatticeProb.Analysis.Sobolev.TestFnCutoff
+module
+
+public import LatticeProb.Analysis.Sobolev.TestFnCutoff
+
+@[expose] public section
 
 /-!
 # A compact cutoff for a bounded domain

@@ -1,4 +1,8 @@
-import Sandpile.Support.ContWeightedCoeff
+module
+
+public import Sandpile.Support.ContWeightedCoeff
+
+@[expose] public section
 
 /-!
 # Covariance of the finite-time membrane field

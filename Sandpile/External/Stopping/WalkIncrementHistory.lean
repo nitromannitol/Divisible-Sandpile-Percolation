@@ -1,7 +1,11 @@
-import Sandpile.External.Stopping.WalkContinuity
-import Sandpile.External.Stopping.StoppedWalkClockHistory
-import Sandpile.External.Stopping.FutureIncrementPath
-import Sandpile.External.Stopping.IndependentBlockObservations
+module
+
+public import Sandpile.External.Stopping.WalkContinuity
+public import Sandpile.External.Stopping.StoppedWalkClockHistory
+public import Sandpile.External.Stopping.FutureIncrementPath
+public import Sandpile.External.Stopping.IndependentBlockObservations
+
+@[expose] public section
 
 /-!
 # Walk observations and increment blocks

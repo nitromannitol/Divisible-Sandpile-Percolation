@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.TranslatedArm
+module
+
+public import Sandpile.External.RSW.TranslatedArm
+
+@[expose] public section
 
 /-!
 # Targets of translated arms

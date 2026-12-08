@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.RightFiltrationKilledValue
+module
+
+public import Sandpile.External.Stopping.RightFiltrationKilledValue
+
+@[expose] public section
 
 /-!
 # Killed stopping values as clipped rewards

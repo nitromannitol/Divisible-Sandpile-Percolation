@@ -1,5 +1,9 @@
-import Sandpile.Support.LimBallStoppedTail
-import Sandpile.Support.LimExitMean
+module
+
+public import Sandpile.Support.LimBallStoppedTail
+public import Sandpile.Support.LimExitMean
+
+@[expose] public section
 
 /-!
 # A rate for the `L²` convergence of the ball-stopped kernel
@@ -173,7 +177,6 @@ theorem integrable_centredKernel_rpow {d : ℕ} (hd : d = 2 ∨ d = 3) {s : ℝ}
       hdim hα ?_ hmeas.aestronglyMeasurable
     filter_upwards [hae] with y hy
     exact centredKernel_three_rpow_le hs hy
-
 
 /-! ### From the mass to the `L²` norm, with a rate -/
 

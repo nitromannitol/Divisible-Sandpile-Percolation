@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.ConditionalPredictorConvergence
+module
+
+public import Sandpile.External.Stopping.ConditionalPredictorConvergence
+
+@[expose] public section
 
 /-!
 # Approximation of finite stopping times by conditional predictions

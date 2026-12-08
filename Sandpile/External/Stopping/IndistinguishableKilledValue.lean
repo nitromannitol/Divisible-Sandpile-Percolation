@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.IndistinguishableStoppingValue
-import Sandpile.External.Stopping.AECubeStoppingValue
+module
+
+public import Sandpile.External.Stopping.IndistinguishableStoppingValue
+public import Sandpile.External.Stopping.AECubeStoppingValue
+
+@[expose] public section
 
 /-!
 # Killed stopping values of indistinguishable processes

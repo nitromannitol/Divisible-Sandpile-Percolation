@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CenteredGeometry
-import Sandpile.External.RSW.RectangleGluing
+module
+
+public import Sandpile.External.RSW.CenteredGeometry
+public import Sandpile.External.RSW.RectangleGluing
+
+@[expose] public section
 
 /-!
 # Quasi-crossings

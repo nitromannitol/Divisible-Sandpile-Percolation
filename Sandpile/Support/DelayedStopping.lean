@@ -1,5 +1,9 @@
-import Mathlib.Probability.Process.Stopping
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import Mathlib.Probability.Process.Stopping
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-!
 # Delayed stopping times

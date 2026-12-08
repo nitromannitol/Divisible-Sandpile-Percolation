@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.SiteBondCrossing
-import LatticeProb.Percolation.FormalMath.Literature.PlanarDuality
+module
+
+public import Sandpile.External.RSW.SiteBondCrossing
+public import LatticeProb.Percolation.FormalMath.Literature.PlanarDuality
+
+@[expose] public section
 
 /-!
 # Discrete bond crossing duality

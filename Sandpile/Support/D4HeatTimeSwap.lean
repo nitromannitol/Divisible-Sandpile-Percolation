@@ -1,7 +1,11 @@
-import Sandpile.Support.D4MembraneInfiniteVariance
-import Sandpile.Support.D4Fubini
-import Sandpile.Support.D4HeatFourier
-import Sandpile.Support.ContCovKappa
+module
+
+public import Sandpile.Support.D4MembraneInfiniteVariance
+public import Sandpile.Support.D4Fubini
+public import Sandpile.Support.D4HeatFourier
+public import Sandpile.Support.ContCovKappa
+
+@[expose] public section
 
 /-!
 # Time and Fourier representation of the heat variance

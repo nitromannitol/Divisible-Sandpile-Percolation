@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.LocalKSTSubpath
+module
+
+public import Sandpile.External.RSW.LocalKSTSubpath
+
+@[expose] public section
 
 /-!
 # Obstructions on a strip subpath

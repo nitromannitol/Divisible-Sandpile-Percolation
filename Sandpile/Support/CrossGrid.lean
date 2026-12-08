@@ -1,6 +1,10 @@
-import Sandpile.Support.CrossPath
-import Sandpile.Support.RectangleIntersection
-import Sandpile.Support.BlockGeometry
+module
+
+public import Sandpile.Support.CrossPath
+public import Sandpile.Support.RectangleIntersection
+public import Sandpile.Support.BlockGeometry
+
+@[expose] public section
 
 /-! # Discretized planar duality
 
@@ -276,7 +280,6 @@ theorem exists_mesh {s δ : ℝ} (hs : 0 < s) (hδ : 0 < δ) :
     rw [show 2 * (s / ((m + 1 : ℕ) : ℝ)) = (2 * s) / ((m + 1 : ℕ) : ℝ) from by ring,
       div_le_iff₀ hmpos]
     nlinarith
-
 
 /-- Continuum planar duality for a square, at the cost of the level `η`: for a
 continuous field on the plane and every `η > 0`, either the superlevel set at

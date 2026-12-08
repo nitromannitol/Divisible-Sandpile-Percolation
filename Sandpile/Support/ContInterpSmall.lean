@@ -1,5 +1,9 @@
-import Sandpile.Support.ContHeatPotentialFD
-import Sandpile.Support.GreenSup
+module
+
+public import Sandpile.Support.ContHeatPotentialFD
+public import Sandpile.Support.GreenSup
+
+@[expose] public section
 
 /-!
 # Lindeberg Smallness of the Rescaled Linear Field's Coefficients
@@ -103,7 +107,6 @@ by
             (mul_le_mul_of_nonneg_left hY hs0)
       _ = R ^ ((d : ℝ) / 2 - 2) * (C * Sandpile.greenSupRate d (⌊R ^ 2 * r⌋₊ + 1)) := by ring
 
-
 /-- **The coefficient of the rescaled linear field is bounded by the rescaled
 supremum of the truncated Green kernel.** -/
 theorem abs_interpCoeff_le {C : ℝ} (hC : 0 ≤ C)
@@ -130,7 +133,6 @@ by
     mul_le_mul_of_nonneg_left (interp_corner_bounds hC hsup hR hr _ y).2 (hW ε)) ?_
   rw [← Finset.sum_mul, hsum, one_mul]
 
-
 /-- The dimension-one rate bound. -/
 theorem rate_bound_one {r R : ℝ} (hr : 0 ≤ r) (hR : 1 ≤ R) :
     R ^ (-(3 / 2) : ℝ) * Real.sqrt ((⌊R ^ 2 * r⌋₊ : ℝ) + 1)
@@ -155,8 +157,6 @@ by
         rw [← mul_assoc, hmul]
         ring
 
-
-
 /-- The dimension-two rate bound. -/
 theorem rate_bound_two {r R : ℝ} (hr : 0 ≤ r) (hR : 1 ≤ R) :
     R ^ (-(1 : ℝ)) * (1 + Real.log ((⌊R ^ 2 * r⌋₊ : ℝ) + 1))
@@ -175,8 +175,6 @@ by
     ring
   have hrw : (0 : ℝ) ≤ R ^ (-(1 : ℝ)) := Real.rpow_nonneg hR0.le _
   nlinarith [hlog, hsplit, hrw]
-
-
 
 /-- `log R / R` vanishes at infinity, written with the real power. -/
 theorem tendsto_log_mul_rpow_neg_one :

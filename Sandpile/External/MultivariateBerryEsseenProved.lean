@@ -1,6 +1,10 @@
-import Sandpile.External.MVBE.MvbeOrthantBerryEsseen
-import Sandpile.External.MVBE.PerimQuarterProved
-import Sandpile.External.MVBE.WhiteningBridge
+module
+
+public import Sandpile.External.MVBE.MvbeOrthantBerryEsseen
+public import Sandpile.External.MVBE.PerimQuarterProved
+public import Sandpile.External.MVBE.WhiteningBridge
+
+@[expose] public section
 
 /-!
 # The multivariate Berry–Esseen comparison

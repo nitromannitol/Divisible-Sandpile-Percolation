@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.RefinedLatticeWalk
-import Sandpile.External.RSW.WiredKSTDualEdges
+module
+
+public import Sandpile.External.RSW.RefinedLatticeWalk
+public import Sandpile.External.RSW.WiredKSTDualEdges
+
+@[expose] public section
 
 /-!
 # Refined dual connectors

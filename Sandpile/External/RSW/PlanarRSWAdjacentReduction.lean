@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.UnorientedCorridorGeometry
-import Sandpile.External.RSW.UnorientedPlanarRSWContact
-import Sandpile.External.RSW.AdjacentDisjointWalls
+module
+
+public import Sandpile.External.RSW.UnorientedCorridorGeometry
+public import Sandpile.External.RSW.UnorientedPlanarRSWContact
+public import Sandpile.External.RSW.AdjacentDisjointWalls
+
+@[expose] public section
 
 /-!
 # Planar RSW from the adjacent-scale construction

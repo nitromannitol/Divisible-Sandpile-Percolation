@@ -1,7 +1,11 @@
-import Sandpile.Support.BrownianStoppingConcatenation
-import Sandpile.Support.PathStoppingApproximation
-import Sandpile.Support.StoppingTimeSelection
-import Sandpile.Support.D23CubeValueRegularity
+module
+
+public import Sandpile.Support.BrownianStoppingConcatenation
+public import Sandpile.Support.PathStoppingApproximation
+public import Sandpile.Support.StoppingTimeSelection
+public import Sandpile.Support.D23CubeValueRegularity
+
+@[expose] public section
 
 /-!
 # Selecting Brownian continuation rules

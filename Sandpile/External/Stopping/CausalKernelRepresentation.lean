@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.AdaptedKernelQuantile
-import Mathlib.Probability.Kernel.Disintegration.StandardBorel
+module
+
+public import Sandpile.External.Stopping.AdaptedKernelQuantile
+public import Mathlib.Probability.Kernel.Disintegration.StandardBorel
+
+@[expose] public section
 
 /-!
 # Representation of causal joint laws

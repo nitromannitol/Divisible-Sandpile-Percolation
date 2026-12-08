@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkStepMoments
-import LatticeProb.Walk.MaxDisp
-import Mathlib.Probability.CentralLimitTheorem
+module
+
+public import Sandpile.External.Stopping.WalkStepMoments
+public import LatticeProb.Walk.MaxDisp
+public import Mathlib.Probability.CentralLimitTheorem
+
+@[expose] public section
 
 /-!
 # Central limit theorem for walk projections

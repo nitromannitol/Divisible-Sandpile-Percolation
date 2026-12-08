@@ -1,4 +1,8 @@
-import Sandpile.Support.BrownianPolynomialReward
+module
+
+public import Sandpile.Support.BrownianPolynomialReward
+
+@[expose] public section
 
 /-!
 # Uniform bounds for translated Brownian rewards

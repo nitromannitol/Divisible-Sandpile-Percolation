@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Raic's Lemma 2.7: the real-analysis core (L12a) and the Gaussian tensor bounds (L9)

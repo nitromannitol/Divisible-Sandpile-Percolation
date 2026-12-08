@@ -1,4 +1,8 @@
-import Sandpile.Support.CrossBallGauss
+module
+
+public import Sandpile.Support.CrossBallGauss
+
+@[expose] public section
 
 /-!
 # Square integrability of the ball kernel
@@ -168,7 +172,6 @@ theorem integrableOn_centredKernel_sq {d : ℕ} (hd : d = 2 ∨ d = 3) {s : ℝ}
       ((measurable_centredKernel 3 s).pow_const 2).aestronglyMeasurable
     filter_upwards [hae] with x hx
     exact centredKernel_three_sq_le hs hx
-
 
 /-- Hence it is integrable on the plane: it vanishes off that ball. -/
 theorem integrable_centredKernel_sq {d : ℕ} (hd : d = 2 ∨ d = 3) {s : ℝ} (hs : 0 < s) :

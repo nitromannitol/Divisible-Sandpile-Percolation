@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.EdgeCarrierBridge
+module
+
+public import Sandpile.External.RSW.EdgeCarrierBridge
+
+@[expose] public section
 
 /-!
 # Extending lattice-edge laws

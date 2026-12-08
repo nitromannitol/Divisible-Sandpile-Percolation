@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ScaleInverseBounds
+module
+
+public import Sandpile.External.RSW.ScaleInverseBounds
+
+@[expose] public section
 
 /-!
 # Comparison-function bound for the cascade

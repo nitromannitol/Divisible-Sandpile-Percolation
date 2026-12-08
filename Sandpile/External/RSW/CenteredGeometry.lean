@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.CenteredCrossing
-import Sandpile.Support.GridRectangle
+module
+
+public import Sandpile.External.RSW.CenteredCrossing
+public import Sandpile.Support.GridRectangle
+
+@[expose] public section
 
 /-!
 # Geometric centered crossings

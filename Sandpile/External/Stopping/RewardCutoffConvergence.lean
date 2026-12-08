@@ -1,5 +1,9 @@
-import Sandpile.Support.ExplCutoff
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+module
+
+public import Sandpile.Support.ExplCutoff
+public import Mathlib.MeasureTheory.Integral.DominatedConvergence
+
+@[expose] public section
 
 /-!
 # Convergence of cutoff rewards

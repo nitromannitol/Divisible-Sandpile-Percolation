@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.KilledStepReward
-import Sandpile.Support.ExplBallExit
+module
+
+public import Sandpile.External.Stopping.KilledStepReward
+public import Sandpile.Support.ExplBallExit
+
+@[expose] public section
 
 /-!
 # Almost-sure killing for diffusive step walks

@@ -1,6 +1,10 @@
-import Sandpile.Support.LinStep3Sites
-import Sandpile.Support.LinStep2Pi
-import Sandpile.Support.LinHarmonicWindow
+module
+
+public import Sandpile.Support.LinStep3Sites
+public import Sandpile.Support.LinStep2Pi
+public import Sandpile.Support.LinHarmonicWindow
+
+@[expose] public section
 
 /-!
 # The Step 3 covariance estimate along one pair of paths
@@ -97,7 +101,6 @@ theorem integral_survival_mul_eq_measureReal (ν : Measure ℝ) [IsProbabilityMe
       ring
   rw [hfun, integral_indicator_one
     ((measurableSet_survivalSet n i X).inter (measurableSet_survivalSet n j Y))]
-
 
 /-- **The covariance estimate of Step 3 along one pair of paths**
 (`sandpile.tex:5579-5605`). -/

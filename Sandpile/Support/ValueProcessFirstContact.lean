@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianFirstContact
-import Sandpile.External.ContinuumOptimalStopping
-import Sandpile.Support.SnellValueZero
+module
+
+public import Sandpile.Support.BrownianFirstContact
+public import Sandpile.External.ContinuumOptimalStopping
+public import Sandpile.Support.SnellValueZero
+
+@[expose] public section
 
 /-!
 # Value processes and first contact

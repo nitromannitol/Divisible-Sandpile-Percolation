@@ -1,8 +1,12 @@
-import Sandpile.External.RSW.ArmBridge
-import Sandpile.External.RSW.EdgeSymmetry
-import Sandpile.External.RSW.BondWalk
-import Sandpile.External.RSW.AspectGluing
-import Sandpile.External.RSW.BaseScaleArithmetic
+module
+
+public import Sandpile.External.RSW.ArmBridge
+public import Sandpile.External.RSW.EdgeSymmetry
+public import Sandpile.External.RSW.BondWalk
+public import Sandpile.External.RSW.AspectGluing
+public import Sandpile.External.RSW.BaseScaleArithmetic
+
+@[expose] public section
 
 /-!
 # Rectangle crossings from arms

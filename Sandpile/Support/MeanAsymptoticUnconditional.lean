@@ -1,5 +1,9 @@
-import Sandpile.External.ContinuumStoppingStabilityProved
-import Sandpile.Support.MeanWithoutOptimalStopping
+module
+
+public import Sandpile.External.ContinuumStoppingStabilityProved
+public import Sandpile.Support.MeanWithoutOptimalStopping
+
+@[expose] public section
 
 /-!
 # Mean and variance asymptotics below dimension four

@@ -1,8 +1,12 @@
-import Sandpile.Frozen.DGT4Linearization
-import Sandpile.External.GaussianLipschitzConcentrationProved
-import Sandpile.External.NormalComparisonProved
-import Sandpile.External.ContinuumBesovTightnessProved
-import Sandpile.Support.ContDGT4Membrane
+module
+
+public import Sandpile.Frozen.DGT4Linearization
+public import Sandpile.External.GaussianLipschitzConcentrationProved
+public import Sandpile.External.NormalComparisonProved
+public import Sandpile.External.ContinuumBesovTightnessProved
+public import Sandpile.Support.ContDGT4Membrane
+
+@[expose] public section
 
 /-!
 # Tested asymptotic linearization in `L²`

@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.CoupledCubeLowerValue
-import Sandpile.External.Stopping.RightKilledValueTransfer
-import Sandpile.External.Stopping.StepWalkRightContinuous
+module
+
+public import Sandpile.External.Stopping.CoupledCubeLowerValue
+public import Sandpile.External.Stopping.RightKilledValueTransfer
+public import Sandpile.External.Stopping.StepWalkRightContinuous
+
+@[expose] public section
 
 /-!
 # Lower cube-stopping bounds under walk laws

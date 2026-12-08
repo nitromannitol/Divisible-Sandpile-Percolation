@@ -1,4 +1,8 @@
-import Sandpile.Support.ContBMGreenApi
+module
+
+public import Sandpile.Support.ContBMGreenApi
+
+@[expose] public section
 
 /-!
 # The continuum Green identity for two base points
@@ -176,7 +180,6 @@ theorem lintegral_heatKernelBM_mul_two (hd : 1 ≤ d) {s s' : ℝ} (hs : 0 < s) 
         (heatKernelBM_nonneg d hs'.le x' y)),
     integral_heatKernelBM_mul_two hd hs hs' x x']
 
-
 /-- The two-base-point analogue of `lintegral_double_time_lt_top`: the double lower integral of
 the off-diagonal Brownian heat kernel `heatKernelBM d (s + u) x x'` over `(0, t) × (0, t')` is
 finite in dimensions one to three, by the same `heatKernelBM_add_le_two` split into two
@@ -220,7 +223,6 @@ theorem lintegral_double_time_two_lt_top (hd : 1 ≤ d) (hd3 : d ≤ 3) {t t' : 
   refine lt_of_le_of_lt (lintegral_mono_ae hmono2) ?_
   rw [lintegral_mul_const' _ _ hA.ne, lintegral_const_mul' _ _ ENNReal.ofReal_ne_top, ← hBdef]
   exact ENNReal.mul_lt_top (ENNReal.mul_lt_top ENNReal.ofReal_lt_top hB) hA
-
 
 /-- The uncurried product of two Brownian heat kernels, `(q.1.1, q.1.2, q.2) ↦
 heatKernelBM d q.1.1 x q.2 * heatKernelBM d q.1.2 x' q.2`, is jointly measurable in the two
@@ -281,14 +283,12 @@ theorem integrable_pairKernel (hd : 1 ≤ d) (hd3 : d ≤ 3) {t t' : ℝ} (x x' 
   rw [hprod]
   exact lintegral_double_time_two_lt_top hd hd3 x x'
 
-
 /-- The time integral of the heat kernel over the open interval is the finite-time
 Green kernel, junk value included. -/
 theorem integral_restrict_eq_greenTimeBM {t : ℝ} (ht : 0 ≤ t) (x y : Space d) :
     ∫ s, heatKernelBM d s x y ∂(volume.restrict (Set.Ioo (0 : ℝ) t))
       = greenTimeBM d t x y := by
   rw [greenTimeBM, intervalIntegral.integral_of_le ht, integral_Ioc_eq_integral_Ioo]
-
 
 /-- **The continuum Green identity.** -/
 theorem integral_greenTimeBM_mul_two (hd : 1 ≤ d) (hd3 : d ≤ 3) {t t' : ℝ} (ht : 0 ≤ t)
@@ -327,7 +327,6 @@ theorem integral_greenTimeBM_mul_two (hd : 1 ≤ d) (hd3 : d ≤ 3) {t t' : ℝ}
       (fun u : ℝ => heatKernelBM d u x' y),
       integral_restrict_eq_greenTimeBM ht x y, integral_restrict_eq_greenTimeBM ht' x' y]
   rw [← h2, h1]
-
 
 /-- **The continuum Green identity in the interval-integral form.**  The `L²` pairing
 of two finite-time Brownian Green kernels is the double time integral of the heat

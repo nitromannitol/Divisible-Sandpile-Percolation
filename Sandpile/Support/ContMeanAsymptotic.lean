@@ -1,7 +1,11 @@
-import Sandpile.Support.TightD4Covariance
-import Sandpile.Support.ContMeanGrowth
-import Sandpile.Support.ExplMeanAsymptotic
-import Sandpile.Support.MeanAValue
+module
+
+public import Sandpile.Support.TightD4Covariance
+public import Sandpile.Support.ContMeanGrowth
+public import Sandpile.Support.ExplMeanAsymptotic
+public import Sandpile.Support.MeanAValue
+
+@[expose] public section
 
 /-!
 # Square Integrability for the Mean-Asymptotic Corollary
@@ -136,7 +140,6 @@ theorem memLp_two_of_integrable_exp_abs {Ω : Type*} [MeasurableSpace Ω] (P : M
     (hint.mono' ((hf.const_mul (-θ)).exp.aestronglyMeasurable) (ae_of_all _ fun ω => by
       rw [Real.norm_eq_abs, abs_of_nonneg (Real.exp_nonneg _)]
       exact Real.exp_le_exp.mpr (by nlinarith [neg_le_abs (f ω), abs_nonneg (f ω), hθ.le])))
-
 
 /-- The exponential moment of the continuum value in the absolute value,
 together with its measurability, gives its square integrability. -/

@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.ShiftedArmTall
-import Sandpile.External.RSW.AdjacentArmReduction
+module
+
+public import Sandpile.External.RSW.ShiftedArmTall
+public import Sandpile.External.RSW.AdjacentArmReduction
+
+@[expose] public section
 
 /-!
 # Adjacent quasi-crossings from shifted tall crossings

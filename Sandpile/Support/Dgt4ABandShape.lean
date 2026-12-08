@@ -1,4 +1,8 @@
-import Sandpile.Support.Dgt4ABandBump
+module
+
+public import Sandpile.Support.Dgt4ABandBump
+
+@[expose] public section
 
 /-!
 # The smooth band profile
@@ -240,8 +244,6 @@ lemma bandShape_monotone {θ : ℝ} (hθ : 0 ≤ θ) (m : ℕ) : Monotone (bandS
   have hm : (0 : ℝ) ≤ (m : ℝ) := Nat.cast_nonneg m
   have := mul_le_mul_of_nonneg_right hab hm
   linarith
-
-
 
 /-- `bandShape θ m` is nonnegative, as a sum of products of the nonnegative `bandCoeff θ m i`
 and `bandStep`. -/

@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianContinuationSelection
-import Sandpile.Support.StoppingTimeSelectionEvents
-import LatticeProb.Prob.BrownianExitEstimates.BrownianPathPaste
+module
+
+public import Sandpile.Support.BrownianContinuationSelection
+public import Sandpile.Support.StoppingTimeSelectionEvents
+public import LatticeProb.Prob.BrownianExitEstimates.BrownianPathPaste
+
+@[expose] public section
 
 /-!
 # Continuations after countably valued Brownian stops

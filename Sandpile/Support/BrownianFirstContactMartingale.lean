@@ -1,5 +1,9 @@
-import Sandpile.Support.BrownianFirstContactOptimal
-import Sandpile.Support.BrownianOptimalStopMartingale
+module
+
+public import Sandpile.Support.BrownianFirstContactOptimal
+public import Sandpile.Support.BrownianOptimalStopMartingale
+
+@[expose] public section
 
 /-!
 # Brownian value martingale up to first contact

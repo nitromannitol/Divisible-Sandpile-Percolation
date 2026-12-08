@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkBrownianIntervalConvergence
-import Sandpile.External.Stopping.FiniteCramerWold
+module
+
+public import Sandpile.External.Stopping.WalkBrownianIntervalConvergence
+public import Sandpile.External.Stopping.FiniteCramerWold
+
+@[expose] public section
 
 /-!
 # Joint vector limits for walk increments on time intervals

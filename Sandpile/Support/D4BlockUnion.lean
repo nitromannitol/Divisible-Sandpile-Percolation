@@ -1,4 +1,8 @@
-import Sandpile.Support.D4BlockGood
+module
+
+public import Sandpile.Support.D4BlockGood
+
+@[expose] public section
 
 /-!
 # The union bound for the good-block event
@@ -12,7 +16,6 @@ open MeasureTheory
 
 noncomputable section
 namespace Sandpile
-
 
 /-- Union bound for the good-block event: the block of a coarse site fails only
 if the low set of the field has one of the four blocking `∗`-crossings. -/

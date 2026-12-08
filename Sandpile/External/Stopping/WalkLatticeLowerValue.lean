@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkStepLowerValue
-import Sandpile.External.Stopping.WalkStepValueRounding
-import Sandpile.External.Stopping.CompactRewardModulus
+module
+
+public import Sandpile.External.Stopping.WalkStepLowerValue
+public import Sandpile.External.Stopping.WalkStepValueRounding
+public import Sandpile.External.Stopping.CompactRewardModulus
+
+@[expose] public section
 
 /-!
 # Lower bound for lattice stopping values

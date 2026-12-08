@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.JoinedWallsWidth
-import Sandpile.External.RSW.TranslatedCrossingWalk
-import Sandpile.External.RSW.FourArmVerticalWalls
+module
+
+public import Sandpile.External.RSW.JoinedWallsWidth
+public import Sandpile.External.RSW.TranslatedCrossingWalk
+public import Sandpile.External.RSW.FourArmVerticalWalls
+
+@[expose] public section
 
 /-!
 # Adjacent-scale construction with joined walls

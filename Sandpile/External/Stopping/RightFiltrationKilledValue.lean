@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.RightFiltrationValue
+module
+
+public import Sandpile.External.Stopping.RightFiltrationValue
+
+@[expose] public section
 
 /-!
 # Killed stopping values for right-continuation filtrations

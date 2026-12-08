@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.OrderedArcIntersection
-import Sandpile.External.RSW.VerticalStripSubpath
+module
+
+public import Sandpile.External.RSW.OrderedArcIntersection
+public import Sandpile.External.RSW.VerticalStripSubpath
+
+@[expose] public section
 
 /-!
 # Confinement between vertical walls

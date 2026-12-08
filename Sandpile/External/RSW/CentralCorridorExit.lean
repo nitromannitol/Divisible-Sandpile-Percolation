@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.FirstRectangleExit
-import Sandpile.External.RSW.ArcIntersection
+module
+
+public import Sandpile.External.RSW.FirstRectangleExit
+public import Sandpile.External.RSW.ArcIntersection
+
+@[expose] public section
 
 /-!
 # First exit between two vertical paths

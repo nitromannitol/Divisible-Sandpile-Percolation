@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.TranslatedCubeJointLawHorizon
-import Sandpile.External.Stopping.TranslatedWalkClockLimit
-import Sandpile.External.Stopping.WalkClockStoppingLimit
+module
+
+public import Sandpile.External.Stopping.TranslatedCubeJointLawHorizon
+public import Sandpile.External.Stopping.TranslatedWalkClockLimit
+public import Sandpile.External.Stopping.WalkClockStoppingLimit
+
+@[expose] public section
 
 /-!
 # Cube rewards of weak walk-clock limits

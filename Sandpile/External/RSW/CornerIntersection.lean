@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.TopBoundaryExtension
-import Sandpile.External.RSW.BottomBoundaryExtension
-import Sandpile.External.RSW.BoundaryExtension
+module
+
+public import Sandpile.External.RSW.TopBoundaryExtension
+public import Sandpile.External.RSW.BottomBoundaryExtension
+public import Sandpile.External.RSW.BoundaryExtension
+
+@[expose] public section
 
 /-!
 # Intersection of corner connections

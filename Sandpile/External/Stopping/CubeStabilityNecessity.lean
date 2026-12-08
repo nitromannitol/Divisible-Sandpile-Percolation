@@ -1,4 +1,8 @@
-import Sandpile.External.CubeStoppingStability
+module
+
+public import Sandpile.External.CubeStoppingStability
+
+@[expose] public section
 
 /-!
 # Realization invariance required by cube stability

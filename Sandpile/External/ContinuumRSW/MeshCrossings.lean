@@ -1,5 +1,9 @@
-import Sandpile.External.ContinuumRSW.Mesh
-import Sandpile.External.ContinuumRSW.ProbabilityLimit
+module
+
+public import Sandpile.External.ContinuumRSW.Mesh
+public import Sandpile.External.ContinuumRSW.ProbabilityLimit
+
+@[expose] public section
 
 /-!
 # Eventual approximation of continuum crossings

@@ -1,8 +1,12 @@
-import Sandpile.External.Stopping.KilledWalkValueSubsequence
-import Sandpile.External.Stopping.BrownianPathLawBrownian
-import Sandpile.External.Stopping.WalkBrownianUpper
-import Sandpile.External.Stopping.CubeStoppingValueLaw
-import Sandpile.External.Stopping.KilledRewardApproximation
+module
+
+public import Sandpile.External.Stopping.KilledWalkValueSubsequence
+public import Sandpile.External.Stopping.BrownianPathLawBrownian
+public import Sandpile.External.Stopping.WalkBrownianUpper
+public import Sandpile.External.Stopping.CubeStoppingValueLaw
+public import Sandpile.External.Stopping.KilledRewardApproximation
+
+@[expose] public section
 
 /-!
 # Brownian upper bounds for killed walk values

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.StoppingValueLowerLimit
-import Mathlib.MeasureTheory.Integral.Prod
+module
+
+public import Sandpile.External.Stopping.StoppingValueLowerLimit
+public import Mathlib.MeasureTheory.Integral.Prod
+
+@[expose] public section
 
 /-!
 # Independent randomization of stopping rules

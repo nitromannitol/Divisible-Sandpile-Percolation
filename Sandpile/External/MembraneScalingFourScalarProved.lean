@@ -1,6 +1,10 @@
-import Sandpile.Support.D4MembraneScalar
-import Sandpile.External.LocalCLTProved
-import Sandpile.External.HeatKernelBoundsProved
+module
+
+public import Sandpile.Support.D4MembraneScalar
+public import Sandpile.External.LocalCLTProved
+public import Sandpile.External.HeatKernelBoundsProved
+
+@[expose] public section
 
 /-!
 # Scalar four-dimensional membrane scaling

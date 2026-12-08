@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StepRewardIntegrable
+module
+
+public import Sandpile.External.Stopping.StepRewardIntegrable
+
+@[expose] public section
 
 /-!
 # Rounding bounded step-walk rewards

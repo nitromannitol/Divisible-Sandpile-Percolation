@@ -1,9 +1,13 @@
-import Mathlib
-import Sandpile.External.MVBE.PerimStein
-import Sandpile.External.MVBE.PerimTilt
-import Sandpile.External.MVBE.PerimCoord
-import Sandpile.External.MVBE.PerimRegimeI
-import Sandpile.External.MVBE.PerimRegimeII
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.PerimStein
+public import Sandpile.External.MVBE.PerimTilt
+public import Sandpile.External.MVBE.PerimCoord
+public import Sandpile.External.MVBE.PerimRegimeI
+public import Sandpile.External.MVBE.PerimRegimeII
+
+@[expose] public section
 
 /-!
 # The Gaussian perimeter bound for orthant layers

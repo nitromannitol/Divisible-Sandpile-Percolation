@@ -1,5 +1,9 @@
-import LatticeProb.Analysis.SmoothMaximum.SoftStability
-import Mathlib.Analysis.Calculus.Taylor
+module
+
+public import LatticeProb.Analysis.SmoothMaximum.SoftStability
+public import Mathlib.Analysis.Calculus.Taylor
+
+@[expose] public section
 
 /-!
 # Third directional derivatives along field lines

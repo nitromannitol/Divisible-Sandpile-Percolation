@@ -1,4 +1,8 @@
-import Sandpile.Support.RectangleMonotonicity
+module
+
+public import Sandpile.Support.RectangleMonotonicity
+
+@[expose] public section
 
 /-!
 # Increasing rectangle crossing events

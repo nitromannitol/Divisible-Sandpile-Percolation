@@ -1,6 +1,10 @@
-import Mathlib
-import Sandpile.External.MVBE.MvbeRegularClass
-import Sandpile.External.MVBE.MvbeGaussConv
+module
+
+public import Mathlib
+public import Sandpile.External.MVBE.MvbeRegularClass
+public import Sandpile.External.MVBE.MvbeGaussConv
+
+@[expose] public section
 
 /-!
 # Gaussian layer estimate under a general covariance (Raic, Lemma 2.2)
@@ -190,11 +194,7 @@ theorem mvbe_gaussian_diff_layer_le (C : MvbeRegularClass m κ)
         rwa [← div_eq_inv_mul] at h
     _ = _ := by simp
 
-
-
 /-! ### Bridge between the hypotheses on `S` -/
-
-
 
 /-- For real matrices, Hermitian and symmetric coincide. -/
 theorem mvbe_isHermitian_iff_isSymm {S : Matrix (Fin m) (Fin m) ℝ} :

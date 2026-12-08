@@ -1,6 +1,10 @@
-import Mathlib
-import Sandpile.External.BallOccupationDensityProved
-import SandpileAudit.Nontriviality.Solution
+module
+
+public import Mathlib
+public import Sandpile.External.BallOccupationDensityProved
+public import SandpileAudit.Nontriviality.Solution
+
+@[expose] public section
 
 /-!
 # Corollary: Nontriviality without the ball occupation density

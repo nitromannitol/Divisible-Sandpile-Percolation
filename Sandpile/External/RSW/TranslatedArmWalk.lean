@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.FourArms
-import Sandpile.External.RSW.BondWalk
+module
+
+public import Sandpile.External.RSW.FourArms
+public import Sandpile.External.RSW.BondWalk
+
+@[expose] public section
 
 /-!
 # Translated arms in larger rectangles

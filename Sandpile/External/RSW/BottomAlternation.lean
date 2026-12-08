@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.BottomAlternationExtension
+module
+
+public import Sandpile.External.RSW.BottomAlternationExtension
+
+@[expose] public section
 
 /-!
 # Alternating paths with endpoints on the bottom side

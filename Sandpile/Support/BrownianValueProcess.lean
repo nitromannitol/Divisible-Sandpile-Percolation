@@ -1,6 +1,10 @@
-import Sandpile.Support.BrownianValueContinuity
-import Sandpile.Support.ValueProcessFirstContact
-import Sandpile.Support.BrownianValueAboveGain
+module
+
+public import Sandpile.Support.BrownianValueContinuity
+public import Sandpile.Support.ValueProcessFirstContact
+public import Sandpile.Support.BrownianValueAboveGain
+
+@[expose] public section
 
 /-!
 # Brownian value process and first contact

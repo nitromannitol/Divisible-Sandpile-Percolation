@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.FourArms
-import Sandpile.External.RSW.ArmCrossing
+module
+
+public import Sandpile.External.RSW.FourArms
+public import Sandpile.External.RSW.ArmCrossing
+
+@[expose] public section
 
 /-!
 # Six events for adjacent-scale quasi-crossings

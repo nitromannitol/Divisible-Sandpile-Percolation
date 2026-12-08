@@ -1,5 +1,9 @@
-import Mathlib.Probability.Martingale.Basic
-import Mathlib.Basic.NNReal.Basic
+module
+
+public import Mathlib.Probability.Martingale.Basic
+public import Mathlib.Basic.NNReal.Basic
+
+@[expose] public section
 
 /-!
 # Optimality from a stopped martingale

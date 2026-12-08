@@ -1,5 +1,9 @@
-import Sandpile.Support.BrownianOptimalityReduction
-import Sandpile.Support.StoppedExpectationExtension
+module
+
+public import Sandpile.Support.BrownianOptimalityReduction
+public import Sandpile.Support.StoppedExpectationExtension
+
+@[expose] public section
 
 /-!
 # Optimal stopping from finite-range expectation bounds

@@ -1,5 +1,9 @@
-import Sandpile.Support.D4DefectParity
-import Sandpile.Support.D4PotentialKernel
+module
+
+public import Sandpile.Support.D4DefectParity
+public import Sandpile.Support.D4PotentialKernel
+
+@[expose] public section
 
 /-!
 # Square summability of the four-dimensional potential kernel

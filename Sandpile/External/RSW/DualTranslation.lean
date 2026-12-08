@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.DualLaw
-import Sandpile.Support.GridRectangle
+module
+
+public import Sandpile.External.RSW.DualLaw
+public import Sandpile.Support.GridRectangle
+
+@[expose] public section
 
 /-!
 # Translation invariance of the dual law

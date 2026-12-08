@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeStabilityNecessity
-import Sandpile.External.Stopping.CompletedCubeStartContinuity
+module
+
+public import Sandpile.External.Stopping.CubeStabilityNecessity
+public import Sandpile.External.Stopping.CompletedCubeStartContinuity
+
+@[expose] public section
 
 /-!
 # Realization invariance implied by cube stability

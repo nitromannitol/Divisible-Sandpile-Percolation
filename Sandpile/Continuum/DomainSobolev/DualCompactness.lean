@@ -1,11 +1,15 @@
-import LatticeProb.Analysis.Sobolev.DualNet
-import LatticeProb.Analysis.Sobolev.RellichConvolvedCompact
-import Sandpile.Continuum.DomainSobolev.Lattice
-import Mathlib
-import Sandpile.Continuum.DomainSobolev.Fourier
-import Mathlib.MeasureTheory.Measure.Tight
-import Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion
-import Mathlib.MeasureTheory.Measure.Prokhorov
+module
+
+public import LatticeProb.Analysis.Sobolev.DualNet
+public import LatticeProb.Analysis.Sobolev.RellichConvolvedCompact
+public import Sandpile.Continuum.DomainSobolev.Lattice
+public import Mathlib
+public import Sandpile.Continuum.DomainSobolev.Fourier
+public import Mathlib.MeasureTheory.Measure.Tight
+public import Mathlib.MeasureTheory.Measure.CharacteristicFunction.TaylorExpansion
+public import Mathlib.MeasureTheory.Measure.Prokhorov
+
+@[expose] public section
 
 /-! # Compactness and weak convergence of domain dual laws -/
 
@@ -79,7 +83,6 @@ theorem negSobolevNorm_le_finset_sup_add_of_le {d : ℕ} (D : Set (Space d))
           abs_of_pos (inv_pos.mpr hr), ← ENNReal.ofReal_mul hr.le,
           ← mul_assoc, mul_inv_cancel₀ hrne, one_mul]
       · rw [← ENNReal.ofReal_mul hr.le, show r * (ε / r) = ε by field_simp]
-
 
 end LatticeProb.Sobolev
 
@@ -163,7 +166,6 @@ theorem domain_dual_dist_le_fin_coordinates {d : ℕ} {s s₀ t : ℝ} (hs : 0 �
     ‖U - V‖ ≤ C * (negSobolevNorm d t D H).toReal := hdual
     _ ≤ C * (‖f‖ + ε / C) := mul_le_mul_of_nonneg_left htReal hC.le
     _ = C * ‖f‖ + ε := by field_simp
-
 
 end Sandpile.Continuum
 
@@ -285,7 +287,6 @@ theorem isCompact_closure_rawDualBall {d : ℕ} {s s₀ t : ℝ} (hs : 0 ≤ s)
     · intro U hU V hV
       exact hdist U V hU hV
   exact htotal.closure.isCompact_of_isClosed isClosed_closure
-
 
 end Sandpile.Continuum
 

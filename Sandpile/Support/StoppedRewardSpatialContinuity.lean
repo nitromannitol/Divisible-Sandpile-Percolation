@@ -1,6 +1,10 @@
-import Sandpile.Support.ShiftedBrownianRewardBound
-import Sandpile.Support.D23CubeValueRegularity
-import Mathlib.Topology.Sequences
+module
+
+public import Sandpile.Support.ShiftedBrownianRewardBound
+public import Sandpile.Support.D23CubeValueRegularity
+public import Mathlib.Topology.Sequences
+
+@[expose] public section
 
 /-!
 # Spatial continuity of stopped rewards

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.QuantileEventVersions
+module
+
+public import Sandpile.External.Stopping.QuantileEventVersions
+
+@[expose] public section
 
 /-!
 # Stopping versions of kernel quantiles

@@ -1,6 +1,10 @@
-import Sandpile.Support.MeanAMoment
-import Sandpile.Support.ExplMeanGrowth
-import Sandpile.Support.MainExplBrownianCont
+module
+
+public import Sandpile.Support.MeanAMoment
+public import Sandpile.Support.ExplMeanGrowth
+public import Sandpile.Support.MainExplBrownianCont
+
+@[expose] public section
 
 /-! # Positivity of the limiting mean and variance
 
@@ -75,7 +79,6 @@ theorem ae_nonneg_of_tendstoInDistribution [l.NeBot]
   have h2 : (0 : ℝ) < max 0 (min 1 (-(Z ω))) := lt_max_of_lt_right h1
   have h3 : max 0 (min 1 (-(Z ω))) = 0 := hω
   linarith
-
 
 /-- **A variable dominating an unbounded variable has positive variance.**  This is
 `sandpile.tex:2024-2026`: the two stopping rules give `𝒰(1,0) ≥ max{Z(1,0),0}`, and a

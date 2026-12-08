@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkFiniteOrderedTimes
+module
+
+public import Sandpile.External.Stopping.WalkFiniteOrderedTimes
+
+@[expose] public section
 
 /-!
 # Walk convergence at finitely many times

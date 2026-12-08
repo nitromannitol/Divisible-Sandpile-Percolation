@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredArmConfiguration
-import Sandpile.External.RSW.KSTPathInclusion
+module
+
+public import Sandpile.External.RSW.WiredArmConfiguration
+public import Sandpile.External.RSW.KSTPathInclusion
+
+@[expose] public section
 
 /-!
 # Extending arms to wired crossings

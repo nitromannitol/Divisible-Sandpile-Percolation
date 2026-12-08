@@ -1,5 +1,9 @@
-import Sandpile.Support.Dgt4TailChain
-import Sandpile.Support.Dgt4CaseSelect
+module
+
+public import Sandpile.Support.Dgt4TailChain
+public import Sandpile.Support.Dgt4CaseSelect
+
+@[expose] public section
 
 /-!
 # The one-dimensional Gaussian Mills-ratio inputs of case (a)
@@ -548,8 +552,6 @@ theorem integral_pdf_div_four_le (v : ℝ≥0) {a : ℝ} (ha : 0 < a) :
       ≤ ∫ s in Set.Ioi a, 3 * (v : ℝ) / a ^ 2 * (gaussianPDFReal 0 v s / s ^ 2) := hmono
     _ = 3 * (v : ℝ) / a ^ 2 * ∫ s in Set.Ioi a, gaussianPDFReal 0 v s / s ^ 2 :=
         integral_const_mul _ _
-
-
 
 /-- The upper Mills bound for the integrated tail, `I(a) ≤ v²φ(a)/a²`: rewrite `I(a)` via
 `integratedTail_eq_mul_weight`, bound `∫_a^∞ φ(s)/s² ds` by `(v/a³)φ(a)` from `weight3_identity`

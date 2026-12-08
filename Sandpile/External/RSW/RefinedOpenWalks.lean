@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.RefinedDualEdges
+module
+
+public import Sandpile.External.RSW.RefinedDualEdges
+
+@[expose] public section
 
 /-!
 # Disjoint refined primal and dual walks

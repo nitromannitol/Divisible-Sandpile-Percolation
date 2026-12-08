@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.EmbeddedConnectedWalls
-import Sandpile.External.RSW.ConnectedWallCrossing
+module
+
+public import Sandpile.External.RSW.EmbeddedConnectedWalls
+public import Sandpile.External.RSW.ConnectedWallCrossing
+
+@[expose] public section
 
 /-!
 # Quasi-crossings from joined vertical walls

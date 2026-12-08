@@ -1,6 +1,10 @@
-import Sandpile.Support.D4MembraneScalarReduction
-import Sandpile.Support.D4DefectBound
-import Sandpile.Support.ContWeightedCoeff
+module
+
+public import Sandpile.Support.D4MembraneScalarReduction
+public import Sandpile.Support.D4DefectBound
+public import Sandpile.Support.ContWeightedCoeff
+
+@[expose] public section
 
 /-!
 # Smallness of paired potential-kernel coefficients

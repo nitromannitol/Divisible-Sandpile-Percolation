@@ -1,8 +1,12 @@
-import Sandpile.Support.Stopped
-import Sandpile.Support.Odometer
-import Sandpile.External.BPSH
-import Sandpile.External.BPSHProved
-import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
+module
+
+public import Sandpile.Support.Stopped
+public import Sandpile.Support.Odometer
+public import Sandpile.External.BPSH
+public import Sandpile.External.BPSHProved
+public import LatticeProb.Walk.SimpleRandomWalkKernels.Markov
+
+@[expose] public section
 
 /-!
 # The localized odometer compared to the odometer
@@ -379,7 +383,6 @@ theorem measurable_afterExit (s : Finset (Site d)) (ζ : Site d → ℝ)
   refine Measurable.ite ?_ (hval m) measurable_const
   exact ((hτ1 (measurableSet_singleton k)).compl).inter (hres (measurableSet_singleton m))
 
-
 /-! ### Assembling the bound
 
 The pieces above are put together as the paper's argument does.  For a bounded
@@ -485,7 +488,6 @@ theorem exitTime_le_iff {D : Set (Site d)} {t : ℕ} {X : ℕ → Site d} :
     rw [exitTime_eq_exitNat h]
     exact_mod_cast h
 
-
 /-! ### The reward at the exit -/
 
 /-- The integrand on the right of `lem:localization-killing`. -/
@@ -579,7 +581,6 @@ theorem integral_stoppedScenery_le_odometer (hOS : External.OptimalStopping) (hd
   refine le_csSup ⟨t * sceneryBound y t ζ, ?_⟩ ⟨ρ, hρ, hρt, rfl⟩
   rintro a ⟨τ', hτ', hτ't, rfl⟩
   exact le_trans (le_abs_self _) (abs_integral_stoppedScenery_le hd y ζ t hτ' hτ't)
-
 
 /-- The reward collected between `τ ∧ τ_D` and `τ` is at most the odometer read
 at the exit.  This is the Markov property at `τ ∧ τ_D`, applied to the residual
@@ -697,7 +698,6 @@ theorem integral_stopped_sub_le (hOS : External.OptimalStopping) (hd : 1 ≤ d)
   rw [← hA, hmk]
   exact hB
 
-
 /-- Every stopped-before-the-exit scenery sum is a competitor in the localized
 optimal-stopping problem. -/
 theorem localizedValue_le (hd : 1 ≤ d) (D : Set (Site d)) (ζ : Site d → ℝ) (t : ℕ)
@@ -718,7 +718,6 @@ theorem localizedValue_le (hd : 1 ≤ d) (D : Set (Site d)) (ζ : Site d → ℝ
       (isWalkStopping_stopBeforeExit hτ' hτ't) (stopBeforeExit_le hτ't))
   · exact integral_congr_ae
       (Filter.Eventually.of_forall fun X => (localizedSum_eq D t ζ hτt X).symm)
-
 
 /-! ### The localized value as a function of the scenery
 
@@ -879,7 +878,6 @@ theorem localizedOdometer_nonneg (hd : 1 ≤ d) (D : Set (Site d)) (ζ : Site d 
     simp [integral_congr_ae (Filter.Eventually.of_forall this)]
   · rw [localizedOdometer, Set.indicator_of_notMem hx]
 
-
 /-- The pathwise localization bound: the odometer exceeds its localized version
 by at most the expected odometer at the exit.  This is the second half of
 `lem:localization-killing`. -/
@@ -895,7 +893,6 @@ theorem odometerOf_sub_localizedOdometer_le (hOS : External.OptimalStopping) (hd
   have h1 := integral_stopped_sub_le hOS hd D ζ t x hτ hτt
   have h2 := localizedValue_le hd D ζ t x hx hτ hτt
   linarith
-
 
 /-- At horizon `t = 0` the localized odometer vanishes, matching the plain odometer there. -/
 theorem localizedOdometer_zero (hd : 1 ≤ d) (D : Set (Site d)) (ζ : Site d → ℝ)

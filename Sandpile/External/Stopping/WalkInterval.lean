@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.TimeChange
+module
+
+public import Sandpile.External.Stopping.TimeChange
+
+@[expose] public section
 
 /-!
 # Oscillations after a stopping time

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.KilledRewardApproximation
+module
+
+public import Sandpile.External.Stopping.KilledRewardApproximation
+
+@[expose] public section
 
 /-!
 # Temporal continuity of spatially localized rewards

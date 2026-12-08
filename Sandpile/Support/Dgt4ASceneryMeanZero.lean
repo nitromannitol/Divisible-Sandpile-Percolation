@@ -1,7 +1,11 @@
-import Sandpile.Support.Dgt4ADeviationScenery
-import Sandpile.Support.Dgt4AAvgIntegral
-import Sandpile.Support.IncrementBall
-import Sandpile.Support.BlockIncrement
+module
+
+public import Sandpile.Support.Dgt4ADeviationScenery
+public import Sandpile.Support.Dgt4AAvgIntegral
+public import Sandpile.Support.IncrementBall
+public import Sandpile.Support.BlockIncrement
+
+@[expose] public section
 
 /-!
 `\E D_n=0` (`sandpile.tex:5055`), read off the finite-coordinate form
@@ -43,6 +47,5 @@ theorem integral_sceneryDeviation_eq_zero (hd : 1 ≤ d) (ν : Measure ℝ) [IsP
   rw [integral_sub hI1 hI23, integral_sub hI2 hI3, havg,
     Sandpile.integral_coord ν hint 0, hmean]
   ring
-
 
 end Sandpile

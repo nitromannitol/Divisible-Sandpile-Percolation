@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CubeConstraintWeakLimit
+module
+
+public import Sandpile.External.Stopping.CubeConstraintWeakLimit
+
+@[expose] public section
 
 /-!
 # Translated cube constraints under weak convergence

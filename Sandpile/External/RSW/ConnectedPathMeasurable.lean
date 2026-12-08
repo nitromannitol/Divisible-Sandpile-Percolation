@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.FourArmBottomConnection
+module
+
+public import Sandpile.External.RSW.FourArmBottomConnection
+
+@[expose] public section
 
 /-!
 # Measurability of connected KST paths

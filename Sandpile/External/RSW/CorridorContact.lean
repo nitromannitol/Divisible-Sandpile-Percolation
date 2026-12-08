@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.ExceptionalRestriction
+module
+
+public import Sandpile.External.RSW.ExceptionalRestriction
+
+@[expose] public section
 
 /-!
 # Contact with corridor walls

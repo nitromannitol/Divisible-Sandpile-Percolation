@@ -1,4 +1,8 @@
-import Sandpile.External.ContinuumRSW.GridClipping
+module
+
+public import Sandpile.External.ContinuumRSW.GridClipping
+
+@[expose] public section
 
 /-!
 # Mesh arithmetic for continuum crossings

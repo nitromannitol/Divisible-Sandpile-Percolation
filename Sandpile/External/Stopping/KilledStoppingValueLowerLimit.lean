@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.FiniteClippedStoppingApproximation
-import Sandpile.External.Stopping.FiniteClippedRewardDensity
+module
+
+public import Sandpile.External.Stopping.FiniteClippedStoppingApproximation
+public import Sandpile.External.Stopping.FiniteClippedRewardDensity
+
+@[expose] public section
 
 /-!
 # Lower limits of killed stopping values

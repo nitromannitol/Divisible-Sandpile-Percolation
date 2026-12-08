@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.BridgeInduction
-import Sandpile.External.RSW.TwoBridgeInputs
+module
+
+public import Sandpile.External.RSW.BridgeInduction
+public import Sandpile.External.RSW.TwoBridgeInputs
+
+@[expose] public section
 
 /-!
 # Planar RSW from quasi-crossing geometry

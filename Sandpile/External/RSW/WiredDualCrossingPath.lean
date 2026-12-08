@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.WiredDualWalk
-import Sandpile.External.RSW.WiredDualBoundaryPath
+module
+
+public import Sandpile.External.RSW.WiredDualWalk
+public import Sandpile.External.RSW.WiredDualBoundaryPath
+
+@[expose] public section
 
 /-!
 # A simple wired dual crossing

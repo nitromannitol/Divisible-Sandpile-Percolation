@@ -1,4 +1,8 @@
-import Sandpile.Support.ContinuumPlanar
+module
+
+public import Sandpile.Support.ContinuumPlanar
+
+@[expose] public section
 
 /-! # Basic crossing geometry
 
@@ -123,7 +127,6 @@ theorem measure_le_inter_add_compl {Ω : Type*} [MeasurableSpace Ω] (P : Measur
 theorem le_liminf_ennreal {p : ℝ≥0∞} {f : ℝ → ℝ≥0∞}
     (h : ∀ᶠ R in atTop, p ≤ f R) : p ≤ Filter.liminf f atTop :=
   Filter.le_liminf_of_le (by isBoundedDefault) h
-
 
 /-- A crossing of the positive set is a crossing of a level set at some positive
 level: the compact connected set on which the continuous field is positive has a

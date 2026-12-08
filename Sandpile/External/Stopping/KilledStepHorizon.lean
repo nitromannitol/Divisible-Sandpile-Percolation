@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.KilledStepCompletion
+module
+
+public import Sandpile.External.Stopping.KilledStepCompletion
+
+@[expose] public section
 
 /-!
 # Killed step-walk values at arbitrary horizons

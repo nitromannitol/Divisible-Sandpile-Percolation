@@ -1,6 +1,10 @@
-import Sandpile.External.RSW.HorizontalKSTObstruction
-import Sandpile.External.RSW.WallGluing
-import Sandpile.External.RSW.KSTPathInclusion
+module
+
+public import Sandpile.External.RSW.HorizontalKSTObstruction
+public import Sandpile.External.RSW.WallGluing
+public import Sandpile.External.RSW.KSTPathInclusion
+
+@[expose] public section
 
 /-!
 # Walls from embedded horizontal crossings

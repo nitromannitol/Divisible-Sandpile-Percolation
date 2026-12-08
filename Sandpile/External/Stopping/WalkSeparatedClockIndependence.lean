@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.WalkIncrementHistory
+module
+
+public import Sandpile.External.Stopping.WalkIncrementHistory
+
+@[expose] public section
 
 /-!
 # Independence of a clipped walk clock

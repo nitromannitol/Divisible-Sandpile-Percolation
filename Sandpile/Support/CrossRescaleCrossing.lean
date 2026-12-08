@@ -1,4 +1,8 @@
-import Sandpile.Support.CrossRescale
+module
+
+public import Sandpile.Support.CrossRescale
+
+@[expose] public section
 
 /-!
 # The rescaled crossing estimate
@@ -159,6 +163,5 @@ theorem rescaled_crossing_estimate
   rw [hlev] at hscale
   rw [hid3] at hmain
   exact le_trans (le_of_lt hmain) hscale
-
 
 end Sandpile.Support

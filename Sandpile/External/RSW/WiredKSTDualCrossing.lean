@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.WiredKSTConfiguration
-import Sandpile.External.RSW.WiredArmDualCrossing
-import Sandpile.External.RSW.KSTPathBond
-import Sandpile.External.RSW.KSTPathInclusion
+module
+
+public import Sandpile.External.RSW.WiredKSTConfiguration
+public import Sandpile.External.RSW.WiredArmDualCrossing
+public import Sandpile.External.RSW.KSTPathBond
+public import Sandpile.External.RSW.KSTPathInclusion
+
+@[expose] public section
 
 /-!
 # Dual crossings around a path

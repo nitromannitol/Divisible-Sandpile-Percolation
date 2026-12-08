@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.TruncatedExitIndex
-import Sandpile.External.Stopping.VaryingFloorTime
-import LatticeProb.Walk.GraphClocks.ConstantStepInterpolation
+module
+
+public import Sandpile.External.Stopping.TruncatedExitIndex
+public import Sandpile.External.Stopping.VaryingFloorTime
+public import LatticeProb.Walk.GraphClocks.ConstantStepInterpolation
+
+@[expose] public section
 
 /-!
 # Diffusive limits of truncated exit clocks

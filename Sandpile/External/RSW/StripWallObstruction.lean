@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.StripPathObstruction
-import Sandpile.External.RSW.StripWallIntersection
+module
+
+public import Sandpile.External.RSW.StripPathObstruction
+public import Sandpile.External.RSW.StripWallIntersection
+
+@[expose] public section
 
 /-!
 # Strip obstructions in the presence of a wall

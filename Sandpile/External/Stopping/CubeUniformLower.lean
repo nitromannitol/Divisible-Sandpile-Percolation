@@ -1,7 +1,11 @@
-import Sandpile.External.Stopping.BrownianCubeApproxLower
-import Sandpile.External.Stopping.ScaledFloorStart
-import Sandpile.External.Stopping.CompactUniformReduction
-import Sandpile.External.Stopping.CompletedCubeJointContinuity
+module
+
+public import Sandpile.External.Stopping.BrownianCubeApproxLower
+public import Sandpile.External.Stopping.ScaledFloorStart
+public import Sandpile.External.Stopping.CompactUniformReduction
+public import Sandpile.External.Stopping.CompletedCubeJointContinuity
+
+@[expose] public section
 
 /-!
 # Uniform Brownian cube lower bounds
@@ -110,7 +114,6 @@ theorem exists_uniform_brownian_cube_le_killed_grid_value
   have hraw : Continuum.brownianDiscountCube (B x) PB (fun s z => -G s z) T 1 x ≤ D x T :=
     (hCv T G hGc M hG).2.trans_eq (hCv T G hGc M hG).1.symm
   linarith
-
 
 /-- The uniform lower bound in the real-horizon parameterization. -/
 theorem exists_uniform_brownian_cube_le_killed_grid_value_real

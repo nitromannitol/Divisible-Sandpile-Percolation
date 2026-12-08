@@ -1,12 +1,16 @@
-import Mathlib.Analysis.InnerProductSpace.Dual
-import Mathlib.MeasureTheory.Constructions.Polish.Basic
-import Mathlib.MeasureTheory.Constructions.Pi
-import Sandpile.Support.ContWeightedLimit
-import Mathlib.MeasureTheory.Function.Holder
-import Sandpile.Continuum.DomainSobolev.Domain
-import Sandpile.Support.LatticePairingSobolevMeasurable
-import Sandpile.Continuum.DomainSobolev.Fourier
-import LatticeProb.Analysis.Sobolev.AbsApply
+module
+
+public import Mathlib.Analysis.InnerProductSpace.Dual
+public import Mathlib.MeasureTheory.Constructions.Polish.Basic
+public import Mathlib.MeasureTheory.Constructions.Pi
+public import Sandpile.Support.ContWeightedLimit
+public import Mathlib.MeasureTheory.Function.Holder
+public import Sandpile.Continuum.DomainSobolev.Domain
+public import Sandpile.Support.LatticePairingSobolevMeasurable
+public import Sandpile.Continuum.DomainSobolev.Fourier
+public import LatticeProb.Analysis.Sobolev.AbsApply
+
+@[expose] public section
 
 /-! # Lattice pairings in the strong domain dual -/
 

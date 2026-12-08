@@ -1,4 +1,8 @@
-import Sandpile.Support.SnellSuperharmonicMajorant
+module
+
+public import Sandpile.Support.SnellSuperharmonicMajorant
+
+@[expose] public section
 
 /-!
 # The superharmonic convexity argument

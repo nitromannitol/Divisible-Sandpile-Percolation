@@ -1,8 +1,12 @@
-import Sandpile.External.RSW.UnorientedCorridorContact
-import Sandpile.External.RSW.WiredKSTScaleInclusion
-import Sandpile.External.RSW.RefinedWiredWallBridge
-import Sandpile.External.RSW.RefinedRectangleWalks
-import Sandpile.External.RSW.BridgeConnectedWalls
+module
+
+public import Sandpile.External.RSW.UnorientedCorridorContact
+public import Sandpile.External.RSW.WiredKSTScaleInclusion
+public import Sandpile.External.RSW.RefinedWiredWallBridge
+public import Sandpile.External.RSW.RefinedRectangleWalks
+public import Sandpile.External.RSW.BridgeConnectedWalls
+
+@[expose] public section
 
 /-!
 # Unoriented corridor geometry

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.KernelCDFConditionalExpectation
-import Sandpile.External.Stopping.PathPastFuture
+module
+
+public import Sandpile.External.Stopping.KernelCDFConditionalExpectation
+public import Sandpile.External.Stopping.PathPastFuture
+
+@[expose] public section
 
 /-!
 # Causal clock laws on continuous path space

@@ -1,5 +1,9 @@
-import Sandpile.External.ContStoppingStability
-import Sandpile.External.Stopping.WalkUniformUpper
+module
+
+public import Sandpile.External.ContStoppingStability
+public import Sandpile.External.Stopping.WalkUniformUpper
+
+@[expose] public section
 
 /-!
 # Continuum stopping stability

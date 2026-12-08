@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.BridgeBound
-import Sandpile.External.RSW.InductionClosing
+module
+
+public import Sandpile.External.RSW.BridgeBound
+public import Sandpile.External.RSW.InductionClosing
+
+@[expose] public section
 
 /-!
 # Bridge comparisons across scales

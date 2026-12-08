@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.AdjacentSixEvents
-import Sandpile.External.RSW.BondWalk
+module
+
+public import Sandpile.External.RSW.AdjacentSixEvents
+public import Sandpile.External.RSW.BondWalk
+
+@[expose] public section
 
 /-!
 # Translated rectangle crossings
@@ -53,7 +57,6 @@ theorem translated_bondCrossingEvent_exists_walk (w h W H : ℕ) (x y : ℤ)
       y ≤ (z' : Site 2) 1 + v 1 ∧ (z' : Site 2) 1 + v 1 ≤ y + h
     simp only [v, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_fin_one]
     omega
-
 
 /-- Each auxiliary crossing supplies an open walk in the common large rectangle with
 its endpoints on the corresponding outer and inner vertical lines. -/

@@ -1,4 +1,8 @@
-import Sandpile.External.LocalCLT
+module
+
+public import Sandpile.External.LocalCLT
+
+@[expose] public section
 
 /-!
 # Scaled lattice starting sites

@@ -1,6 +1,10 @@
-import Sandpile.Support.D4MeshHeatLog
-import Sandpile.Support.D4CenteredLogBound
-import Sandpile.Support.D4RieszTightness
+module
+
+public import Sandpile.Support.D4MeshHeatLog
+public import Sandpile.Support.D4CenteredLogBound
+public import Sandpile.Support.D4RieszTightness
+
+@[expose] public section
 
 /-!
 # Logarithmic covariance bound for the centered membrane

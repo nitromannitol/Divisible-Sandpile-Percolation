@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.StepWalkDriverIndependence
+module
+
+public import Sandpile.External.Stopping.StepWalkDriverIndependence
+
+@[expose] public section
 
 /-!
 # Independent increments under the site-walk law

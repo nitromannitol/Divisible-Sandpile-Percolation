@@ -1,5 +1,9 @@
-import Sandpile.External.LSSDomination
-import LatticeProb.Percolation.ProductDomination.Basic
+module
+
+public import Sandpile.External.LSSDomination
+public import LatticeProb.Percolation.ProductDomination.Basic
+
+@[expose] public section
 
 /-!
 # Dependence of a lattice field

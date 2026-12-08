@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.WiredDualBoundary
+module
+
+public import Sandpile.External.RSW.WiredDualBoundary
+
+@[expose] public section
 
 /-!
 # Dual bonds at the upper arm boundary

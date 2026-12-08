@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.JoinedWallsQuasiCrossing
+module
+
+public import Sandpile.External.RSW.JoinedWallsQuasiCrossing
+
+@[expose] public section
 
 /-!
 # Joined walls with a transported rectangle width

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.WalkClockWeakIndependence
-import Sandpile.External.Stopping.PathClockCausality
+module
+
+public import Sandpile.External.Stopping.WalkClockWeakIndependence
+public import Sandpile.External.Stopping.PathClockCausality
+
+@[expose] public section
 
 /-!
 # Future independence and stopping events

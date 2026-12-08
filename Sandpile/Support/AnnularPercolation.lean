@@ -1,7 +1,11 @@
-import Sandpile.Support.PercolationEvents
-import Sandpile.Support.AnnularSum
-import Sandpile.Frozen.DGT4BlockingToCrossing
-import Sandpile.Frozen.DGT4Cascade
+module
+
+public import Sandpile.Support.PercolationEvents
+public import Sandpile.Support.AnnularSum
+public import Sandpile.Frozen.DGT4BlockingToCrossing
+public import Sandpile.Frozen.DGT4Cascade
+
+@[expose] public section
 
 /-!
 # Exponential bound for failure of the origin to connect to infinity
@@ -249,6 +253,5 @@ lemma origin_connection_lower_of_compl_le {d : ℕ} (ν : Measure ℝ) [IsProbab
       rw [← measure_univ (μ := LatticeProb.iidLaw d ν),
         ← measure_compl (measurableSet_odometerOriginConnectEvent t s).compl (measure_ne_top _ _),
         compl_compl]
-
 
 end Sandpile

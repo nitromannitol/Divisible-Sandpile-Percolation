@@ -1,6 +1,10 @@
-import Sandpile.Support.SceneryBridge
-import Sandpile.Support.Dgt4Thresholds
-import Sandpile.Support.Dgt4ThresholdChain
+module
+
+public import Sandpile.Support.SceneryBridge
+public import Sandpile.Support.Dgt4Thresholds
+public import Sandpile.Support.Dgt4ThresholdChain
+
+@[expose] public section
 
 /-!
 # The threshold probability of case (b)
@@ -42,7 +46,6 @@ theorem centeredMassLaw_threshold_linear (d : ℕ) (ν : Measure ℝ) [IsProbabi
       = (fun ζ : Sandpile.Site d → ℝ => ζ 0) ⁻¹' {z : ℝ | b < -(G * z)} := rfl
   rw [hpre, ← Measure.map_apply (measurable_pi_apply (0 : Sandpile.Site d))
     (by rw [hz]; exact measurableSet_Iio), hiid, hz]
-
 
 /-- The threshold probability of case (b) at the paper's level `E u_n(0)`. -/
 theorem centeredMassLaw_threshold_caseB (d : ℕ) (ν : Measure ℝ) [IsProbabilityMeasure ν]

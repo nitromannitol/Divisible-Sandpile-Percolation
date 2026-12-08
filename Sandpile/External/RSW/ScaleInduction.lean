@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.LastGoodScale
+module
+
+public import Sandpile.External.RSW.LastGoodScale
+
+@[expose] public section
 
 /-!
 # Bridge comparison across all scales

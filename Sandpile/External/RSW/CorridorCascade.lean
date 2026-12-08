@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.QuasiCascadeProbability
+module
+
+public import Sandpile.External.RSW.QuasiCascadeProbability
+
+@[expose] public section
 
 /-!
 # The corridor-to-cascade reduction

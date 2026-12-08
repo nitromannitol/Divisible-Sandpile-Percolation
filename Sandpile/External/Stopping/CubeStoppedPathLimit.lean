@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.StoppedPathLimit
-import Sandpile.Continuum.Stopping
+module
+
+public import Sandpile.External.Stopping.StoppedPathLimit
+public import Sandpile.Continuum.Stopping
+
+@[expose] public section
 
 /-!
 # Stopped paths at unit-cube exits

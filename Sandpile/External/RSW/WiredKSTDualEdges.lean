@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.WiredKSTDualCrossing
+module
+
+public import Sandpile.External.RSW.WiredKSTDualCrossing
+
+@[expose] public section
 
 /-!
 # Dual edges of a wired path configuration

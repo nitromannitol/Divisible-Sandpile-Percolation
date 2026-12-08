@@ -1,5 +1,9 @@
-import Sandpile.Support.Dgt4CaseBStep1
-import Sandpile.Support.Dgt4LowerTailMoment
+module
+
+public import Sandpile.Support.Dgt4CaseBStep1
+public import Sandpile.Support.Dgt4LowerTailMoment
+
+@[expose] public section
 
 /-!
 # Step 1 of case (b), reduced to its conditional deviation estimate
@@ -83,8 +87,6 @@ theorem measure_site_threshold_le (ν : Measure ℝ) [IsProbabilityMeasure ν]
     refine hkey.trans (le_of_eq ?_)
     rw [Real.div_rpow hcpos.le ht.le]
     field_simp
-
-
 
 /-- The one-site threshold event is a coordinate event, and the coordinate has law `\nu`. -/
 theorem measure_site_eq (ν : Measure ℝ) [IsProbabilityMeasure ν] (z : Sandpile.Site d)
@@ -186,7 +188,6 @@ theorem measure_two_large_sites_le_tsum (ν : Measure ℝ) [IsProbabilityMeasure
   refine pow_le_pow_left₀ hnn ?_ 2
   gcongr
 
-
 /-- `\P(|A_n|\geq2)=o(\P(-\zeta(0)>\E Pw_n(0)))` (`sandpile.tex:5353-5354`), for any site
 weights whose `p`-th powers are dominated by a summable family and any exhaustion of the
 lattice by boxes. -/
@@ -245,7 +246,6 @@ theorem tendsto_measure_two_large_sites_green_div_lowerTail
     (fun z => Sandpile.green d 0 z / Sandpile.green d 0 0)
     (fun z => (Sandpile.green d 0 z / Sandpile.green d 0 0) ^ p) hcnn
     (fun z => Real.rpow_nonneg (hcnn z) p) (fun z => le_rfl) hsumc s a ha
-
 
 /-- `\E Pw_n(0)`, the mean of the neighbour average of the odometer killed at the origin. -/
 noncomputable def meanOriginAverage (d : ℕ) (ν : Measure ℝ) (n : ℕ) : ℝ :=
@@ -451,8 +451,6 @@ theorem smallOriginNeighborAverage_of_conditional
       hmeasQ
       {ζ | Sandpile.avg (Sandpile.originOdometer ζ n) 0 ≤ meanOriginAverage d ν n / 6}
       (ENNReal.ofReal (meanOriginAverage d ν n ^ (-β))) hn
-
-
 
 /-- Step 1 with `eq:dgt4-green-tail` supplied at an exponent `p\geq2`, where the
 square-summability of the influences already gives the `p`-th power sum. -/

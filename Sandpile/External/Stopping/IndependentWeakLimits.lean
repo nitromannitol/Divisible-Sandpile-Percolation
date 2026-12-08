@@ -1,5 +1,9 @@
-import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
-import Mathlib.Probability.Independence.Basic
+module
+
+public import Mathlib.MeasureTheory.Measure.FiniteMeasureProd
+public import Mathlib.Probability.Independence.Basic
+
+@[expose] public section
 
 /-!
 # Independence under weak convergence

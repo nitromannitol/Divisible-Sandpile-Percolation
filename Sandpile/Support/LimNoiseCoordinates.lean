@@ -1,4 +1,8 @@
-import Sandpile.Continuum.WhiteNoise
+module
+
+public import Sandpile.Continuum.WhiteNoise
+
+@[expose] public section
 
 /-!
 # White noise as a linear isometry on `L²`
@@ -26,7 +30,6 @@ theorem Sandpile.Support.covariance_whiteNoise {Ω : Type*} [MeasurableSpace Ω]
     (hW.gaussian.hasGaussianLaw_eval g).memLp_two, hW.mean f hf, hW.mean g hg]
   simpa only [Pi.mul_apply, zero_mul, sub_zero] using hW.cov f g hf hg
 
-
 /-- **White noise evaluated on an orthonormal family is an independent family of random
 variables.** The evaluations form a Gaussian process (`IsGaussianProcess.comp_right`), so
 by `IsGaussianProcess.iIndepFun_of_covariance_eq_zero` it suffices that distinct indices
@@ -48,7 +51,6 @@ theorem Sandpile.Support.iIndepFun_whiteNoise_orthonormal {Ω ι : Type*} [Measu
     simpa only [L2.inner_def, RCLike.inner_apply, conj_trivial, mul_comm] using
       hf.inner_eq_zero hij
   exact hi.comp (fun _ x => x ()) (fun _ => measurable_pi_apply ())
-
 
 /-- The white-noise evaluation `W f` of an `L²` test function `f`, viewed as an element of
 `L²(P)` (using that a Gaussian evaluation has finite second moment, `memLp_two`). -/
@@ -74,7 +76,6 @@ theorem Sandpile.Support.inner_whiteNoiseL2 {Ω : Type*} [MeasurableSpace Ω]
         exact congrArg₂ (· * ·) hg hf
     _ = ∫ y, g y * f y := hW.cov _ _ (Lp.memLp g) (Lp.memLp f)
 
-
 /-- `whiteNoiseL2` is additive: both sides have the same inner product with every
 element of `L²(P)` (by `inner_whiteNoiseL2` and linearity of the spatial inner product),
 so their difference has zero norm. -/
@@ -89,7 +90,6 @@ theorem Sandpile.Support.whiteNoiseL2_add {Ω : Type*} [MeasurableSpace Ω]
     Sandpile.Support.inner_whiteNoiseL2]
   ring
 
-
 /-- `whiteNoiseL2` is homogeneous of degree one, by the same inner-product argument as
 `whiteNoiseL2_add`. -/
 theorem Sandpile.Support.whiteNoiseL2_smul {Ω : Type*} [MeasurableSpace Ω]
@@ -101,7 +101,6 @@ theorem Sandpile.Support.whiteNoiseL2_smul {Ω : Type*} [MeasurableSpace Ω]
   simp only [inner_sub_left, inner_sub_right, real_inner_smul_left, real_inner_smul_right,
     Sandpile.Support.inner_whiteNoiseL2]
   ring
-
 
 /-- **White-noise evaluation as a linear isometry** `L²(Space d) →ₗᵢ[ℝ] L²(P)`, assembled
 from `whiteNoiseL2` together with its additivity, homogeneity and inner-product-preserving
@@ -116,7 +115,6 @@ noncomputable def Sandpile.Support.whiteNoiseLinearIsometry {Ω : Type*} [Measur
       map_smul' := Sandpile.Support.whiteNoiseL2_smul hW }
     (Sandpile.Support.inner_whiteNoiseL2 hW)
 
-
 /-- **A Hilbert basis reconstructs every white-noise evaluation**: expanding `f` in a
 Hilbert basis `b` of `L²(Space d)` and applying the continuous linear map underlying
 `whiteNoiseLinearIsometry` transports the basis expansion `HasSum` to `W f`. -/
@@ -130,7 +128,6 @@ theorem Sandpile.Support.hasSum_whiteNoise_hilbertBasis {Ω ι : Type*} [Measura
     (Sandpile.Support.whiteNoiseLinearIsometry hW).toContinuousLinearMap
   simp only [map_smul] at h
   convert! h using 1
-
 
 /-- **Measurability of white noise at every index of a Hilbert basis extends to every `L²`
 test function**: `lpMeas` (the functions `m`-strongly-measurable in the ambient `σ`-algebra)

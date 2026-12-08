@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.KilledStepHorizon
-import Sandpile.Support.KillRadius
+module
+
+public import Sandpile.External.Stopping.KilledStepHorizon
+public import Sandpile.Support.KillRadius
+
+@[expose] public section
 
 /-!
 # Grid-horizon rewards

@@ -1,4 +1,8 @@
-import Sandpile.Support.D4DoubleHeatFar
+module
+
+public import Sandpile.Support.D4DoubleHeatFar
+
+@[expose] public section
 
 /-!
 # A uniform logarithmic form of the doubled heat kernel

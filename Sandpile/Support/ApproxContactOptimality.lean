@@ -1,5 +1,9 @@
-import Sandpile.Support.ContinuousApproxContact
-import Sandpile.Support.StoppedProcessConvergence
+module
+
+public import Sandpile.Support.ContinuousApproxContact
+public import Sandpile.Support.StoppedProcessConvergence
+
+@[expose] public section
 
 /-!
 # First-contact optimality from approximate contacts

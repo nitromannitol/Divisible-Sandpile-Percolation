@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.EdgeCarrierExtension
-import Sandpile.External.RSW.DualFieldLaw
+module
+
+public import Sandpile.External.RSW.EdgeCarrierExtension
+public import Sandpile.External.RSW.DualFieldLaw
+
+@[expose] public section
 
 /-!
 # The normalized dual bond law

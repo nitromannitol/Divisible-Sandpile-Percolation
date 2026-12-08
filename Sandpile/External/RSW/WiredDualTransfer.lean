@@ -1,4 +1,8 @@
-import Sandpile.External.RSW.WiredDualClipped
+module
+
+public import Sandpile.External.RSW.WiredDualClipped
+
+@[expose] public section
 
 /-!
 # Transferring a clipped dual path

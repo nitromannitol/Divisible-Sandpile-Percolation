@@ -1,7 +1,11 @@
-import Sandpile.Support.ContWeightedLimit
-import Sandpile.Support.TightWeightedMembrane
-import Sandpile.Support.LinStationary
-import Sandpile.Support.SceneryBridge
+module
+
+public import Sandpile.Support.ContWeightedLimit
+public import Sandpile.Support.TightWeightedMembrane
+public import Sandpile.Support.LinStationary
+public import Sandpile.Support.SceneryBridge
+
+@[expose] public section
 
 /-!
 # Measurability of lattice-pairing Sobolev norms

@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.FiniteRightStoppingRewardDensity
-import Sandpile.External.Stopping.FiniteNaturalRewardTransfer
-import Sandpile.External.Stopping.StoppingValueLowerLimit
+module
+
+public import Sandpile.External.Stopping.FiniteRightStoppingRewardDensity
+public import Sandpile.External.Stopping.FiniteNaturalRewardTransfer
+public import Sandpile.External.Stopping.StoppingValueLowerLimit
+
+@[expose] public section
 
 /-!
 # Right-continuous stopping values under pushforward laws

@@ -1,6 +1,10 @@
-import Sandpile.Support.D4PlaneEmbed
-import Sandpile.Support.SceneryBridge
-import Sandpile.Support.Barrier
+module
+
+public import Sandpile.Support.D4PlaneEmbed
+public import Sandpile.Support.SceneryBridge
+public import Sandpile.Support.Barrier
+
+@[expose] public section
 
 /-!
 # Transferring an infinite component from a dominated field to the odometer
@@ -16,7 +20,6 @@ open MeasureTheory
 
 noncomputable section
 namespace Sandpile
-
 
 /-- Last step of the dimension-four percolation proof: an infinite
 nearest-neighbour component of a superlevel set of a field dominated by the

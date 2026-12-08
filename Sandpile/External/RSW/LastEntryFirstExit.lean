@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.FirstHitWalk
-import Mathlib.Combinatorics.SimpleGraph.Paths
+module
+
+public import Sandpile.External.RSW.FirstHitWalk
+public import Mathlib.Combinatorics.SimpleGraph.Paths
+
+@[expose] public section
 
 /-!
 # Subpaths between two vertex sets

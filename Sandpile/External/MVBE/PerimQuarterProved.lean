@@ -1,5 +1,9 @@
-import Sandpile.External.MVBE.PerimBand
-import Sandpile.External.MVBE.PerimPsi
+module
+
+public import Sandpile.External.MVBE.PerimBand
+public import Sandpile.External.MVBE.PerimPsi
+
+@[expose] public section
 
 /-!
 # Gaussian perimeter bound for rounded orthants

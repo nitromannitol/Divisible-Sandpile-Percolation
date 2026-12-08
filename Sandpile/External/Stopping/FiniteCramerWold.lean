@@ -1,4 +1,8 @@
-import LatticeProb.Prob.CramerWold
+module
+
+public import LatticeProb.Prob.CramerWold
+
+@[expose] public section
 
 /-!
 # Cramér–Wold on finite product spaces

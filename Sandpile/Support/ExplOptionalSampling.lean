@@ -1,6 +1,10 @@
-import Mathlib
-import LatticeProb.Prob.BrownianExcursions.StoppingDyadic
-import LatticeProb.Prob.BrownianPathLaws.BrownianRestartIntegral
+module
+
+public import Mathlib
+public import LatticeProb.Prob.BrownianExcursions.StoppingDyadic
+public import LatticeProb.Prob.BrownianPathLaws.BrownianRestartIntegral
+
+@[expose] public section
 
 /-!
 # Bounded optional sampling and an integrable Brownian restart identity
@@ -89,7 +93,6 @@ theorem integrable_stopped_martingale_and_integral_eq {Ω : Type*} [mΩ : Measur
   have hzero : (∫ ω, M 0 ω ∂P) = ∫ ω, M (T + 1) ω ∂P := by
     simpa using hM.setIntegral_eq (show (0 : ℝ≥0) ≤ T + 1 from zero_le) MeasurableSet.univ
   exact ⟨hτint, he.trans hzero.symm⟩
-
 
 open LatticeProb
 

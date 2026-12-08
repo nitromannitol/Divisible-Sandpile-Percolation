@@ -1,5 +1,9 @@
-import Sandpile.Continuum.Kernel
-import LatticeProb.Analysis.Sobolev.HeatEnergy
+module
+
+public import Sandpile.Continuum.Kernel
+public import LatticeProb.Analysis.Sobolev.HeatEnergy
+
+@[expose] public section
 
 /-!
 # Fourier energy of the four-dimensional Brownian heat kernel

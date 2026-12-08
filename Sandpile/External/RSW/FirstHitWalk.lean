@@ -1,4 +1,8 @@
-import Mathlib.Combinatorics.SimpleGraph.Walk.Decomp
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Decomp
+
+@[expose] public section
 
 /-!
 # First visits by a walk

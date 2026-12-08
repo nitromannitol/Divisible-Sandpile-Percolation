@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.CubeStoppedPath
+module
+
+public import Sandpile.External.Stopping.CubeStoppedPath
+
+@[expose] public section
 
 /-!
 # Finite exit clocks and stopped paths

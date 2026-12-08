@@ -1,7 +1,11 @@
-import Sandpile.External.RSW.SpanningSideWall
-import Sandpile.External.RSW.TranslatedCrossingWalk
-import Sandpile.External.RSW.FourArmVerticalWalls
-import Sandpile.External.RSW.BaseScaleArithmetic
+module
+
+public import Sandpile.External.RSW.SpanningSideWall
+public import Sandpile.External.RSW.TranslatedCrossingWalk
+public import Sandpile.External.RSW.FourArmVerticalWalls
+public import Sandpile.External.RSW.BaseScaleArithmetic
+
+@[expose] public section
 
 /-!
 # The adjacent-scale six-event inclusion

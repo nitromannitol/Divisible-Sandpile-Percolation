@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.StepWalkIndependence
-import Mathlib.Topology.Order.Cadlag
-import Mathlib.Topology.Algebra.Order.Floor
+module
+
+public import Sandpile.External.Stopping.StepWalkIndependence
+public import Mathlib.Topology.Order.Cadlag
+public import Mathlib.Topology.Algebra.Order.Floor
+
+@[expose] public section
 
 /-!
 # Càdlàg paths of the step walk

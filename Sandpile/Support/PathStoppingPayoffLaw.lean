@@ -1,6 +1,10 @@
-import Sandpile.Support.PathStoppingFunctional
-import Sandpile.Support.StopMeasurable
-import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+module
+
+public import Sandpile.Support.PathStoppingFunctional
+public import Sandpile.Support.StopMeasurable
+public import Mathlib.MeasureTheory.Constructions.BorelSpace.ContinuousMap
+
+@[expose] public section
 
 /-!
 # Stopped payoffs and continuous path laws

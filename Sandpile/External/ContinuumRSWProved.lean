@@ -1,5 +1,9 @@
-import Sandpile.External.ContinuumRSW.FromPlanar
-import Sandpile.External.PlanarRSWProved
+module
+
+public import Sandpile.External.ContinuumRSW.FromPlanar
+public import Sandpile.External.PlanarRSWProved
+
+@[expose] public section
 
 /-!
 # The continuum crossing comparison

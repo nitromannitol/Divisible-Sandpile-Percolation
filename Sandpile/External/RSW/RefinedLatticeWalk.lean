@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.SubdividedWalk
-import Sandpile.Support.WalkRay
+module
+
+public import Sandpile.External.RSW.SubdividedWalk
+public import Sandpile.Support.WalkRay
+
+@[expose] public section
 
 /-!
 # Subdivision of lattice walks

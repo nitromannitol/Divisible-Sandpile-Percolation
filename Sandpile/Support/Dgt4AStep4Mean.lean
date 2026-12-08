@@ -1,4 +1,8 @@
-import Sandpile.Support.Dgt4AStep4Dom
+module
+
+public import Sandpile.Support.Dgt4AStep4Dom
+
+@[expose] public section
 
 /-!
 # Step 4 of case (a) for the mean increment
@@ -203,6 +207,5 @@ theorem gaussianMeanIncrement_of
   show green d 0 0 * (a n / S * Δ n / b n) / (a n * I n / (S * b n))
       = green d 0 0 * Δ n / I n
   field_simp
-
 
 end Sandpile

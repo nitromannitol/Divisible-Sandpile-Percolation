@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.WalkValueUpperLimit
-import Sandpile.External.Stopping.WalkBrownianInvariance
-import Sandpile.External.Stopping.BrownianValueIntrinsic
+module
+
+public import Sandpile.External.Stopping.WalkValueUpperLimit
+public import Sandpile.External.Stopping.WalkBrownianInvariance
+public import Sandpile.External.Stopping.BrownianValueIntrinsic
+
+@[expose] public section
 
 /-!
 # Brownian upper bounds for lattice stopping values

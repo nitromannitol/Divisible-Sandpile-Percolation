@@ -1,10 +1,14 @@
-import Sandpile.Support.Dgt4ADeviationScenery
-import Sandpile.Support.GreenHigh
-import Sandpile.Support.TightWeightedMembrane
-import Sandpile.Support.ExitGreen
-import Sandpile.Support.OriginKernel
-import Sandpile.Support.HeightLower
-import Sandpile.Support.Dgt4AIterateMulConst
+module
+
+public import Sandpile.Support.Dgt4ADeviationScenery
+public import Sandpile.Support.GreenHigh
+public import Sandpile.Support.TightWeightedMembrane
+public import Sandpile.Support.ExitGreen
+public import Sandpile.Support.OriginKernel
+public import Sandpile.Support.HeightLower
+public import Sandpile.Support.Dgt4AIterateMulConst
+
+@[expose] public section
 
 /-!
 # The coordinatewise Lipschitz coefficient of the finite-coordinate deviation
@@ -89,6 +93,5 @@ theorem abs_sceneryDeviation_update_le (hd : 5 ≤ d) (ζ : Site d → ℝ) (z :
     nlinarith [e0, e1, e2, hc]
   · rw [ite_eq_right hz] at e0 e2
     nlinarith [e0, e1, e2, hc]
-
 
 end Sandpile

@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.RoundedStepReward
+module
+
+public import Sandpile.External.Stopping.RoundedStepReward
+
+@[expose] public section
 
 /-!
 # Expected rewards at rounded step-walk stops

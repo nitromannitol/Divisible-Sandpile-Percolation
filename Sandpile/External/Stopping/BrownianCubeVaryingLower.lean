@@ -1,6 +1,10 @@
-import Sandpile.External.Stopping.BrownianCubeGridLowerValue
-import Sandpile.External.Stopping.KilledVaryingHorizon
-import Sandpile.External.Stopping.ValueHorizonContinuity
+module
+
+public import Sandpile.External.Stopping.BrownianCubeGridLowerValue
+public import Sandpile.External.Stopping.KilledVaryingHorizon
+public import Sandpile.External.Stopping.ValueHorizonContinuity
+
+@[expose] public section
 
 /-!
 # Brownian cube lower bound at varying horizons

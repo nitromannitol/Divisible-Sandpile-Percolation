@@ -1,5 +1,9 @@
-import Sandpile.External.MembraneScalingFourScalarProved
-import Sandpile.Support.D4MembraneNormReduction
+module
+
+public import Sandpile.External.MembraneScalingFourScalarProved
+public import Sandpile.Support.D4MembraneNormReduction
+
+@[expose] public section
 
 /-!
 # Reduction of four-dimensional membrane scaling to a covariance estimate

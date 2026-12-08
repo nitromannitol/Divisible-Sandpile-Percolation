@@ -1,4 +1,8 @@
-import Sandpile.External.Stopping.RightKilledValueTransfer
+module
+
+public import Sandpile.External.Stopping.RightKilledValueTransfer
+
+@[expose] public section
 
 /-!
 # Pullback of killed stopping values

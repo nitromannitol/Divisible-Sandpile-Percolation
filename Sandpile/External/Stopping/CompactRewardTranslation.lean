@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CompactRewardModulus
-import Mathlib.Topology.MetricSpace.Thickening
+module
+
+public import Sandpile.External.Stopping.CompactRewardModulus
+public import Mathlib.Topology.MetricSpace.Thickening
+
+@[expose] public section
 
 /-!
 # Spatial translations of localized rewards

@@ -1,6 +1,10 @@
-import Sandpile.Support.LinGaussBridge
-import Sandpile.Support.LinGreenTail
-import Sandpile.Support.LinStationary
+module
+
+public import Sandpile.Support.LinGaussBridge
+public import Sandpile.Support.LinGreenTail
+public import Sandpile.Support.LinStationary
+
+@[expose] public section
 
 /-! # Gaussian Threshold Shift
 
@@ -267,6 +271,5 @@ theorem measure_threshold_symmDiff_shift_gauss (hd : 5 ≤ d) (v : ℝ≥0)
     _ = (centeredMassLaw d (gaussianReal 0 v))
           (symmDiff {σ : Site d → ℝ | odometer σ m 0 = 0} {σ : Site d → ℝ | b < J σ 0}) :=
         centeredMassLaw_preimage_shiftField_all (gaussianReal 0 v) y _
-
 
 end Sandpile

@@ -1,5 +1,9 @@
-import Sandpile.Support.DelayedStopping
-import Mathlib.MeasureTheory.Measure.AEMeasurable
+module
+
+public import Sandpile.Support.DelayedStopping
+public import Mathlib.MeasureTheory.Measure.AEMeasurable
+
+@[expose] public section
 
 /-!
 # Representatives of stopping times

@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.FiniteNaturalStopTransfer
-import Sandpile.External.Stopping.StepRewardIntegrable
+module
+
+public import Sandpile.External.Stopping.FiniteNaturalStopTransfer
+public import Sandpile.External.Stopping.StepRewardIntegrable
+
+@[expose] public section
 
 /-!
 # Finite natural stopping rewards under pushforward laws

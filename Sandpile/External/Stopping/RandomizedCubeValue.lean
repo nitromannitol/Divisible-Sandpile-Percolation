@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.RandomizedKilledValue
-import Sandpile.External.Stopping.AECubeClockConstraint
+module
+
+public import Sandpile.External.Stopping.RandomizedKilledValue
+public import Sandpile.External.Stopping.AECubeClockConstraint
+
+@[expose] public section
 
 /-!
 # Randomized stopping before Brownian cube exit

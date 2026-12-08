@@ -1,6 +1,10 @@
-import Sandpile.External.BallOccupationDensity
-import Sandpile.Support.LimBallSurvival
-import Sandpile.Support.ExplBallExit
+module
+
+public import Sandpile.External.BallOccupationDensity
+public import Sandpile.Support.LimBallSurvival
+public import Sandpile.Support.ExplBallExit
+
+@[expose] public section
 
 /-!
 # Capped ball-occupation rewards and their limit
@@ -149,7 +153,6 @@ theorem tendsto_ball_capped_occupation
       (LatticeProb.coe_exitTimeTrunc_of_le B (planePoint u) s T ω hle)
     simp only [ENNReal.coe_toReal] at he
     rw [he]
-
 
 /-- The capped and full bounded occupation rewards converge in `L¹(P)`. -/
 theorem tendsto_ball_capped_occupation_L1

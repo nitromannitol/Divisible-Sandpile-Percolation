@@ -1,5 +1,9 @@
-import Sandpile.External.RSW.EdgePathProbability
-import Sandpile.External.RSW.DualSwap
+module
+
+public import Sandpile.External.RSW.EdgePathProbability
+public import Sandpile.External.RSW.DualSwap
+
+@[expose] public section
 
 /-!
 # The dual one-edge probability

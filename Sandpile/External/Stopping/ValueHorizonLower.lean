@@ -1,5 +1,9 @@
-import Sandpile.External.Stopping.CubeClockConstraint
-import Sandpile.External.Stopping.ApproximatedClockValue
+module
+
+public import Sandpile.External.Stopping.CubeClockConstraint
+public import Sandpile.External.Stopping.ApproximatedClockValue
+
+@[expose] public section
 
 /-!
 # Lower semicontinuity of stopping values in the horizon

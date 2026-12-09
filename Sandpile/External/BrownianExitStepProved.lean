@@ -3,7 +3,6 @@ module
 public import Sandpile.External.BrownianExitStep
 public import Sandpile.Frozen.BrownianBallLocalization
 public import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBoundLimit
-public import Mathlib.Algebra.Order.Monoid.Canonical.Defs
 
 @[expose] public section
 
@@ -59,7 +58,7 @@ theorem norm_sub_le_of_ballExitTime {Ω : Type*} {d : ℕ} {B : ℝ≥0 → Ω �
   rcases eq_or_ne σ 0 with h | h
   · rw [h, h0, sub_self, norm_zero]
     exact hA
-  · have hne : (Set.Iio σ).Nonempty := ⟨0, pos_iff_ne_zero.2 h⟩
+  · have hne : (Set.Iio σ).Nonempty := ⟨0, show (0 : ℝ≥0) < σ from pos_iff_ne_zero.2 h⟩
     have hsub : closure (Set.Iio σ) ⊆ {s : ℝ≥0 | ‖B s ω - u‖ ≤ A} :=
       hclosed.closure_subset_iff.2 hlt
     rw [closure_Iio' hne] at hsub

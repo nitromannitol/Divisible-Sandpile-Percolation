@@ -24,6 +24,7 @@ open Sandpile.Continuum Sandpile.Frozen.FixedScaleCrossings
 
 namespace Sandpile.Support
 
+set_option backward.proofsInPublic true in
 /-- The `L²` self-pairing of the indicator of a volume-one measurable set is
 one. -/
 theorem cubeIndicator_norm {d : ℕ} (c : Set (Space d)) (hmeas : MeasurableSet c)

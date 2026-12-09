@@ -2,6 +2,7 @@ module
 
 public import Sandpile.Support.Dgt4ATailPointwise
 public import Mathlib.MeasureTheory.Integral.Gamma
+public import Mathlib.MeasureTheory.Integral.Layercake
 
 @[expose] public section
 

@@ -3,6 +3,7 @@ module
 public import Sandpile.External.BrownianExitStep
 public import Sandpile.Frozen.BrownianBallLocalization
 public import LatticeProb.Prob.BrownianPathLaws.BrownianRestartBoundLimit
+public import Mathlib.Algebra.Order.Monoid.Canonical.Defs
 
 @[expose] public section
 

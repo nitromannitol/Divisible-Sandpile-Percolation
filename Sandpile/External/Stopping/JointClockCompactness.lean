@@ -1,6 +1,7 @@
 module
 
 public import Mathlib.MeasureTheory.Measure.Prokhorov
+public import Mathlib.MeasureTheory.Measure.LevyProkhorovMetric
 
 @[expose] public section
 

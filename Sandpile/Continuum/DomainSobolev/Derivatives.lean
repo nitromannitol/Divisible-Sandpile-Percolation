@@ -72,7 +72,7 @@ theorem norm_derivativeMultiplier_le_one {d m : ℕ} (e : Fin m → Space d)
       congr 1; ring
     _ ≤ 1 := Real.rpow_le_one_of_one_le_of_nonpos ha (by linarith)
 
-private theorem memLp_derivativeMultiplier {d m : ℕ} (e : Fin m → Space d)
+theorem memLp_derivativeMultiplier {d m : ℕ} (e : Fin m → Space d)
     (he : ∀ j, ‖e j‖ ≤ 1) {s : ℝ} (hs : (m : ℝ) ≤ s) :
     MemLp (derivativeMultiplier e s) ∞ (volume : Measure (Space d)) := by
   apply memLp_top_of_bound _ 1 (Filter.Eventually.of_forall (norm_derivativeMultiplier_le_one e he hs))

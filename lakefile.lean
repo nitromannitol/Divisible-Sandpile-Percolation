@@ -5,7 +5,7 @@ open Lake DSL
 package «divisible_sandpile» where
 
 require «lattice-probability» from git
-  "https://github.com/nitromannitol/Lattice-Probability.git" @ "87af3683f48cd7d83bb2685bad49d22f8745dce7"
+  "https://github.com/nitromannitol/Lattice-Probability.git" @ "109422ba40a84d39144a409fe4854147edc13a82"
 
 require mathlib from git
   "https://github.com/leanprover-community/mathlib4.git" @ "065356127b1dc0016f66b7283ce0ce2c4055aa55"

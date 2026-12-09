@@ -339,7 +339,7 @@ theorem translationL2_ae {d : ℕ} (z : Space d)
 noncomputable def translationPhase {d : ℕ} (z ξ : Space d) : ℂ :=
   Complex.exp (Complex.I * ((-(2 * Real.pi * inner ℝ z ξ) : ℝ) : ℂ)) - 1
 
-private theorem translationPhase_memLp {d : ℕ} (z : Space d) :
+theorem translationPhase_memLp {d : ℕ} (z : Space d) :
     MemLp (translationPhase z) ∞ (volume : Measure (Space d)) := by
   apply memLp_top_of_bound _ 2
   · filter_upwards with ξ

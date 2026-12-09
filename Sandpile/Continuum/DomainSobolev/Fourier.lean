@@ -136,7 +136,7 @@ def testFnSubmodule {d : ℕ} (D : Set (Space d)) : Submodule ℝ (Space d → �
 @[simp] theorem mem_testFnSubmodule {d : ℕ} {D : Set (Space d)} {φ : Space d → ℝ} :
     φ ∈ testFnSubmodule D ↔ IsTestFn D φ := Iff.rfl
 
-private theorem test_integrable {d : ℕ} {D : Set (Space d)} {φ : Space d → ℝ}
+theorem test_integrable {d : ℕ} {D : Set (Space d)} {φ : Space d → ℝ}
     (h : IsTestFn D φ) : Integrable φ :=
   h.1.continuous.integrable_of_hasCompactSupport h.2.1
 
@@ -235,7 +235,7 @@ private theorem norm_inverseWeight_le_one {d : ℕ} {s : ℝ} (hs : 0 ≤ s)
   exact Real.rpow_le_one_of_one_le_of_nonpos
     (le_add_of_nonneg_right (sq_nonneg (2 * Real.pi * ‖ξ‖))) (by linarith)
 
-private theorem memLp_inverseWeight (d : ℕ) {s : ℝ} (hs : 0 ≤ s) :
+theorem memLp_inverseWeight (d : ℕ) {s : ℝ} (hs : 0 ≤ s) :
     MemLp (fun ξ : Space d => (sobolevWeight (-s / 2) ξ : ℂ)) ∞ volume := by
   exact memLp_top_of_bound
     (Complex.continuous_ofReal.comp (continuous_sobolevWeight (-s / 2))).aestronglyMeasurable 1

@@ -18,6 +18,7 @@ open Sandpile.Continuum
 
 namespace Sandpile.Support
 
+set_option backward.proofsInPublic true in
 /-- Disjoint cubes of volume one give orthonormal indicators in `L²`. -/
 theorem orthonormal_cubeIndicators {d n : ℕ} (c : Fin n → Set (Space d))
     (hmeas : ∀ i, MeasurableSet (c i)) (hvol : ∀ i, volume (c i) = 1)

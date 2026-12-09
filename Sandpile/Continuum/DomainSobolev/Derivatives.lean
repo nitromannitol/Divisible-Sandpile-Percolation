@@ -192,6 +192,7 @@ open scoped FourierTransform SchwartzMap BigOperators
 
 namespace Sandpile.Continuum
 
+set_option backward.proofsInPublic true in
 /-- Taking one more directional derivative corresponds to prepending its direction. -/
 theorem derivativePhysicalL2_succ_toTemperedDistribution {d m : ℕ}
     (e : Fin (m + 1) → Space d) (he : ∀ j, ‖e j‖ ≤ 1)
@@ -210,6 +211,7 @@ theorem derivativePhysicalL2_succ_toTemperedDistribution {d m : ℕ}
   dsimp only [Fin.tail]
   ring
 
+set_option backward.proofsInPublic true in
 /-- The empty family produces the original physical L² representative. -/
 theorem derivativePhysicalL2_zero {d : ℕ} (e : Fin 0 → Space d)
     (he : ∀ j, ‖e j‖ ≤ 1) {s : ℝ} (hs : 0 ≤ s)
@@ -349,6 +351,7 @@ open scoped SchwartzMap
 
 namespace Sandpile.Continuum
 
+set_option backward.proofsInPublic true in
 /-- The Fourier derivative representative is the actual iterated weak
 derivative of the original physical function. -/
 theorem toTemperedDistribution_derivativePhysicalL2 {d m : ℕ}

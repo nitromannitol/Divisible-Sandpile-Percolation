@@ -557,6 +557,7 @@ def probabilityInUnitInterval {Ω : Type*} [MeasurableSpace Ω]
     (μ : Measure Ω) [IsProbabilityMeasure μ] (A : Set Ω) : Set.Icc (0 : ℝ) 1 :=
   ⟨μ.real A, measureReal_nonneg, measureReal_le_one⟩
 
+set_option backward.proofsInPublic true in
 /-- The `∗`-lattice of `sandpile.tex:6368-6369`: "A set is $\ast$-connected if
 it is connected by steps that change each coordinate by at most one." -/
 def starLattice (d : ℕ) : SimpleGraph (Site d) where

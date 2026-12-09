@@ -140,12 +140,12 @@ private theorem test_integrable {d : ℕ} {D : Set (Space d)} {φ : Space d → 
     (h : IsTestFn D φ) : Integrable φ :=
   h.1.continuous.integrable_of_hasCompactSupport h.2.1
 
-private noncomputable def weightedFourierVector {d : ℕ} {D : Set (Space d)}
+noncomputable def weightedFourierVector {d : ℕ} {D : Set (Space d)}
     (s : ℝ) (φ : testFnSubmodule D) : Lp ℂ 2 (volume : Measure (Space d)) :=
   Classical.choose (exists_weightedFourier_L2 s (test_integrable φ.property)
     (isTestFn_sobolevNormSq_lt_top φ.property s))
 
-private theorem weightedFourierVector_spec {d : ℕ} {D : Set (Space d)}
+theorem weightedFourierVector_spec {d : ℕ} {D : Set (Space d)}
     (s : ℝ) (φ : testFnSubmodule D) :
     (weightedFourierVector s φ : Space d → ℂ) =ᵐ[volume]
       (fun ξ => (Real.sqrt (sobolevWeight s ξ) : ℂ) * 𝓕 (fun x => (φ.1 x : ℂ)) ξ) ∧
